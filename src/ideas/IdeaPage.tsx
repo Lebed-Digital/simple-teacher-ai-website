@@ -10,7 +10,8 @@ export function IdeaPage() {
   const navigate = useNavigate()
   const bodyRef = useRef<HTMLDivElement>(null)
 
-  useEffect(() => window.scrollTo(0, 0), [slug])
+  // Braces matter: newer Chrome returns a Promise from scrollTo, and React would call it as the cleanup on Back (blank page).
+  useEffect(() => { window.scrollTo(0, 0) }, [slug])
 
   // Markdown links to other ideas are plain <a> tags; route them without a full reload.
   useEffect(() => {
