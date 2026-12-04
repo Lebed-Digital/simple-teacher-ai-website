@@ -434,7 +434,7 @@ The answer key came back too: 7, 8, 9, 5 for the blanks, 24 for the secret numbe
 ### 22. Claude for Teachers is free for US K-12 teachers
 **Category:** Tools · **Grades:** K-12 (US) · **Tool:** Claude for Teachers · **Takes about:** 5 min to verify
 
-**What it is:** Anthropic offers Claude for Teachers free to verified US K-12 educators. Sign up by June 30, 2027 for a full year of access. It includes teaching skills built with Learning Commons (planning from high-quality materials, differentiating for different readiness levels), a connector to standards in all 50 states, the OpenSciEd and Illustrative Mathematics curricula, and connectors to tools like Canva Education, Diffit, MagicSchool, and Brisk. A connector links Claude to that tool. Check whether the tool needs its own account.
+**What it is:** Anthropic offers Claude for Teachers free to verified US K-12 educators through July 30, 2028. It includes teaching skills built with Learning Commons (planning from high-quality materials, differentiating for different readiness levels), a connector to standards in all 50 states, the OpenSciEd and Illustrative Mathematics curricula, and connectors to tools like Canva Education, Diffit, MagicSchool, and Brisk. A connector links Claude to that tool. Check whether the tool needs its own account.
 
 **Privacy:** Anthropic says it never trains on Claude for Teachers conversations, and student information is covered by its K-12 Data Processing Addendum. It's for educators only, not students. Your district and state rules still decide what student data, if any, you can use. When in doubt, use none.
 

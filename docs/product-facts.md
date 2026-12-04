@@ -22,7 +22,7 @@ Created 2026-11-27.
 These change often. Re-check the vendor page before repeating any of them in a new post, and update the date here.
 
 - **ChatGPT for Teachers:** free for verified U.S. K-12 teachers and school staff through June 2028 (some older OpenAI pages say June 2027; the plan page wins). Students, college instructors and teachers outside the U.S. do not qualify. OpenAI says pricing may change after June 2028. Last checked 2026-11-08. Source: https://chatgpt.com/plans/k12-teachers/, used in `posts/chatgpt-for-teachers-free.md`.
-- **Claude for Teachers:** verified U.S. K-12 educators who sign up by June 30, 2027 get a full year free, on a free Claude for Teams plan. District sign-up available since August 28, 2026. Anthropic has not said publicly what it costs after the free year. Last checked 2026-11-08. Source: Anthropic support pages, used in `posts/claude-for-teachers-free.md`.
+- **Claude for Teachers:** free for verified U.S. K-12 educators through July 30, 2028, on a free Claude for Teams plan (Anthropic extended it on 2026-11-13; it used to be a full year for sign-ups by June 30, 2027). District sign-up available since August 28, 2026. Anthropic has not said publicly what it costs after July 2028. Last checked 2026-12-03. Source: https://www.anthropic.com/news/claude-for-teachers (Nov 13 update note) and Anthropic support pages, used in `posts/claude-for-teachers-free.md`.
 - **Free vs paid, general claim:** paid tiers mostly buy higher usage limits and speed, not better results on everyday teacher tasks. This is the author's experience, not a vendor fact. Source: `posts/free-vs-paid-ai-tools-for-teachers.md`.
 
 ## About the author
