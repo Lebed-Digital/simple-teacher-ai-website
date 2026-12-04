@@ -1,11 +1,11 @@
 ---
-title: "Claude for Teachers Is Free for a Year: How to Sign Up"
+title: "Claude for Teachers Is Free Through July 2028: How to Sign Up"
 subtitle: "Who qualifies, the three clicks to get verified, and what you get once you are in."
 date: "2026-11-08"
-excerpt: "Anthropic's Claude for Teachers gives verified U.S. K-12 educators a full year of free access if they sign up by June 30, 2027. Here is who qualifies, how to sign up, and what the free plan includes."
+excerpt: "Anthropic's Claude for Teachers is free for verified U.S. K-12 educators through July 30, 2028. Here is who qualifies, how to sign up, and what the free plan includes."
 faq:
   - q: "Is Claude for Teachers free?"
-    a: "Yes, for verified U.S. K-12 educators. Anthropic says teachers who sign up by June 30, 2027 get a full year of free access. Anthropic has not said publicly what it will cost after your free year."
+    a: "Yes, for verified U.S. K-12 educators. Anthropic says the program is free through July 30, 2028. It has not said publicly what it will cost after that."
   - q: "Who qualifies for Claude for Teachers?"
     a: "U.S. K-12 educators: classroom teachers, instructional coaches, specialists, interventionists, librarians, counselors, and other certificated staff. It is for educators only and follows Claude's 18-and-over policy, so students cannot use it."
   - q: "How do I sign up for Claude for Teachers?"
@@ -14,11 +14,11 @@ faq:
     a: "Only if your school or district has authorized it. Anthropic says it does not train its models on Claude for Teachers conversations, and the plan is set up for FERPA. But its own help article says that on an individual account without school or district approval, you should not include identifiable student information."
 ---
 
-A full year of a premium AI tool, free, just for teaching in a U.S. K-12 school. That is Claude for Teachers, from Anthropic, the company that makes Claude. You have to **sign up by June 30, 2027** to get your free year.
+A premium AI tool, free **through July 30, 2028**, just for teaching in a U.S. K-12 school. That is Claude for Teachers, from Anthropic, the company that makes Claude. Anthropic extended the free program in November 2026. Before that, it was a free year if you signed up by June 30, 2027.
 
 Sign-up takes three clicks, and I walk through them in [this 20-second video](https://youtube.com/shorts/MlCeqDLe6i8). Here is the longer version: who qualifies, what you get, and the one privacy rule to know before you start.
 
-*Last checked November 8, 2026, against Anthropic's [Claude for Teachers page](https://claude.com/solutions/teachers), its [announcement](https://www.anthropic.com/news/claude-for-teachers), and its [data and terms article](https://support.claude.com/en/articles/15926041-claude-for-teachers-your-data-and-our-terms). These offers change, so check the official page before you rely on a date.*
+*Last checked December 3, 2026, against Anthropic's [Claude for Teachers page](https://claude.com/solutions/teachers), its [announcement](https://www.anthropic.com/news/claude-for-teachers), and its [data and terms article](https://support.claude.com/en/articles/15926041-claude-for-teachers-your-data-and-our-terms). These offers change, so check the official page before you rely on a date.*
 
 ## Who qualifies
 
@@ -56,9 +56,9 @@ But here is the line most people miss. Anthropic's own help article says that if
 
 So the habit stays the same: [take names and identifying details out before you paste](/blog/ai-privacy-mistake-student-names). "Student A" works just as well for drafting.
 
-## What happens after the free year?
+## What happens after July 2028?
 
-Anthropic has not said publicly. Its page says prices are subject to change and that extra usage limits apply. Sign up, use your free year, and decide then whether it earns a spot in your budget.
+Anthropic has not said publicly. Its page says prices are subject to change and that extra usage limits apply. Sign up, use it free until then, and decide whether it earns a spot in your budget.
 
 ## Claude for Teachers or ChatGPT for Teachers?
 
