@@ -115,8 +115,7 @@ function App() {
               if (!n) return null
               return (
                 <Link key={name} to={`/ideas?cat=${encodeURIComponent(name)}`} className="cat-tile reveal" style={{ '--cat': c.color, '--cat-tint': c.tint } as CSSProperties}>
-                  <span className="cat-icon" aria-hidden="true">{c.icon}</span>
-                  <span className="mt-4 block font-serif text-lg font-semibold leading-tight text-[var(--heading)] sm:text-xl">{name}</span>
+                  <span className="block pr-8 font-serif text-lg font-semibold leading-tight text-[var(--heading)] sm:text-xl">{name}</span>
                   <span className="mt-1 block text-sm text-[var(--muted)]">{c.blurb}</span>
                   <span className="mt-4 block text-xs font-bold uppercase tracking-[0.12em] text-[var(--cat)]">{n} ideas →</span>
                 </Link>
