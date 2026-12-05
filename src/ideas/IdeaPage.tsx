@@ -2,7 +2,7 @@ import { useEffect, useRef, type CSSProperties } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useSeoMeta } from '../blog/useSeoMeta'
 import { categoryOf, getIdea, ideas } from './data'
-import { CategoryPill, CopyButton, IdeaCard, NewsletterBand, PageShell, PromptText, Stamp } from './ui'
+import { CategoryPill, CopyButton, IdeaCard, InlineSignup, NewsletterBand, PageShell, PromptText, Stamp } from './ui'
 
 export function IdeaPage() {
   const { slug } = useParams<{ slug: string }>()
@@ -115,6 +115,8 @@ export function IdeaPage() {
                 ),
               )}
             </div>
+
+            <InlineSignup />
 
             <section className={`test-paper mt-10 test-${idea.status}`} aria-labelledby="test-heading">
               <div className="flex flex-wrap items-center justify-between gap-3">

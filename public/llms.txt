@@ -81,7 +81,7 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Review game questions for the day before break that still make kids think](https://www.simpleteacherai.com/ideas/review-game-questions): Assessment, 3-12. Worked first try.
 - [Flashcards from your own lesson notes](https://www.simpleteacherai.com/ideas/flashcards-from-notes): Assessment, 3-12. Works after a fix.
 - [Test corrections template for math: the mistakes students really make, and a redo problem](https://www.simpleteacherai.com/ideas/test-corrections-template): Assessment, 7-12, Math. Worked first try.
-- [Morning meeting questions for December that every child can answer](https://www.simpleteacherai.com/ideas/morning-meeting-questions): Classroom routines, K-5. Worked first try.
+- [Morning meeting questions for December and January that every child can answer](https://www.simpleteacherai.com/ideas/morning-meeting-questions): Classroom routines, K-5. Worked first try.
 - [Hour of AI is live: a 15-minute unplugged warm-up on how computers learn from examples](https://www.simpleteacherai.com/ideas/hour-of-ai-unplugged-activity): Students and AI, 3-8. Worked first try.
 - [Assign Copilot from a Teams assignment: write the starter prompt it needs](https://www.simpleteacherai.com/ideas/teams-assignment-copilot-starter-prompt): Students and AI, 7-12. Works after a fix.
 - [Your Gemini Gems are turning into skills. Tighten the instructions now.](https://www.simpleteacherai.com/ideas/gemini-gems-to-skills): Tools, K-12. Works after a fix.

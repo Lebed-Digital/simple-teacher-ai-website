@@ -89,7 +89,7 @@ export function IdeaCard({ idea, style }: { idea: Idea; style?: CSSProperties })
 }
 
 // Our own signup (api/subscribe.js): teachers stay on the page and get a confirmation email from Resend.
-export function NewsletterForm() {
+export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
   const [error, setError] = useState('')
 
@@ -124,8 +124,8 @@ export function NewsletterForm() {
   return (
     <form onSubmit={submit} className="news-form">
       <div className="flex flex-col gap-2 sm:flex-row">
-        <label htmlFor="news-email" className="sr-only">Email address</label>
-        <input id="news-email" name="email" type="email" required autoComplete="email" placeholder="you@example.com" className="news-input" />
+        <label htmlFor={id} className="sr-only">Email address</label>
+        <input id={id} name="email" type="email" required autoComplete="email" placeholder="you@example.com" className="news-input" />
         {/* Honeypot: hidden from people, bots fill it in. */}
         <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
         <button type="submit" disabled={state === 'sending'} className="news-button">{state === 'sending' ? 'Sending…' : 'Subscribe'}</button>
@@ -133,6 +133,19 @@ export function NewsletterForm() {
       {state === 'error' && <p role="alert" className="mt-2 text-sm font-semibold text-[#e5484d]">{error}</p>}
       <p className="mt-2 text-xs opacity-70">Personal email works best. School filters sometimes block newsletters.</p>
     </form>
+  )
+}
+
+// Short invite right under an idea's prompt, where a teacher who just copied it is paying attention.
+export function InlineSignup() {
+  return (
+    <aside className="inline-signup" aria-labelledby="inline-signup-heading">
+      <h2 id="inline-signup-heading" className="font-serif text-xl font-semibold tracking-[-0.02em] text-[var(--heading)]">
+        Want tested ideas like this in your inbox?
+      </h2>
+      <p className="mt-1 text-sm leading-6 text-[var(--muted)]">One free email a week: the newest ideas, and what the AI still got wrong. Unsubscribe anytime.</p>
+      <div className="mt-4"><NewsletterForm id="news-email-inline" /></div>
+    </aside>
   )
 }
 

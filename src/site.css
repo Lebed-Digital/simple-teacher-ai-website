@@ -211,6 +211,8 @@ em.grad-text, em.grad-text-light { font-style: italic; font-weight: 500; }
 .news-button { border-radius: 0.85rem; padding: 0.85rem 1.4rem; font-weight: 800; color: #fff; background: var(--green); box-shadow: 0 16px 40px -24px rgba(37, 68, 216, 0.8); transition: transform 0.2s; }
 .news-button:hover { transform: translateY(-1px); }
 .news-button:disabled { opacity: 0.6; }
+.inline-signup { margin-top: 1.5rem; border-radius: 1.5rem; padding: 1.4rem; background: #fff; border: 1px solid #2544d826; }
+.inline-signup .news-form { margin: 0; max-width: none; }
 .news-done { border-radius: 1rem; padding: 1rem 1.2rem; border: 1px solid #2544d840; background: #2544d814; }
 
 /* Library filing panel */
