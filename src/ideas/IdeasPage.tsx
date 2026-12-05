@@ -62,7 +62,10 @@ export function IdeasPage() {
     for (const i of ideas) for (const s of i.subjects) c[s] = (c[s] ?? 0) + 1
     return c
   }, [])
-  const subjectResults = sub ? results.filter((i) => i.subjects.includes(sub)).length : 0
+  // With a subject picked, its own ideas come first and the any-subject ideas follow. Order inside each group is unchanged.
+  const subjectIdeas = sub ? results.filter((i) => i.subjects.includes(sub)) : []
+  const anyIdeas = sub ? results.filter((i) => !i.subjects.includes(sub)) : []
+  const subjectResults = subjectIdeas.length
 
   return (
     <PageShell>
@@ -150,7 +153,25 @@ export function IdeasPage() {
 
       <section className="px-4 pb-24 sm:px-8" aria-label="Ideas">
         <div className="mx-auto max-w-6xl">
-          {results.length ? (
+          {results.length && sub ? (
+            <>
+              {subjectIdeas.length > 0 && (
+                <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                  {subjectIdeas.map((idea) => <IdeaCard key={idea.id} idea={idea} />)}
+                </div>
+              )}
+              {anyIdeas.length > 0 && (
+                <>
+                  <h2 className={`font-serif text-2xl font-semibold text-[var(--heading)] ${subjectIdeas.length ? 'mt-12' : ''} mb-5`}>
+                    {subjectIdeas.length ? 'More ideas that work for any subject' : 'Ideas that work for any subject'}
+                  </h2>
+                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    {anyIdeas.map((idea) => <IdeaCard key={idea.id} idea={idea} />)}
+                  </div>
+                </>
+              )}
+            </>
+          ) : results.length ? (
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {results.map((idea) => <IdeaCard key={idea.id} idea={idea} />)}
             </div>
