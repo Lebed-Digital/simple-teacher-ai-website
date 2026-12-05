@@ -182,7 +182,7 @@ write('public/llms.txt', between(read('public/llms.txt'), 'llms.txt', [
   '',
   `Machine-readable feed with every prompt and test verdict: ${SITE}/ideas.json`,
   '',
-  ...ideas.map((i) => `- [${i.title}](${SITE}/ideas/${i.slug}): ${i.category}, ${i.grades}. ${i.verdict}.`),
+  ...ideas.map((i) => `- [${i.title}](${SITE}/ideas/${i.slug}): ${[i.category, i.grades, ...i.subjects].join(', ')}. ${i.verdict}.`),
 ].join('\n')))
 
 write('public/sitemap.xml', between(read('public/sitemap.xml'), 'sitemap', [
