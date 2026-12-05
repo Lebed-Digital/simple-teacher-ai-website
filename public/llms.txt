@@ -96,4 +96,15 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Literacy centers rotation schedule for K-2, with picture-cue directions](https://www.simpleteacherai.com/ideas/literacy-centers-rotation-schedule): Classroom routines, K-2. Worked first try.
 - [Gemini now lets you preview and edit the file in the chat: a printable worksheet as a Google Doc](https://www.simpleteacherai.com/ideas/gemini-worksheet-google-doc): Tools, K-12. Worked first try.
 - [Gemini's immersive explorations: a question guide so students explore with a purpose](https://www.simpleteacherai.com/ideas/gemini-immersive-explorations-guide): Tools, 6-12. Works after a fix.
+- [Numberless word problems: the story first, the numbers one at a time](https://www.simpleteacherai.com/ideas/numberless-word-problems): Planning, 1-5. Works after a fix.
+- [Anchor phenomenon examples for your next science unit, with the questions kids will ask](https://www.simpleteacherai.com/ideas/anchor-phenomenon-examples): Planning, 6-12. Works after a fix.
+- [Project calendar template that works around your days off](https://www.simpleteacherai.com/ideas/project-calendar-template): Planning, 6-12. Worked first try.
+- [Tier 2 vocabulary words: pick the words worth teaching from any text](https://www.simpleteacherai.com/ideas/tier-2-vocabulary-words): Differentiation, 3-8. Worked first try.
+- [Greek and Latin roots word list, without the look-alikes](https://www.simpleteacherai.com/ideas/greek-and-latin-roots-word-list): Differentiation, 5-12. Worked first try.
+- [Spanish-English cognates list for your unit, with the false friends marked](https://www.simpleteacherai.com/ideas/spanish-english-cognates-list): Differentiation, K-8. Worked first try.
+- [DOK questions from any text, with answer keys that quote the proof](https://www.simpleteacherai.com/ideas/dok-questions): Assessment, 3-12. Works after a fix.
+- [Graph reading questions from a real data table, with the math worked out](https://www.simpleteacherai.com/ideas/graph-reading-questions): Assessment, 6-12. Worked first try.
+- [ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes](https://www.simpleteacherai.com/ideas/lesson-reflection-by-voice): Tools, K-12. Worked first try.
+- [End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns](https://www.simpleteacherai.com/ideas/student-feedback-survey): Tools, 3-12. Worked first try.
+- [ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student](https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student): Tools, 6-12. Worked first try.
 <!-- IDEAS:END -->

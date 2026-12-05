@@ -2,7 +2,7 @@
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
   "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and checked by hand. The verdict says what happened.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [
     {
@@ -1516,6 +1516,254 @@
         }
       ],
       "date": "2026-11-28"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/numberless-word-problems",
+      "title": "Numberless word problems: the story first, the numbers one at a time",
+      "category": "Planning",
+      "grades": "1-5",
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 3 min to solve it yourself",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Write a numberless word problem for my [grade] class on [problem type, e.g. two-step addition and subtraction]. Use a situation my students know, like [a place or event at our school]. Show it in [4] stages. Stage 1 tells the story with no numbers at all. Each stage after that adds one number, and the question comes only in the last stage. For each stage, give 2 questions I can ask the class, like \"What do you notice?\" or \"What could the question be?\" Solve the final problem yourself, step by step, and make sure it has exactly one answer. Use whole numbers that fit [grade], and don't let the answer match any number in the story. Write all math as plain text, like 48 + 27 = 75. Then write one more problem with the same structure and different numbers for students to try alone, with its answer.",
+      "why_it_works": "Kids who grab every number and add them never get the chance to do that here.",
+      "sources": [
+        {
+          "title": "Brian Bushart, Numberless Word Problems",
+          "url": "https://numberlesswp.com/"
+        },
+        {
+          "title": "Tes, Numberless word problems: why and how to use them",
+          "url": "https://www.tes.com/magazine/teaching-learning/general/numberless-word-problems-why-and-how-use-them"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/anchor-phenomenon-examples",
+      "title": "Anchor phenomenon examples for your next science unit, with the questions kids will ask",
+      "category": "Planning",
+      "grades": "6-12",
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to check the science",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "I'm starting a [grade] [subject] unit on [topic or standard]. Suggest [3] anchor phenomena: real things students can observe (in a short video, a demo, or their own lives) that the whole unit helps explain, and that are too complex to explain after one lesson. For each one, give: what students see in the first 2 minutes, the science explanation in [grade]-level words, 5 questions students will likely ask when they see it, which of those questions the unit answers, and what I need to show it. Check every science fact. For each one, also tell me what could make it come out differently than you describe when I actually show it (a measurement that won't match, a step that often fails). If I'd do any of it live in my room, list every safety hazard, most serious first, and the safety gear it needs. Tell me which one you'd pick and why.",
+      "why_it_works": "An anchor phenomenon gives a unit a puzzle to solve, so each lesson answers part of a question students already have.",
+      "sources": [
+        {
+          "title": "STEM Teaching Tools, Qualities of a Good Anchor Phenomenon for a Coherent Sequence of Science Lessons",
+          "url": "https://stemteachingtools.org/brief/28"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/project-calendar-template",
+      "title": "Project calendar template that works around your days off",
+      "category": "Planning",
+      "grades": "6-12",
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to check the dates",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Build a project calendar for my [grade] [subject] project: [describe the project and the final product]. Class meets [every school day] for [minutes] minutes, starting [date] and ending [date]. No class on these days: [list holidays, testing days, assemblies]. Students must hit these checkpoints: [list them]. Make a table with one row per class day: the date, the day of the week, what students do, and any checkpoint due. Skip weekends and every day off. Put [1] catch-up day right before the final due date. Then count the class days in your table and tell me whether that matches the number of weekdays between my dates minus the days off.",
+      "why_it_works": "Projects fall apart in the calendar: a holiday eats a work day and the final product gets rushed.",
+      "sources": [
+        {
+          "title": "PBLWorks, Project Planner",
+          "url": "https://my.pblworks.org/resource/project-planner"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/tier-2-vocabulary-words",
+      "title": "Tier 2 vocabulary words: pick the words worth teaching from any text",
+      "category": "Differentiation",
+      "grades": "3-8",
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Here is a text my [grade] students will read: [paste the text]. Pick the [6] words most worth teaching. Favor words students will meet in many subjects and books (like \"reluctant\" or \"expand\"), not words used only in this topic, and not words most [grade] students already know. For each word, copy the sentence from the text where it appears, exactly. Give a kid-friendly meaning that fits how the word is used in that sentence, and say whether students need it to understand the text or it's just good to know. Then list the topic words you skipped (like \"aqueduct\" in a canal article) and say which ones I should explain quickly while reading.",
+      "why_it_works": "You can't teach every unfamiliar word, so the choice matters. Researchers Isabel Beck and Margaret McKeown suggest focusing on \"Tier 2\" words: words mature readers use across many subjects, where students already know a simpler way to say it.",
+      "sources": [
+        {
+          "title": "Reading Rockets, Choosing Words to Teach (from Beck, McKeown, and Kucan)",
+          "url": "https://www.readingrockets.org/topics/vocabulary/articles/choosing-words-teach"
+        },
+        {
+          "title": "Colorín Colorado, Selecting Vocabulary Words to Teach English Language Learners",
+          "url": "https://www.colorincolorado.org/article/selecting-vocabulary-words-teach-english-language-learners"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/greek-and-latin-roots-word-list",
+      "title": "Greek and Latin roots word list, without the look-alikes",
+      "category": "Differentiation",
+      "grades": "5-12",
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to check word origins",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a word family list for the [Greek or Latin] root [root] ([meaning]) for my [grade] [subject] class. Give [8] real English words that truly come from this root, from familiar to harder. For each word: a short meaning, how the root's meaning shows up in it, and one sentence a [grade] student might read in [subject]. Only include words whose history really comes from this root. Then list look-alike words students might confuse with this root (words that share the letters but come from somewhere else), and say where each really comes from. If you aren't sure of a word's origin, say so instead of guessing.",
+      "why_it_works": "Knowing one root unlocks a family of words, and that's a big help for English learners and struggling readers in every subject.",
+      "sources": [
+        {
+          "title": "Edutopia, Supporting Secondary English Learners With Morphology",
+          "url": "https://www.edutopia.org/article/supporting-secondary-english-learners-morphology/"
+        },
+        {
+          "title": "Online Etymology Dictionary",
+          "url": "https://www.etymonline.com/"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/spanish-english-cognates-list",
+      "title": "Spanish-English cognates list for your unit, with the false friends marked",
+      "category": "Differentiation",
+      "grades": "K-8",
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "I teach [grade] [subject], and many of my students speak Spanish. Here is the vocabulary for our unit: [list the words]. For each word, tell me whether it has a Spanish cognate (a word with similar spelling and the same meaning) and give the Spanish word with its accent marks. Mark each one: true cognate, partial (the meaning only matches in some uses), or no cognate. Make it a table. Then list false cognates students might run into with these words or in this unit (like \"exit\" and \"éxito,\" which means success), with what each really means. Only call a word a cognate if you're sure the meaning matches; if you're not sure, say so.",
+      "why_it_works": "Colorín Colorado notes that many English words have a related word in Spanish, and that students don't use cognates automatically: they need someone to point them out.",
+      "sources": [
+        {
+          "title": "Colorín Colorado, Using Cognates",
+          "url": "https://www.colorincolorado.org/article/using-cognates"
+        },
+        {
+          "title": "Colorín Colorado, Cognates",
+          "url": "https://www.colorincolorado.org/cognates"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/dok-questions",
+      "title": "DOK questions from any text, with answer keys that quote the proof",
+      "category": "Assessment",
+      "grades": "3-12",
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to check the quotes",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Here is a text my [grade] class is reading: [paste the text]. Write [6] questions: 2 at Depth of Knowledge level 1 (find a fact stated in the text), 2 at level 2 (connect or explain ideas from different parts of the text), and 2 at level 3 (questions students could answer more than one way, where each answer can be defended with evidence from the text). For each question, give the level and one sentence on why it's that level, then an answer key that quotes the exact words from the text that prove the answer. For the level 3 questions, give the evidence for at least two different answers. Every answer must come from the text alone, not outside knowledge. Don't ask anything the text doesn't answer.",
+      "why_it_works": "Questions written fast tend to all be \"find the fact.\" Naming the levels gets you a mix, and the quoted proof lets you check the key in a minute.",
+      "sources": [
+        {
+          "title": "Karin Hess, A Guide for Using Webb's Depth of Knowledge with Common Core State Standards (Connecticut State Department of Education copy)",
+          "url": "https://portal.ct.gov/-/media/sde/mbl/documents/webbs_depth_of_knowledge.pdf"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/graph-reading-questions",
+      "title": "Graph reading questions from a real data table, with the math worked out",
+      "category": "Assessment",
+      "grades": "6-12",
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to check the math",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Here is a data table from [source]: [paste the table, with its title and units]. My [grade] [subject] class will graph it and read the graph. Write: 3 questions that can be answered just by reading the data, 2 that compare or calculate (like a difference or a rate of change), 1 that asks what might explain a pattern, and 1 about what this data can't tell us. Give an answer key using only the numbers in my table, and show the math for anything you calculate. For the \"explain\" question, give possible explanations and say what more evidence we'd need. Don't claim the data shows a cause it doesn't show.",
+      "why_it_works": "Real data is more interesting than made-up data, and it's free from places like NOAA and the Census.",
+      "sources": [
+        {
+          "title": "American Statistical Association, What's Going On in This Graph?",
+          "url": "https://www.amstat.org/what-s-going-on-in-this-graph"
+        },
+        {
+          "title": "NOAA Global Monitoring Laboratory, Mauna Loa carbon dioxide annual means (the table we tested with)",
+          "url": "https://gml.noaa.gov/ccgg/trends/data.html"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/lesson-reflection-by-voice",
+      "title": "ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes",
+      "category": "Tools",
+      "grades": "K-12",
+      "tool": "ChatGPT (any plan), or any chatbot with a microphone button",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (we pasted a typed version of a messy dictation into a plain chat)",
+      "prompt": "I just taught [lesson] to my [grade] class. Below is me talking it through, transcribed by dictation, so it's messy. Turn it into: 1) what worked and should stay, 2) what didn't work, 3) changes for tomorrow, each with how many minutes it takes, fitting in a [length]-minute lesson, and 4) a to-do list of anything I said I'd do (copies, emails, materials). Use only what I said: don't invent results or details. If something I said is unclear, list it as a question for me instead of guessing. If I said a student's name, replace it with \"a student.\" Here it is: [talk here]",
+      "why_it_works": "The best notes on a lesson happen in the 5 minutes after it, and those are the 5 minutes nobody has to type.",
+      "sources": [
+        {
+          "title": "OpenAI, ChatGPT release notes (November 20, 2026: Live Dictation)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/student-feedback-survey",
+      "title": "End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns",
+      "category": "Tools",
+      "grades": "3-12",
+      "tool": "Any chatbot for the survey, Google Forms with Gemini for the results",
+      "takes_about": "10 min, plus the time students take to answer",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (we tested the survey prompt in a plain chat; we didn't test Gemini's insights inside Google Forms)",
+      "prompt": "Write an anonymous end-of-[semester] feedback survey for my [grade] [subject] class to fill out in Google Forms. Make it [8] questions: a mix of multiple choice, 1-to-5 scales, and 2 short-answer questions. I want to learn about [what you want to know, like the pace, which activities helped, how clear the directions are, and whether students feel okay asking for help]. Don't ask for names, emails, or anything that could identify a student (like which small group they're in). Use words a [grade] student reads easily, and label both ends of every scale. Don't word any question so it pushes toward the answer I want. After each question, tell me what I'll learn from it and what I might change if the answers are bad.",
+      "why_it_works": "Students will tell you what's working if the questions are easy to answer and they know it's anonymous.",
+      "sources": [
+        {
+          "title": "Google Workspace Updates, Get actionable insights with Gemini in Google Forms (November 5, 2026)",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+        },
+        {
+          "title": "Google Docs Editors Help, Summarize and analyze responses with Gemini in Google Forms",
+          "url": "https://support.google.com/docs/answer/16231981"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student",
+      "title": "ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student",
+      "category": "Tools",
+      "grades": "6-12",
+      "tool": "ChatGPT voice (any plan), or type it in any chatbot",
+      "takes_about": "10 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (we typed the conversation in a plain chat, not out loud in voice mode)",
+      "prompt": "Play a [grade] student in my [subject] class who is confused about [concept]. You believe this: [the misconception, like \"plants get their food from the soil\"]. I'm going to explain it to you out loud. Stay in character. Ask one short question at a time, the way a real [grade] student would. If I use a word a [grade] student wouldn't know, ask what it means. Don't change your mind just because I say you're wrong: change it only when my explanation actually answers why your idea doesn't work. When I say \"stop,\" step out of character and tell me: what in my explanation changed your mind (or why nothing did), which words lost you, and one example or question I could add.",
+      "why_it_works": "You find the holes in an explanation when someone looks confused, and it's better to find them before 30 students do.",
+      "sources": [
+        {
+          "title": "OpenAI, ChatGPT release notes (November 20, 2026: retiring Advanced and Standard Voice)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "title": "OpenAI, Introducing GPT-Live (July 8, 2026)",
+          "url": "https://openai.com/index/introducing-gpt-live/"
+        }
+      ],
+      "date": "2026-12-05"
     }
   ]
 }
