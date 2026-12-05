@@ -169,6 +169,9 @@ em.grad-text, em.grad-text-light { font-style: italic; font-weight: 500; }
 .cat-tile { position: relative; display: block; overflow: hidden; border-radius: 1.5rem; padding: 1.25rem; background: linear-gradient(150deg, #fff 15%, var(--cat-tint)); border: 1px solid color-mix(in srgb, var(--cat) 15%, #fff); box-shadow: var(--lift); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s; }
 .cat-tile::after { content: "↗"; position: absolute; right: 1.25rem; top: 1.4rem; color: var(--cat); font-size: 1.25rem; }
 .cat-tile:hover { transform: translateY(-5px) rotate(-0.6deg); box-shadow: var(--lift-hover); }
+.subject-tile { display: flex; flex-direction: column; gap: 0.2rem; border-radius: 1rem; padding: 0.8rem 1rem; background: #fff; border: 1px solid var(--border); box-shadow: var(--lift); transition: transform 0.25s, border-color 0.25s; }
+.subject-tile:hover { transform: translateY(-3px); border-color: var(--green); }
+.subject-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .cat-icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; font-size: 1.5rem; background: #fff; box-shadow: 0 8px 20px -10px var(--cat); transition: transform 0.35s; }
 .cat-tile:hover .cat-icon { transform: scale(1.12) rotate(-8deg); }
 @media (min-width: 640px) { .cat-tile { padding: 1.6rem; } }
