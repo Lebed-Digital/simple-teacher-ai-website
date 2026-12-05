@@ -1,6 +1,6 @@
 import { useEffect, type CSSProperties } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { CATEGORIES, categoryOf, getIdea, ideas, stats, type Idea } from './ideas/data'
+import { CATEGORIES, SUBJECTS, categoryOf, getIdea, ideas, stats, type Idea } from './ideas/data'
 import { IdeaCard, NewsletterBand, NewsletterForm, PageShell, Stamp } from './ideas/ui'
 import { useSeoMeta } from './blog/useSeoMeta'
 
@@ -119,6 +119,19 @@ function App() {
                   <span className="mt-4 block font-serif text-lg font-semibold leading-tight text-[var(--heading)] sm:text-xl">{name}</span>
                   <span className="mt-1 block text-sm text-[var(--muted)]">{c.blurb}</span>
                   <span className="mt-4 block text-xs font-bold uppercase tracking-[0.12em] text-[var(--cat)]">{n} ideas →</span>
+                </Link>
+              )
+            })}
+          </div>
+          <p className="eyebrow mt-8">Or start with your subject</p>
+          <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            {SUBJECTS.map((name) => {
+              const n = ideas.filter((i) => i.subjects.includes(name)).length
+              if (!n) return null
+              return (
+                <Link key={name} to={`/ideas?sub=${encodeURIComponent(name)}`} className="subject-tile">
+                  <span className="font-serif text-base font-semibold text-[var(--heading)]">{name}</span>
+                  <span className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--green)]">{n} {n === 1 ? 'idea' : 'ideas'} →</span>
                 </Link>
               )
             })}
