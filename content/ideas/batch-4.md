@@ -191,25 +191,32 @@ Key: A forgot that "dividing by -4 reverses the inequality." B should "subtract 
 
 ## CLASSROOM ROUTINES
 
-### 8. Morning meeting questions for December that every child can answer
+### 8. Morning meeting questions for December and January that every child can answer
 **Category:** Classroom routines · **Grades:** K-5 · **Tool:** Any chatbot · **Takes about:** 3 min · **Slug:** morning-meeting-questions
 
 **Prompt:**
-> Write [20] morning meeting sharing questions for my [grade] class for the weeks before winter break. Every child must be able to answer every question, whether or not their family celebrates a holiday, travels, or gives gifts. So no questions about presents, trips, holiday plans, or things a family buys, and no questions that make a child explain their family. Mix the kinds: some silly, some about school, some about favorites, some "would you rather." Keep each question under 15 words, in words a [grade] student can read. After the list, check each question against these rules and list any that could leave a child out, with a fix.
+> Write [20] morning meeting sharing questions for my [grade] class for [the weeks before winter break, or the first weeks back in January]. Every child must be able to answer every question, whether or not their family celebrates a holiday, travels, or gives gifts. So no questions about presents, trips, holiday plans, what they did over break, new year plans, or things a family buys, and no questions that make a child explain their family. Mix the kinds: some silly, some about school, some about favorites, some "would you rather." Include a few that fit the time of year, like winter or getting back into the class routine, as long as every child can still answer them. Keep each question under 15 words, in words a [grade] student can read. After the list, check each question against these rules and list any that could leave a child out, with a fix.
 
-**Why it works:** "What are you doing over break?" is a hard question for the child whose break means no trip, no gifts, or a hard time at home. Ruling those questions out up front gets you a list where every kid can talk. Responsive Classroom asks teachers to keep holiday sharing themes "open-ended enough to include students of all cultures." This prompt goes a step further and skips home and family topics entirely, so you can save those for a time when you know your class well.
+**Why it works:** "What are you doing over break?" is a hard question for the child whose break means no trip, no gifts, or a hard time at home. The first week back has the same trap: "What did you do over break?" Ruling those questions out up front gets you a list where every kid can talk. Responsive Classroom asks teachers to keep holiday sharing themes "open-ended enough to include students of all cultures." This prompt goes a step further and skips home and family topics entirely, so you can save those for a time when you know your class well.
 
-**Example from our test (3rd grade):**
+**Example from our test (3rd grade, December):**
 
 - "If your pencil could talk, what would it say?"
+- "Would you rather hear a penguin sing or see a snowman dance?"
+- "If a snowflake could talk, what would it say?"
+- "How could we help a new student feel welcome?"
+
+**Example from our test (3rd grade, January):**
+
+- "What would you draw on a welcome-back sign for our class?"
+- "If a frog joined our class, what job could it do?"
 - "Would you rather hop like a frog or waddle like a duck?"
-- "What face would you draw on a snowflake?"
-- "What could we do to welcome someone new to our class?"
+- "If winter had a sound, what would it be?"
 
 **We tested it: worked first try.**
-- **What came back:** 20 questions, all under 15 words and easy for a 3rd grader to read. We checked every one against the rules: none asked about presents, trips, holiday plans, money, or family. They were a good mix of silly, school, favorites, and would-you-rather.
-- **What it got wrong:** Nothing. Its own check said it "found no questions that need a fix," and this time that was true. Don't count on that: always read the list yourself.
-- **Your check:** The questions aren't very December. Only the snowflake one is wintry. If you want more of a season feel, ask for a few about cold weather or snow, then check that they still work for every child.
+- **What came back:** We ran it three ways: 3rd grade before winter break, 3rd grade for January, and kindergarten for January. Each gave 20 questions, all under 15 words. We read every one against the rules: none asked about presents, trips, holiday plans, what they did over break, new year plans, money, or family. Each list mixed silly, school, favorites, and would-you-rather, and the winter and back-in-class questions (a snowflake that talks, a welcome-back sign) were easy for every child to answer.
+- **What it got wrong:** Nothing that broke a rule. Its own check was fussier than it needed to be. It flagged questions like "Would you rather hop like a frog or waddle like a duck?" because a child might not be able to hop, even though children can answer with words. Some of its suggested fixes were no better than the original. This is a list you read as the teacher, not a verdict you accept.
+- **Your check:** Read all 20 yourself, and swap out any question that would not work for your class. For kindergarten, you read the questions aloud, so the reading-level line matters less. For a stronger winter feel, ask for more cold-weather questions and check that they still work for every child, including children who have never seen snow.
 
 **Source:** [Responsive Classroom, Handling the Holidays: Morning Meeting Sharing](https://www.responsiveclassroom.org/handling-the-holidays-morning-meeting-sharing/)
 
