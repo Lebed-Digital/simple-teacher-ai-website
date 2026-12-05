@@ -4,8 +4,13 @@ import { useSeoMeta } from '../blog/useSeoMeta'
 import { CATEGORIES, ideas, stats } from './data'
 import { IdeaCard, NewsletterBand, PageShell } from './ui'
 
+// The newest batch is whatever the highest batch number in ideas.json is, so the button updates itself every week.
+const latestBatch = Math.max(...ideas.map((i) => i.batch))
+const newCount = ideas.filter((i) => i.batch === latestBatch).length
+
 const FILTERS = [
   { key: '', label: 'All' },
+  { key: 'new', label: `Newest (${newCount})` },
   { key: 'fixed', label: 'Fixed + retested' },
   { key: 'first-try', label: 'Worked first try' },
 ] as const
@@ -35,6 +40,7 @@ export function IdeasPage() {
     const words = normalize(q).split(' ').filter(Boolean)
     return ideas.filter((i) => {
       if (cat && i.category !== cat) return false
+      if (show === 'new' && i.batch !== latestBatch) return false
       if (show === 'fixed' && i.status !== 'fixed') return false
       if (show === 'first-try' && i.status !== 'first-try') return false
       const hay = normalize(`${i.title} ${i.category} ${i.tool} ${i.grades} ${i.summary} ${i.prompt}`)
