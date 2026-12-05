@@ -34,7 +34,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 2. Worked examples practice page: one solved, then one for them
-**Category:** Planning · **Grades:** 2-12 · **Tool:** Any chatbot · **Takes about:** 3 min · **Slug:** worked-examples-practice-page
+**Category:** Planning · **Grades:** 2-12 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 3 min · **Slug:** worked-examples-practice-page
 
 **Prompt:**
 > I'm teaching [skill] to [grade] students. Make a practice page that alternates: a worked example, then a similar problem for students, then another worked example, then a similar problem, 4 pairs in all. Each worked example shows every step with one short sentence saying why. Make the third and fourth worked examples only half done, so students finish the last steps. Get a little harder each pair. Give each student problem a different answer from the worked example right before it, so nobody can just copy the answer. Write math as plain text, like 3 x 4. Solve every problem yourself, make sure each has exactly one correct answer, and give me an answer key at the end. In the key, show each pair's two answers side by side, and change any student problem whose answer matches its example.
@@ -87,7 +87,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 5. Plan the stopping points for a read-aloud
-**Category:** Planning · **Grades:** K-5 · **Tool:** Any chatbot · **Takes about:** 3 min
+**Category:** Planning · **Grades:** K-5 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 3 min
 
 **Prompt:**
 > Here is a story I'm reading aloud to my [grade] class: [paste the text, or today's pages]. Pick 4 stopping points. For each, quote the exact sentence I should stop after, and give one turn-and-talk question that makes partners think (predict, infer, or explain a character's choice), not just recall. Add one model answer so I can show what a good answer sounds like. Each question and answer can only use what has happened in the story so far, so nothing gets spoiled. Only use what's in the text I pasted, and quote it word for word.
@@ -190,7 +190,7 @@ That is the core of a Frayer model: a kid-friendly definition, an example, and a
 ---
 
 ### 10. Fluency passages with word counts, about anything your class likes
-**Category:** Differentiation · **Grades:** 1-5 · **Tool:** Any chatbot · **Takes about:** 5 min plus your count check · **Slug:** fluency-passages-with-word-count
+**Category:** Differentiation · **Grades:** 1-5 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min plus your count check · **Slug:** fluency-passages-with-word-count
 
 **Prompt:**
 > Write a [number]-word fluency passage for [grade] students about [topic], at a [grade] reading level. Vary the sentence lengths like a real story: some short, some long. Put one sentence per row, and at the end of each row write the running total of words so far in brackets, like [12]. Count hyphenated words and numbers as one word each. When you're done, count the whole passage again word by word and fix any total that's wrong. Then give me 3 short comprehension questions.
@@ -262,7 +262,7 @@ The answer key came back too: 7, 8, 9, 5 for the blanks, 24 for the secret numbe
 ---
 
 ### 13. Sort a stack of math exit tickets by mistake
-**Category:** Assessment · **Grades:** 1-12 · **Tool:** Your district-approved chatbot · **Takes about:** 5 min (most of it typing answers)
+**Category:** Assessment · **Grades:** 1-12 · **Subject:** Math · **Tool:** Your district-approved chatbot · **Takes about:** 5 min (most of it typing answers)
 
 **Privacy first:** this card is for short answers like "4 x 6 = 24," not written responses. Type the answers only, numbered 1, 2, 3, with no names, initials, or anything a child wrote about themselves. If an answer says something personal, leave it out. Real student work, even without names, is still a school record, so use the tool your district approved.
 

@@ -129,6 +129,8 @@ const ideas = cards.filter(published).map((c) => {
     title: c.title,
     category: c.meta.category ?? 'Other',
     grades: c.meta.grades ?? '',
+    // No Subject on a card means it works for any subject. Otherwise a comma-separated list, e.g. "Reading and writing, Social studies".
+    subjects: c.meta.subject ? c.meta.subject.split(/\s*,\s*/) : [],
     tool: c.meta.tool ?? '',
     time: c.meta['takes about'] ?? '',
     status: c.test?.status ?? 'untested',
@@ -143,9 +145,13 @@ const ideas = cards.filter(published).map((c) => {
   }
 })
 
+// Keep this list in sync with SUBJECTS in src/ideas/data.ts.
+const SUBJECTS = ['Math', 'Reading and writing', 'Science', 'Social studies', 'Languages and ELL']
+
 // Sanity checks: a broken parse should fail the build, not ship empty cards.
 for (const i of ideas) {
   if (!i.title || !i.category || !i.segments.length) throw new Error(`Bad card parse: ${i.id} ${i.title}`)
+  for (const s of i.subjects) if (!SUBJECTS.includes(s)) throw new Error(`Unknown subject "${s}" on ${i.id}. Use one of: ${SUBJECTS.join(', ')}`)
   if (JSON.stringify(i).includes('—')) throw new Error(`Em dash in ${i.id}`)
 }
 
@@ -158,7 +164,7 @@ const feed = {
   updated: ideas.map((i) => i.date).sort().at(-1),
   privacy: 'Never put student names or identifying details into an AI tool. Use your district-approved tool.',
   items: ideas.map((i) => ({
-    url: `${SITE}/ideas/${i.slug}`, title: i.title, category: i.category, grades: i.grades, tool: i.tool, takes_about: i.time,
+    url: `${SITE}/ideas/${i.slug}`, title: i.title, category: i.category, grades: i.grades, subjects: i.subjects.length ? i.subjects : ['Any subject'], tool: i.tool, takes_about: i.time,
     tested: i.status !== 'untested', verdict: i.verdict, verdict_detail: i.verdictDetail, prompt: i.prompt || null,
     why_it_works: i.summary, sources: i.sources, date: i.date,
   })),
@@ -176,7 +182,7 @@ write('public/llms.txt', between(read('public/llms.txt'), 'llms.txt', [
   '',
   `Machine-readable feed with every prompt and test verdict: ${SITE}/ideas.json`,
   '',
-  ...ideas.map((i) => `- [${i.title}](${SITE}/ideas/${i.slug}): ${i.category}, ${i.grades}. ${i.verdict}.`),
+  ...ideas.map((i) => `- [${i.title}](${SITE}/ideas/${i.slug}): ${[i.category, i.grades, ...i.subjects].join(', ')}. ${i.verdict}.`),
 ].join('\n')))
 
 write('public/sitemap.xml', between(read('public/sitemap.xml'), 'sitemap', [

@@ -17,7 +17,7 @@ Researched 2026-11-21. Revised after a Codex review, then every prompt that coul
 ## PLANNING
 
 ### 1. Socratic seminar questions from your text, with quotes students can defend
-**Category:** Planning · **Grades:** 8-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** socratic-seminar-questions
+**Category:** Planning · **Grades:** 8-12 · **Subject:** Reading and writing, Social studies · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** socratic-seminar-questions
 
 **Prompt:**
 > My [grade] [subject] class is holding a Socratic seminar on this text: [title, author, and the text or excerpt]. Write 6 open-ended seminar questions about it: 2 opening questions anyone who read it can answer, 2 core questions that need close reading, and 2 closing questions that connect the text to students' lives or the world today. Every question must have more than one reasonable answer a student could defend with the text, so ask why or how, not just what happened. For each opening and core question, give 2 different answers a student could defend, each backed by a short quote from the text copied word for word. Don't use any quote that isn't in the text I pasted. Then give me 3 follow-up questions I can ask when the discussion stalls.
@@ -41,7 +41,7 @@ Researched 2026-11-21. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 2. Which one doesn't belong? Math warm-ups where every choice has a reason
-**Category:** Planning · **Grades:** 2-8 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the reasons · **Slug:** which-one-doesnt-belong-math
+**Category:** Planning · **Grades:** 2-8 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the reasons · **Slug:** which-one-doesnt-belong-math
 
 **Prompt:**
 > Make 5 "Which one doesn't belong?" sets for my [grade] math class. We are working on [skill]. Each set has 4 numbers, equations, or expressions, labeled A, B, C, D. Every one of the 4 must be able to be the one that doesn't belong, each for a different math reason. For each letter, give the reason in one sentence a student could say. Check every reason against all 4 items: it must be true of that item and false for the other 3. Then make a table with one row per set and one column per letter, showing each reason, so I can check them fast. Write math as plain text, like 3/4. If you can't find a real reason for one letter, say so instead of forcing one.
@@ -67,7 +67,7 @@ A: 6 x 6, B: 4 x 5, C: 3 x 7, D: 2 x 8
 ---
 
 ### 3. Counterclaim and rebuttal examples: the other side's best argument, then three answers to rank
-**Category:** Planning · **Grades:** 7-12 · **Tool:** Any chatbot · **Takes about:** 4 min · **Slug:** counterclaim-rebuttal-examples
+**Category:** Planning · **Grades:** 7-12 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 4 min · **Slug:** counterclaim-rebuttal-examples
 
 **Prompt:**
 > My [grade] students are writing argument essays on this question: [question]. Here is the claim a typical student will make: [claim]. Write the strongest counterclaim a thoughtful person on the other side would make, in 2 to 3 sentences. Don't make it a straw man. Then write 3 rebuttals of different strength for students to rank: a weak one that sounds like a real student wrote it: it disagrees but never answers the counterclaim's actual point, a medium one that answers the counterclaim with no evidence, and a strong one that admits what is true in the counterclaim, then answers it with a reason and the kind of evidence a student could find. Put them in mixed order and don't label them. Then give me an answer key explaining the ranking. Don't use any statistics or studies: where evidence belongs, write [find a source for: what to look up]. Keep each rebuttal under [60] words.
@@ -164,7 +164,7 @@ Weak rebuttal: "I still think we should start later because it’s hard to pay a
 ---
 
 ### 7. Test corrections template for math: the mistakes students really make, and a redo problem
-**Category:** Assessment · **Grades:** 7-12 · **Tool:** Any chatbot · **Takes about:** 6 min, plus 5 min to work the problems · **Slug:** test-corrections-template
+**Category:** Assessment · **Grades:** 7-12 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 6 min, plus 5 min to work the problems · **Slug:** test-corrections-template
 
 **Prompt:**
 > Here are [5] questions from my [grade] [course] test, with the correct answers: [paste]. Make a one-page test corrections sheet. For each question, show the 2 most common wrong answers students get, and for each one, write the wrong work the way a student would, step by step, so students can find the step where it went wrong. Each wrong answer must come from a real misunderstanding (like a sign error or distributing to only one term), not a random slip. Do the mistaken steps yourself to make sure they lead to that wrong answer. Under each question, leave three short lines for students: "My mistake," "Why it's wrong," and "My redo." End with one new practice problem per question, like the original but not a copy. Put all answers in a separate key. Write math as plain text, like x^2. Solve every problem yourself and make sure each has exactly one correct answer.

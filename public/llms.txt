@@ -30,15 +30,15 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Turn a lesson into a slide deck draft](https://www.simpleteacherai.com/ideas/turn-a-lesson-into-a-slide-deck-draft): Planning, 3-12. Worked first try.
 - [Know the likely mix-ups before you teach](https://www.simpleteacherai.com/ideas/know-the-likely-mix-ups-before-you-teach): Planning, K-12. Worked first try.
 - [Kid-friendly "I can" statements from any standard](https://www.simpleteacherai.com/ideas/i-can-statements-from-standards): Planning, K-8. Works after a fix.
-- [One passage, three versions](https://www.simpleteacherai.com/ideas/one-passage-three-versions): Differentiation, 2-12. Works, needs your edit.
-- [Decodable text generator: a custom decodable story in 10 minutes](https://www.simpleteacherai.com/ideas/decodable-text-generator): Differentiation, K-3. Works, needs your edit.
-- [Word problem generator: problems about what your class cares about](https://www.simpleteacherai.com/ideas/word-problem-generator): Differentiation, 1-8. Works after a fix.
+- [One passage, three versions](https://www.simpleteacherai.com/ideas/one-passage-three-versions): Differentiation, 2-12, Reading and writing. Works, needs your edit.
+- [Decodable text generator: a custom decodable story in 10 minutes](https://www.simpleteacherai.com/ideas/decodable-text-generator): Differentiation, K-3, Reading and writing. Works, needs your edit.
+- [Word problem generator: problems about what your class cares about](https://www.simpleteacherai.com/ideas/word-problem-generator): Differentiation, 1-8, Math. Works after a fix.
 - [Make the directions readable for everyone](https://www.simpleteacherai.com/ideas/make-the-directions-readable-for-everyone): Differentiation, K-12. Works, needs your edit.
 - [Plan reteach groups from your quiz results](https://www.simpleteacherai.com/ideas/plan-reteach-groups-from-your-quiz-results): Differentiation, K-12. Worked first try.
 - [Exit ticket examples with answers, and what a wrong answer means](https://www.simpleteacherai.com/ideas/exit-ticket-examples): Assessment, K-12. Worked first try.
 - [Multiple choice where the wrong answers mean something](https://www.simpleteacherai.com/ideas/multiple-choice-where-the-wrong-answers-mean-something): Assessment, 3-12. Works after a fix.
 - [A rubric from your assignment directions](https://www.simpleteacherai.com/ideas/a-rubric-from-your-assignment-directions): Assessment, 2-12. Worked first try.
-- [First-draft feedback on writing, using your rubric](https://www.simpleteacherai.com/ideas/first-draft-feedback-on-writing-using-your-rubric): Feedback, 3-12. Worked first try.
+- [First-draft feedback on writing, using your rubric](https://www.simpleteacherai.com/ideas/first-draft-feedback-on-writing-using-your-rubric): Feedback, 3-12, Reading and writing. Worked first try.
 - [A report card comment bank (no student data needed)](https://www.simpleteacherai.com/ideas/a-report-card-comment-bank-no-student-data-needed): Feedback, K-8. Works after a fix.
 - [Weekly family newsletter from your scribbled notes](https://www.simpleteacherai.com/ideas/weekly-family-newsletter-from-your-scribbled-notes): Parent communication, K-8. Worked first try.
 - [Translate a family message, carefully](https://www.simpleteacherai.com/ideas/translate-a-family-message-carefully): Parent communication, K-12. Works after a fix.
@@ -46,64 +46,64 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Cool down an email before you hit send](https://www.simpleteacherai.com/ideas/cool-down-an-email-before-you-hit-send): Parent communication, K-12. Worked first try.
 - [Explain school jargon to families in plain English](https://www.simpleteacherai.com/ideas/explain-school-jargon-to-families-in-plain-english): Parent communication, K-12. Worked first try.
 - [An assembly ate 20 minutes. Shrink tomorrow's lesson.](https://www.simpleteacherai.com/ideas/an-assembly-ate-20-minutes-shrink-tomorrows-lesson): Planning, K-12. Worked first try.
-- [Worked examples practice page: one solved, then one for them](https://www.simpleteacherai.com/ideas/worked-examples-practice-page): Planning, 2-12. Works after a fix.
+- [Worked examples practice page: one solved, then one for them](https://www.simpleteacherai.com/ideas/worked-examples-practice-page): Planning, 2-12, Math. Works after a fix.
 - [Hear the hardest questions before your students ask them](https://www.simpleteacherai.com/ideas/hear-the-hardest-questions-before-your-students-ask-them): Planning, 2-12. Worked first try.
 - [Find the blind spots in your lesson plan](https://www.simpleteacherai.com/ideas/find-the-blind-spots-in-your-lesson-plan): Planning, K-12. Worked first try.
-- [Plan the stopping points for a read-aloud](https://www.simpleteacherai.com/ideas/plan-the-stopping-points-for-a-read-aloud): Planning, K-5. Worked first try.
+- [Plan the stopping points for a read-aloud](https://www.simpleteacherai.com/ideas/plan-the-stopping-points-for-a-read-aloud): Planning, K-5, Reading and writing. Worked first try.
 - [Frayer model vocabulary: kid-friendly definitions, examples, and nonexamples](https://www.simpleteacherai.com/ideas/frayer-model-examples-nonexamples): Planning, K-8. Worked first try.
 - [A 10-minute reteach that comes at it a different way](https://www.simpleteacherai.com/ideas/a-10-minute-reteach-that-comes): Differentiation, K-8. Worked first try.
 - [Same goal, two ways in: make practice easier to start without making it easier](https://www.simpleteacherai.com/ideas/same-goal-two-ways-in-make-practice-easier): Differentiation, 2-12. Works after a fix.
 - [Sentence frames for discussion, at three levels](https://www.simpleteacherai.com/ideas/sentence-frames-for-discussion): Differentiation, K-12. Worked first try.
-- [Fluency passages with word counts, about anything your class likes](https://www.simpleteacherai.com/ideas/fluency-passages-with-word-count): Differentiation, 1-5. Works after a fix.
+- [Fluency passages with word counts, about anything your class likes](https://www.simpleteacherai.com/ideas/fluency-passages-with-word-count): Differentiation, 1-5, Reading and writing. Works after a fix.
 - [Early finisher choice board that still practices the skill](https://www.simpleteacherai.com/ideas/early-finisher-choice-board): Differentiation, K-8. Worked first try.
 - [Find the mistake: realistic wrong answers for kids to fix](https://www.simpleteacherai.com/ideas/find-the-mistake-realistic-wrong-answers-for-kids): Assessment, 2-12. Worked first try.
-- [Sort a stack of math exit tickets by mistake](https://www.simpleteacherai.com/ideas/sort-a-stack-of-math-exit-tickets-by-mistake): Assessment, 1-12. Works after a fix.
+- [Sort a stack of math exit tickets by mistake](https://www.simpleteacherai.com/ideas/sort-a-stack-of-math-exit-tickets-by-mistake): Assessment, 1-12, Math. Works after a fix.
 - [Free social story generator for a classroom routine](https://www.simpleteacherai.com/ideas/social-story-generator-classroom-routine): Classroom routines, PreK-5. Works after a fix.
 - [A study buddy that's told not to do the homework](https://www.simpleteacherai.com/ideas/a-study-buddy-thats-told-not-to-do): Students and AI, 3-12. Works after a fix.
 - [Tell students exactly how they may use AI on this assignment](https://www.simpleteacherai.com/ideas/tell-students-exactly-how-they-may-use-ai): Students and AI, 4-12. Worked first try.
 - [Catch the AI's mistakes: a 10-minute AI literacy warm-up](https://www.simpleteacherai.com/ideas/catch-the-ais-mistakes-a-10-minute-ai-literacy): Students and AI, 3-12. Works after a fix.
 - [Tell families how your class uses AI, in plain words](https://www.simpleteacherai.com/ideas/tell-families-how-your-class-uses-ai-in-plain): Parent communication, K-12. Worked first try.
 - [Check your unit's order for missing steps](https://www.simpleteacherai.com/ideas/unit-plan-sequence-check): Planning, K-12. Worked first try.
-- [Lab safety check: find the hazards in a lab procedure before students run it](https://www.simpleteacherai.com/ideas/lab-safety-procedure-check): Planning, 6-12. Worked first try.
-- [Claim, evidence, reasoning example: a strong and a weak CER paragraph from your own lab data](https://www.simpleteacherai.com/ideas/claim-evidence-reasoning-example): Planning, 5-10. Worked first try.
-- [Number talks for the week: one problem a day, with the strategies kids will use](https://www.simpleteacherai.com/ideas/number-talks-problems): Planning, K-8. Works after a fix.
+- [Lab safety check: find the hazards in a lab procedure before students run it](https://www.simpleteacherai.com/ideas/lab-safety-procedure-check): Planning, 6-12, Science. Worked first try.
+- [Claim, evidence, reasoning example: a strong and a weak CER paragraph from your own lab data](https://www.simpleteacherai.com/ideas/claim-evidence-reasoning-example): Planning, 5-10, Science. Worked first try.
+- [Number talks for the week: one problem a day, with the strategies kids will use](https://www.simpleteacherai.com/ideas/number-talks-problems): Planning, K-8, Math. Works after a fix.
 - [Guided notes template from your own slides](https://www.simpleteacherai.com/ideas/guided-notes-template): Differentiation, 4-12. Works after a fix.
 - [Spaced review warm-ups from what you've already taught](https://www.simpleteacherai.com/ideas/retrieval-practice-warm-ups): Assessment, 3-12. Works after a fix.
 - [Study guide template that matches your test without giving it away](https://www.simpleteacherai.com/ideas/study-guide-template): Assessment, 4-12. Worked first try.
-- [Primary source comparison questions with a quote-proof answer key](https://www.simpleteacherai.com/ideas/primary-source-comparison-questions): Assessment, 6-12. Worked first try.
+- [Primary source comparison questions with a quote-proof answer key](https://www.simpleteacherai.com/ideas/primary-source-comparison-questions): Assessment, 6-12, Social studies. Worked first try.
 - [Move the thinking where you can see it: redesign an assignment students could hand to a chatbot](https://www.simpleteacherai.com/ideas/redesign-assignment-for-ai): Assessment, 6-12. Works after a fix.
-- [National History Day banned generative AI. Sort what's allowed for your students.](https://www.simpleteacherai.com/ideas/national-history-day-ai-rules): Students and AI, 6-12. Worked first try.
+- [National History Day banned generative AI. Sort what's allowed for your students.](https://www.simpleteacherai.com/ideas/national-history-day-ai-rules): Students and AI, 6-12, Social studies. Worked first try.
 - [Guided Learning in Google Classroom: write the one source Gemini will teach from](https://www.simpleteacherai.com/ideas/guided-learning-google-classroom): Students and AI, 3-12. Worked first try.
-- [Socratic seminar questions from your text, with quotes students can defend](https://www.simpleteacherai.com/ideas/socratic-seminar-questions): Planning, 8-12. Worked first try.
-- [Which one doesn't belong? Math warm-ups where every choice has a reason](https://www.simpleteacherai.com/ideas/which-one-doesnt-belong-math): Planning, 2-8. Worked first try.
-- [Counterclaim and rebuttal examples: the other side's best argument, then three answers to rank](https://www.simpleteacherai.com/ideas/counterclaim-rebuttal-examples): Planning, 7-12. Works after a fix.
+- [Socratic seminar questions from your text, with quotes students can defend](https://www.simpleteacherai.com/ideas/socratic-seminar-questions): Planning, 8-12, Reading and writing, Social studies. Worked first try.
+- [Which one doesn't belong? Math warm-ups where every choice has a reason](https://www.simpleteacherai.com/ideas/which-one-doesnt-belong-math): Planning, 2-8, Math. Worked first try.
+- [Counterclaim and rebuttal examples: the other side's best argument, then three answers to rank](https://www.simpleteacherai.com/ideas/counterclaim-rebuttal-examples): Planning, 7-12, Reading and writing. Works after a fix.
 - [Answer key checker: catch wrong answers before 120 copies go out](https://www.simpleteacherai.com/ideas/answer-key-checker): Assessment, 3-12. Worked first try.
 - [Review game questions for the day before break that still make kids think](https://www.simpleteacherai.com/ideas/review-game-questions): Assessment, 3-12. Worked first try.
 - [Flashcards from your own lesson notes](https://www.simpleteacherai.com/ideas/flashcards-from-notes): Assessment, 3-12. Works after a fix.
-- [Test corrections template for math: the mistakes students really make, and a redo problem](https://www.simpleteacherai.com/ideas/test-corrections-template): Assessment, 7-12. Worked first try.
+- [Test corrections template for math: the mistakes students really make, and a redo problem](https://www.simpleteacherai.com/ideas/test-corrections-template): Assessment, 7-12, Math. Worked first try.
 - [Morning meeting questions for December that every child can answer](https://www.simpleteacherai.com/ideas/morning-meeting-questions): Classroom routines, K-5. Worked first try.
 - [Hour of AI is live: a 15-minute unplugged warm-up on how computers learn from examples](https://www.simpleteacherai.com/ideas/hour-of-ai-unplugged-activity): Students and AI, 3-8. Worked first try.
 - [Assign Copilot from a Teams assignment: write the starter prompt it needs](https://www.simpleteacherai.com/ideas/teams-assignment-copilot-starter-prompt): Students and AI, 7-12. Works after a fix.
 - [Your Gemini Gems are turning into skills. Tighten the instructions now.](https://www.simpleteacherai.com/ideas/gemini-gems-to-skills): Tools, K-12. Works after a fix.
-- [Readers theater scripts from the text you're already teaching](https://www.simpleteacherai.com/ideas/readers-theater-scripts): Planning, 2-5. Works after a fix.
-- [Analogies for teaching science, and where each one breaks](https://www.simpleteacherai.com/ideas/analogies-for-teaching-science): Planning, 6-12. Works after a fix.
+- [Readers theater scripts from the text you're already teaching](https://www.simpleteacherai.com/ideas/readers-theater-scripts): Planning, 2-5, Reading and writing. Works after a fix.
+- [Analogies for teaching science, and where each one breaks](https://www.simpleteacherai.com/ideas/analogies-for-teaching-science): Planning, 6-12, Science. Works after a fix.
 - [Station rotation plan from one learning goal, with the materials math done](https://www.simpleteacherai.com/ideas/station-rotation-plan): Planning, 6-12. Works after a fix.
-- [Sentence combining exercises from your own unit](https://www.simpleteacherai.com/ideas/sentence-combining-exercises): Planning, 4-10. Works after a fix.
+- [Sentence combining exercises from your own unit](https://www.simpleteacherai.com/ideas/sentence-combining-exercises): Planning, 4-10, Reading and writing. Works after a fix.
 - [Standards alignment check: does your lesson make students do what the standard says?](https://www.simpleteacherai.com/ideas/standards-alignment-check): Planning, 3-12. Worked first try.
 - [Accessible worksheet check: what makes this page hard to read or use?](https://www.simpleteacherai.com/ideas/accessible-worksheet-check): Differentiation, K-12. Worked first try.
 - [Peer feedback form with sentence starters tied to your rubric](https://www.simpleteacherai.com/ideas/peer-feedback-form): Feedback, 6-12. Works after a fix.
 - [Brag sheet for recommendation letters: questions that get you real stories](https://www.simpleteacherai.com/ideas/brag-sheet-recommendation-letter): Feedback, 11-12. Worked first try.
-- [Literacy centers rotation schedule for K-2, with picture-cue directions](https://www.simpleteacherai.com/ideas/literacy-centers-rotation-schedule): Classroom routines, K-2. Worked first try.
+- [Literacy centers rotation schedule for K-2, with picture-cue directions](https://www.simpleteacherai.com/ideas/literacy-centers-rotation-schedule): Classroom routines, K-2, Reading and writing. Worked first try.
 - [Gemini now lets you preview and edit the file in the chat: a printable worksheet as a Google Doc](https://www.simpleteacherai.com/ideas/gemini-worksheet-google-doc): Tools, K-12. Worked first try.
 - [Gemini's immersive explorations: a question guide so students explore with a purpose](https://www.simpleteacherai.com/ideas/gemini-immersive-explorations-guide): Tools, 6-12. Works after a fix.
-- [Numberless word problems: the story first, the numbers one at a time](https://www.simpleteacherai.com/ideas/numberless-word-problems): Planning, 1-5. Works after a fix.
-- [Anchor phenomenon examples for your next science unit, with the questions kids will ask](https://www.simpleteacherai.com/ideas/anchor-phenomenon-examples): Planning, 6-12. Works after a fix.
+- [Numberless word problems: the story first, the numbers one at a time](https://www.simpleteacherai.com/ideas/numberless-word-problems): Planning, 1-5, Math. Works after a fix.
+- [Anchor phenomenon examples for your next science unit, with the questions kids will ask](https://www.simpleteacherai.com/ideas/anchor-phenomenon-examples): Planning, 6-12, Science. Works after a fix.
 - [Project calendar template that works around your days off](https://www.simpleteacherai.com/ideas/project-calendar-template): Planning, 6-12. Worked first try.
-- [Tier 2 vocabulary words: pick the words worth teaching from any text](https://www.simpleteacherai.com/ideas/tier-2-vocabulary-words): Differentiation, 3-8. Worked first try.
-- [Greek and Latin roots word list, without the look-alikes](https://www.simpleteacherai.com/ideas/greek-and-latin-roots-word-list): Differentiation, 5-12. Worked first try.
-- [Spanish-English cognates list for your unit, with the false friends marked](https://www.simpleteacherai.com/ideas/spanish-english-cognates-list): Differentiation, K-8. Worked first try.
-- [DOK questions from any text, with answer keys that quote the proof](https://www.simpleteacherai.com/ideas/dok-questions): Assessment, 3-12. Works after a fix.
-- [Graph reading questions from a real data table, with the math worked out](https://www.simpleteacherai.com/ideas/graph-reading-questions): Assessment, 6-12. Worked first try.
+- [Tier 2 vocabulary words: pick the words worth teaching from any text](https://www.simpleteacherai.com/ideas/tier-2-vocabulary-words): Differentiation, 3-8, Reading and writing. Worked first try.
+- [Greek and Latin roots word list, without the look-alikes](https://www.simpleteacherai.com/ideas/greek-and-latin-roots-word-list): Differentiation, 5-12, Reading and writing. Worked first try.
+- [Spanish-English cognates list for your unit, with the false friends marked](https://www.simpleteacherai.com/ideas/spanish-english-cognates-list): Differentiation, K-8, Languages and ELL. Worked first try.
+- [DOK questions from any text, with answer keys that quote the proof](https://www.simpleteacherai.com/ideas/dok-questions): Assessment, 3-12, Reading and writing. Works after a fix.
+- [Graph reading questions from a real data table, with the math worked out](https://www.simpleteacherai.com/ideas/graph-reading-questions): Assessment, 6-12, Math, Science. Worked first try.
 - [ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes](https://www.simpleteacherai.com/ideas/lesson-reflection-by-voice): Tools, K-12. Worked first try.
 - [End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns](https://www.simpleteacherai.com/ideas/student-feedback-survey): Tools, 3-12. Worked first try.
 - [ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student](https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student): Tools, 6-12. Worked first try.
