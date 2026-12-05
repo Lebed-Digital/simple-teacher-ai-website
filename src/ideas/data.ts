@@ -12,6 +12,8 @@ export type Idea = {
   title: string
   category: string
   grades: string
+  // Empty means the idea works for any subject.
+  subjects: string[]
   tool: string
   time: string
   status: Status
@@ -45,7 +47,10 @@ export const CATEGORIES: Record<string, { icon: string; color: string; tint: str
   Tools: { icon: '🧰', color: '#0f766e', tint: '#d5f5f0', blurb: 'Free plans and new features' },
 }
 
-export const categoryOf = (name: string) => CATEGORIES[name] ?? { icon: '✨', color: '#2544d8', tint: '#e6eafd', blurb: '' }
+// Keep this list in sync with SUBJECTS in scripts/build-ideas.mjs.
+export const SUBJECTS = ['Math', 'Reading and writing', 'Science', 'Social studies', 'Languages and ELL'] as const
+
+export const categoryOf =(name: string) => CATEGORIES[name] ?? { icon: '✨', color: '#2544d8', tint: '#e6eafd', blurb: '' }
 
 export const stats = {
   total: ideas.length,

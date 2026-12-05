@@ -77,6 +77,7 @@ export function IdeaCard({ idea, style }: { idea: Idea; style?: CSSProperties })
       <div className="card-verdict"><Stamp status={idea.status} /></div>
       <dl className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-5 text-xs font-semibold text-[var(--muted)]">
         <div className="flex gap-1"><dt className="sr-only">Grades</dt><dd>🎒 {idea.grades}</dd></div>
+        {idea.subjects.length > 0 && <div className="flex gap-1"><dt className="sr-only">Subject</dt><dd>📚 {idea.subjects.join(', ')}</dd></div>}
         <div className="flex gap-1"><dt className="sr-only">Takes about</dt><dd>⏱️ {idea.time.split(/[,(]/)[0].trim()}</dd></div>
       </dl>
       <div className="relative z-10 mt-4 flex items-center justify-between gap-3 border-t border-[var(--border)] pt-4">

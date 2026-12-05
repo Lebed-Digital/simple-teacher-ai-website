@@ -132,7 +132,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ## DIFFERENTIATION
 
 ### 8. One passage, three versions
-**Category:** Differentiation · **Grades:** 2-12 · **Tool:** Any chatbot · **Takes about:** 5 min plus your edit
+**Category:** Differentiation · **Grades:** 2-12 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min plus your edit
 
 **Prompt (step 1):**
 > Make two more versions of this passage for my [grade] class. Version A: short, simple sentences and hard words explained in plain words, for students who find it too hard. Keep it about the same length as the original. Version B: richer vocabulary and one extra detail, for students who find it too easy. Keep every fact and idea in both, in the same order, so the whole class can discuss it together. After each version, list what you changed. [paste passage]
@@ -152,7 +152,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 9. Decodable text generator: a custom decodable story in 10 minutes
-**Category:** Differentiation · **Grades:** K-3 · **Tool:** Any chatbot · **Takes about:** 10 min (5 with AI, 5 fixing it) · **Slug:** decodable-text-generator
+**Category:** Differentiation · **Grades:** K-3 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 10 min (5 with AI, 5 fixing it) · **Slug:** decodable-text-generator
 
 **Prompt:**
 > Write a short decodable story for first graders. Target pattern: [e.g. short o]. Use only these high-frequency words: [list]. Every other word must use patterns we've learned: [list]. Write it about [something your class did this week]. 6-8 sentences. Every sentence must make sense to a 6-year-old and the story needs a tiny beginning, middle, and end. After the story, check every single word one at a time against the rules (including names and small words) and list any word that breaks them.
@@ -169,7 +169,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 10. Word problem generator: problems about what your class cares about
-**Category:** Differentiation · **Grades:** 1-8 · **Tool:** Any chatbot · **Takes about:** 2 min · **Slug:** word-problem-generator
+**Category:** Differentiation · **Grades:** 1-8 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 2 min · **Slug:** word-problem-generator
 
 **Prompt:**
 > Write 8 [grade] word problems practicing [skill, e.g. two-step multiplication]. Base them on things my class is into right now: [Pokemon, recess soccer, the class fish, Minecraft]. Same difficulty as these examples from my curriculum: [paste 1-2 problems]. Vary the wording and question so the problems don't all follow the same pattern. Include an answer key.
@@ -291,7 +291,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ## FEEDBACK
 
 ### 17. First-draft feedback on writing, using your rubric
-**Category:** Feedback · **Grades:** 3-12 · **Tool:** Your district-approved AI tool · **Takes about:** 1 min per paper plus your review
+**Category:** Feedback · **Grades:** 3-12 · **Subject:** Reading and writing · **Tool:** Your district-approved AI tool · **Takes about:** 1 min per paper plus your review
 
 **Before you start:** Remove the name and anything identifying from the student's writing, including personal stories that could point to one child. Check your district's AI policy first.
 

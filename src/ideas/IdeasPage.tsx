@@ -1,7 +1,7 @@
 import { useMemo, type CSSProperties } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useSeoMeta } from '../blog/useSeoMeta'
-import { CATEGORIES, ideas, stats } from './data'
+import { CATEGORIES, SUBJECTS, ideas, stats } from './data'
 import { IdeaCard, NewsletterBand, PageShell } from './ui'
 
 // The newest batch is whatever the highest batch number in ideas.json is, so the button updates itself every week.
@@ -22,6 +22,7 @@ export function IdeasPage() {
   const q = params.get('q') ?? ''
   const cat = params.get('cat') ?? ''
   const show = params.get('show') ?? ''
+  const sub = params.get('sub') ?? ''
 
   useSeoMeta({
     title: `${stats.total} Tested AI Ideas for Teachers | Simple Teacher AI`,
@@ -40,19 +41,28 @@ export function IdeasPage() {
     const words = normalize(q).split(' ').filter(Boolean)
     return ideas.filter((i) => {
       if (cat && i.category !== cat) return false
+      // A subject filter keeps ideas for that subject plus ideas that work for any subject (no subject tag).
+      if (sub && i.subjects.length && !i.subjects.includes(sub)) return false
       if (show === 'new' && i.batch !== latestBatch) return false
       if (show === 'fixed' && i.status !== 'fixed') return false
       if (show === 'first-try' && i.status !== 'first-try') return false
       const hay = normalize(`${i.title} ${i.category} ${i.tool} ${i.grades} ${i.summary} ${i.prompt}`)
       return words.every((w) => hay.includes(w))
     })
-  }, [q, cat, show])
+  }, [q, cat, show, sub])
 
   const counts = useMemo(() => {
     const c: Record<string, number> = {}
     for (const i of ideas) c[i.category] = (c[i.category] ?? 0) + 1
     return c
   }, [])
+
+  const subjectCounts = useMemo(() => {
+    const c: Record<string, number> = {}
+    for (const i of ideas) for (const s of i.subjects) c[s] = (c[s] ?? 0) + 1
+    return c
+  }, [])
+  const subjectResults = sub ? results.filter((i) => i.subjects.includes(sub)).length : 0
 
   return (
     <PageShell>
@@ -106,6 +116,23 @@ export function IdeasPage() {
                 </button>
               ))}
             </div>
+
+            <div className="mt-4 flex flex-wrap items-center gap-2" role="group" aria-label="Filter by subject">
+              <span className="mr-1 text-sm font-semibold text-[var(--muted)]">Subject:</span>
+              <button type="button" className="chip" aria-pressed={!sub} onClick={() => set('sub', '')}>
+                Any subject
+              </button>
+              {SUBJECTS.filter((name) => subjectCounts[name]).map((name) => (
+                <button key={name} type="button" className="chip" aria-pressed={sub === name} onClick={() => set('sub', sub === name ? '' : name)}>
+                  {name} <span className="chip-count">{subjectCounts[name]}</span>
+                </button>
+              ))}
+            </div>
+            {sub && (
+              <p className="mt-3 text-sm text-[var(--muted)]">
+                Showing {subjectResults} {subjectResults === 1 ? 'idea' : 'ideas'} for {sub}, plus {results.length - subjectResults} that work for any subject.
+              </p>
+            )}
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
               <div className="segmented" role="group" aria-label="Filter by test result">

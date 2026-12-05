@@ -17,7 +17,7 @@ Researched 2026-11-28. Revised after a Codex review, then every prompt that coul
 ## PLANNING
 
 ### 1. Readers theater scripts from the text you're already teaching
-**Category:** Planning · **Grades:** 2-5 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the facts · **Slug:** readers-theater-scripts
+**Category:** Planning · **Grades:** 2-5 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the facts · **Slug:** readers-theater-scripts
 
 **Prompt:**
 > Turn this text into a readers theater script for my [grade] class: [paste the text]. Make [5] speaking parts, including a narrator. Use only facts from the text I pasted: don't add any new facts. Write it as people talking to each other: when one part says a surprising fact, a different part reacts or asks a question ("Wait, really?" "How?"), and a reaction never adds a fact. Give every part about the same number of lines, and keep each part's total words close: no part should have more than about twice the words of another. Give each part at least one line with a feeling to act out, like surprise or worry. Keep the words at the reading level of the text. Then make a table with one row per part showing how many lines it has and how many words. Finally, list every fact from the text that you left out.
@@ -45,7 +45,7 @@ Researched 2026-11-28. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 2. Analogies for teaching science, and where each one breaks
-**Category:** Planning · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the science · **Slug:** analogies-for-teaching-science
+**Category:** Planning · **Grades:** 6-12 · **Subject:** Science · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the science · **Slug:** analogies-for-teaching-science
 
 **Prompt:**
 > I'm teaching [concept] to my [grade] [subject] class. Give me 3 analogies that compare it to something my students already know from everyday life, like [an interest or place]. For each one, make a table that matches each part of the analogy to the real science part. Then say exactly where the analogy breaks down: what a student might wrongly believe if they take it too far, and one sentence I can say to head that off. Write that sentence in words a [grade] student already knows, and don't use a science term we haven't covered unless you explain it. Check every science fact yourself and keep it accurate for [grade]. Tell me which of the 3 you'd use first and why.
@@ -87,7 +87,7 @@ Researched 2026-11-28. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 4. Sentence combining exercises from your own unit
-**Category:** Planning · **Grades:** 4-10 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the facts and commas · **Slug:** sentence-combining-exercises
+**Category:** Planning · **Grades:** 4-10 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the facts and commas · **Slug:** sentence-combining-exercises
 
 **Prompt:**
 > Make [8] sentence-combining exercises for my [grade] class. Use sentences about [topic], a unit we're in. Each exercise has 2 or 3 short sentences to combine into one, and each of the last 3 exercises has 3. Make them get harder: start with joining words like and, but, and so, then because, when, and although, then phrases like "which" clauses and a describing phrase set off by commas. Make sure each joining word fits the meaning: use but or although only when the ideas really contrast. For each exercise, give 2 different correct combined sentences and name the joining word or structure each uses. Keep every fact the same: a combined sentence can't add, drop, or change a fact. Use only facts you are sure are true. Then make a table with the exercise number, the skill, and every fact in the short sentences, so I can check that each answer kept all of them.
@@ -205,7 +205,7 @@ Short sentences: The Nile flows north. The Nile runs through Egypt. The Nile emp
 ## CLASSROOM ROUTINES
 
 ### 9. Literacy centers rotation schedule for K-2, with picture-cue directions
-**Category:** Classroom routines · **Grades:** K-2 · **Tool:** Any chatbot · **Takes about:** 10 min, plus 5 min to check the schedule · **Slug:** literacy-centers-rotation-schedule
+**Category:** Classroom routines · **Grades:** K-2 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 10 min, plus 5 min to check the schedule · **Slug:** literacy-centers-rotation-schedule
 
 **Prompt:**
 > Plan literacy centers for my [grade] class. I have [number] students in [number] groups of [size], a [length]-minute block, and these centers, with how many students each one fits: [list]. I meet with one group at my teacher table at a time. Make a rotation schedule so every group visits my table and every center once, no two groups are at the same place at the same time, and each rotation includes 1 minute to clean up and move. Show it as a table with rotations as rows and groups as columns, with start and end times. For each center, write the directions as 3 short steps a [grade] student can follow with picture cues (describe the picture for each step), plus what a student does when finished. If something in my setup doesn't fit, tell me before giving the plan. Then list what I need to teach before the first day of centers.

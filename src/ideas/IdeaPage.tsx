@@ -86,6 +86,7 @@ export function IdeaPage() {
             <p className="eyebrow">At a glance</p>
             <dl className="meta-grid mt-5">
               <div><dt>Grades</dt><dd>{idea.grades}</dd></div>
+              <div><dt>Subject</dt><dd>{idea.subjects.length ? idea.subjects.join(', ') : 'Any subject'}</dd></div>
               <div><dt>Takes about*</dt><dd>{idea.time}</dd></div>
               <div className="meta-tool"><dt>Tool</dt><dd>{idea.tool}</dd></div>
             </dl>

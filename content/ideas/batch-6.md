@@ -17,7 +17,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ## PLANNING
 
 ### 1. Numberless word problems: the story first, the numbers one at a time
-**Category:** Planning · **Grades:** 1-5 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 3 min to solve it yourself · **Slug:** numberless-word-problems
+**Category:** Planning · **Grades:** 1-5 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 5 min, plus 3 min to solve it yourself · **Slug:** numberless-word-problems
 
 **Prompt:**
 > Write a numberless word problem for my [grade] class on [problem type, e.g. two-step addition and subtraction]. Use a situation my students know, like [a place or event at our school]. Show it in [4] stages. Stage 1 tells the story with no numbers at all. Each stage after that adds one number, and the question comes only in the last stage. For each stage, give 2 questions I can ask the class, like "What do you notice?" or "What could the question be?" Solve the final problem yourself, step by step, and make sure it has exactly one answer. Use whole numbers that fit [grade], and don't let the answer match any number in the story. Write all math as plain text, like 48 + 27 = 75. Then write one more problem with the same structure and different numbers for students to try alone, with its answer.
@@ -42,7 +42,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 2. Anchor phenomenon examples for your next science unit, with the questions kids will ask
-**Category:** Planning · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 10 min, plus 5 min to check the science · **Slug:** anchor-phenomenon-examples
+**Category:** Planning · **Grades:** 6-12 · **Subject:** Science · **Tool:** Any chatbot · **Takes about:** 10 min, plus 5 min to check the science · **Slug:** anchor-phenomenon-examples
 
 **Prompt:**
 > I'm starting a [grade] [subject] unit on [topic or standard]. Suggest [3] anchor phenomena: real things students can observe (in a short video, a demo, or their own lives) that the whole unit helps explain, and that are too complex to explain after one lesson. For each one, give: what students see in the first 2 minutes, the science explanation in [grade]-level words, 5 questions students will likely ask when they see it, which of those questions the unit answers, and what I need to show it. Check every science fact. For each one, also tell me what could make it come out differently than you describe when I actually show it (a measurement that won't match, a step that often fails). If I'd do any of it live in my room, list every safety hazard, most serious first, and the safety gear it needs. Tell me which one you'd pick and why.
@@ -87,7 +87,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ## DIFFERENTIATION
 
 ### 4. Tier 2 vocabulary words: pick the words worth teaching from any text
-**Category:** Differentiation · **Grades:** 3-8 · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** tier-2-vocabulary-words
+**Category:** Differentiation · **Grades:** 3-8 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** tier-2-vocabulary-words
 
 **Prompt:**
 > Here is a text my [grade] students will read: [paste the text]. Pick the [6] words most worth teaching. Favor words students will meet in many subjects and books (like "reluctant" or "expand"), not words used only in this topic, and not words most [grade] students already know. For each word, copy the sentence from the text where it appears, exactly. Give a kid-friendly meaning that fits how the word is used in that sentence, and say whether students need it to understand the text or it's just good to know. Then list the topic words you skipped (like "aqueduct" in a canal article) and say which ones I should explain quickly while reading.
@@ -110,7 +110,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 5. Greek and Latin roots word list, without the look-alikes
-**Category:** Differentiation · **Grades:** 5-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check word origins · **Slug:** greek-and-latin-roots-word-list
+**Category:** Differentiation · **Grades:** 5-12 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check word origins · **Slug:** greek-and-latin-roots-word-list
 
 **Prompt:**
 > Make a word family list for the [Greek or Latin] root [root] ([meaning]) for my [grade] [subject] class. Give [8] real English words that truly come from this root, from familiar to harder. For each word: a short meaning, how the root's meaning shows up in it, and one sentence a [grade] student might read in [subject]. Only include words whose history really comes from this root. Then list look-alike words students might confuse with this root (words that share the letters but come from somewhere else), and say where each really comes from. If you aren't sure of a word's origin, say so instead of guessing.
@@ -133,7 +133,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 6. Spanish-English cognates list for your unit, with the false friends marked
-**Category:** Differentiation · **Grades:** K-8 · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** spanish-english-cognates-list
+**Category:** Differentiation · **Grades:** K-8 · **Subject:** Languages and ELL · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** spanish-english-cognates-list
 
 **Prompt:**
 > I teach [grade] [subject], and many of my students speak Spanish. Here is the vocabulary for our unit: [list the words]. For each word, tell me whether it has a Spanish cognate (a word with similar spelling and the same meaning) and give the Spanish word with its accent marks. Mark each one: true cognate, partial (the meaning only matches in some uses), or no cognate. Make it a table. Then list false cognates students might run into with these words or in this unit (like "exit" and "éxito," which means success), with what each really means. Only call a word a cognate if you're sure the meaning matches; if you're not sure, say so.
@@ -160,7 +160,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ## ASSESSMENT
 
 ### 7. DOK questions from any text, with answer keys that quote the proof
-**Category:** Assessment · **Grades:** 3-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** dok-questions
+**Category:** Assessment · **Grades:** 3-12 · **Subject:** Reading and writing · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** dok-questions
 
 **Prompt:**
 > Here is a text my [grade] class is reading: [paste the text]. Write [6] questions: 2 at Depth of Knowledge level 1 (find a fact stated in the text), 2 at level 2 (connect or explain ideas from different parts of the text), and 2 at level 3 (questions students could answer more than one way, where each answer can be defended with evidence from the text). For each question, give the level and one sentence on why it's that level, then an answer key that quotes the exact words from the text that prove the answer. For the level 3 questions, give the evidence for at least two different answers. Every answer must come from the text alone, not outside knowledge. Don't ask anything the text doesn't answer.
@@ -182,7 +182,7 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 8. Graph reading questions from a real data table, with the math worked out
-**Category:** Assessment · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the math · **Slug:** graph-reading-questions
+**Category:** Assessment · **Grades:** 6-12 · **Subject:** Math, Science · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the math · **Slug:** graph-reading-questions
 
 **Prompt:**
 > Here is a data table from [source]: [paste the table, with its title and units]. My [grade] [subject] class will graph it and read the graph. Write: 3 questions that can be answered just by reading the data, 2 that compare or calculate (like a difference or a rate of change), 1 that asks what might explain a pattern, and 1 about what this data can't tell us. Give an answer key using only the numbers in my table, and show the math for anything you calculate. For the "explain" question, give possible explanations and say what more evidence we'd need. Don't claim the data shows a cause it doesn't show.

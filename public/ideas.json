@@ -10,6 +10,9 @@
       "title": "Emergency sub plans: build them once with AI, not the night you're sick",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "ChatGPT, Claude, or Gemini",
       "takes_about": "15 min per class, once a semester",
       "tested": true,
@@ -34,6 +37,9 @@
       "title": "A lesson hook in 30 seconds",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini in Google Classroom (also any chatbot)",
       "takes_about": "1 min",
       "tested": true,
@@ -54,6 +60,9 @@
       "title": "Turn a lesson into a slide deck draft",
       "category": "Planning",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini (Canvas)",
       "takes_about": "5 min plus your edits",
       "tested": true,
@@ -74,6 +83,9 @@
       "title": "Know the likely mix-ups before you teach",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -98,6 +110,9 @@
       "title": "Kid-friendly \"I can\" statements from any standard",
       "category": "Planning",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "1 min",
       "tested": true,
@@ -118,6 +133,9 @@
       "title": "One passage, three versions",
       "category": "Differentiation",
       "grades": "2-12",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min plus your edit",
       "tested": true,
@@ -138,6 +156,9 @@
       "title": "Decodable text generator: a custom decodable story in 10 minutes",
       "category": "Differentiation",
       "grades": "K-3",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min (5 with AI, 5 fixing it)",
       "tested": true,
@@ -158,6 +179,9 @@
       "title": "Word problem generator: problems about what your class cares about",
       "category": "Differentiation",
       "grades": "1-8",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -178,6 +202,9 @@
       "title": "Make the directions readable for everyone",
       "category": "Differentiation",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -198,6 +225,9 @@
       "title": "Plan reteach groups from your quiz results",
       "category": "Differentiation",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "ChatGPT, Claude, or Gemini",
       "takes_about": "5 min",
       "tested": true,
@@ -222,6 +252,9 @@
       "title": "Exit ticket examples with answers, and what a wrong answer means",
       "category": "Assessment",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -242,6 +275,9 @@
       "title": "Multiple choice where the wrong answers mean something",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min plus checking",
       "tested": true,
@@ -262,6 +298,9 @@
       "title": "A rubric from your assignment directions",
       "category": "Assessment",
       "grades": "2-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -282,6 +321,9 @@
       "title": "First-draft feedback on writing, using your rubric",
       "category": "Feedback",
       "grades": "3-12",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Your district-approved AI tool",
       "takes_about": "1 min per paper plus your review",
       "tested": true,
@@ -302,6 +344,9 @@
       "title": "A report card comment bank (no student data needed)",
       "category": "Feedback",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min, once per grading period",
       "tested": true,
@@ -326,6 +371,9 @@
       "title": "Weekly family newsletter from your scribbled notes",
       "category": "Parent communication",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -346,6 +394,9 @@
       "title": "Translate a family message, carefully",
       "category": "Parent communication",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -366,6 +417,9 @@
       "title": "Rehearse a hard parent conference out loud",
       "category": "Parent communication",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "ChatGPT or Gemini voice mode",
       "takes_about": "10 min",
       "tested": true,
@@ -386,6 +440,9 @@
       "title": "Cool down an email before you hit send",
       "category": "Parent communication",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "1 min",
       "tested": true,
@@ -406,6 +463,9 @@
       "title": "Explain school jargon to families in plain English",
       "category": "Parent communication",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -426,6 +486,9 @@
       "title": "An assembly ate 20 minutes. Shrink tomorrow's lesson.",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -446,6 +509,9 @@
       "title": "Worked examples practice page: one solved, then one for them",
       "category": "Planning",
       "grades": "2-12",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -466,6 +532,9 @@
       "title": "Hear the hardest questions before your students ask them",
       "category": "Planning",
       "grades": "2-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -486,6 +555,9 @@
       "title": "Find the blind spots in your lesson plan",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -506,6 +578,9 @@
       "title": "Plan the stopping points for a read-aloud",
       "category": "Planning",
       "grades": "K-5",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -530,6 +605,9 @@
       "title": "Frayer model vocabulary: kid-friendly definitions, examples, and nonexamples",
       "category": "Planning",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -554,6 +632,9 @@
       "title": "A 10-minute reteach that comes at it a different way",
       "category": "Differentiation",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -574,6 +655,9 @@
       "title": "Same goal, two ways in: make practice easier to start without making it easier",
       "category": "Differentiation",
       "grades": "2-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min plus your check",
       "tested": true,
@@ -594,6 +678,9 @@
       "title": "Sentence frames for discussion, at three levels",
       "category": "Differentiation",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "2 min",
       "tested": true,
@@ -614,6 +701,9 @@
       "title": "Fluency passages with word counts, about anything your class likes",
       "category": "Differentiation",
       "grades": "1-5",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min plus your count check",
       "tested": true,
@@ -634,6 +724,9 @@
       "title": "Early finisher choice board that still practices the skill",
       "category": "Differentiation",
       "grades": "K-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -654,6 +747,9 @@
       "title": "Find the mistake: realistic wrong answers for kids to fix",
       "category": "Assessment",
       "grades": "2-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -674,6 +770,9 @@
       "title": "Sort a stack of math exit tickets by mistake",
       "category": "Assessment",
       "grades": "1-12",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Your district-approved chatbot",
       "takes_about": "5 min (most of it typing answers)",
       "tested": true,
@@ -694,6 +793,9 @@
       "title": "Free social story generator for a classroom routine",
       "category": "Classroom routines",
       "grades": "PreK-5",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -722,6 +824,9 @@
       "title": "A study buddy that's told not to do the homework",
       "category": "Students and AI",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "a Gem in Google Classroom (or a custom GPT or Project for older students, if your district allows it)",
       "takes_about": "10 min once",
       "tested": true,
@@ -746,6 +851,9 @@
       "title": "Tell students exactly how they may use AI on this assignment",
       "category": "Students and AI",
       "grades": "4-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot, or the free Transparency Support site",
       "takes_about": "2 min",
       "tested": true,
@@ -770,6 +878,9 @@
       "title": "Catch the AI's mistakes: a 10-minute AI literacy warm-up",
       "category": "Students and AI",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -794,6 +905,9 @@
       "title": "Tell families how your class uses AI, in plain words",
       "category": "Parent communication",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -814,6 +928,9 @@
       "title": "Check your unit's order for missing steps",
       "category": "Planning",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -838,6 +955,9 @@
       "title": "Lab safety check: find the hazards in a lab procedure before students run it",
       "category": "Planning",
       "grades": "6-12",
+      "subjects": [
+        "Science"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus time with the safety data sheets",
       "tested": true,
@@ -862,6 +982,9 @@
       "title": "Claim, evidence, reasoning example: a strong and a weak CER paragraph from your own lab data",
       "category": "Planning",
       "grades": "5-10",
+      "subjects": [
+        "Science"
+      ],
       "tool": "Any chatbot",
       "takes_about": "4 min",
       "tested": true,
@@ -882,6 +1005,9 @@
       "title": "Number talks for the week: one problem a day, with the strategies kids will use",
       "category": "Planning",
       "grades": "K-8",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the steps",
       "tested": true,
@@ -902,6 +1028,9 @@
       "title": "Guided notes template from your own slides",
       "category": "Differentiation",
       "grades": "4-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -922,6 +1051,9 @@
       "title": "Spaced review warm-ups from what you've already taught",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the key",
       "tested": true,
@@ -942,6 +1074,9 @@
       "title": "Study guide template that matches your test without giving it away",
       "category": "Assessment",
       "grades": "4-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to work the problems",
       "tested": true,
@@ -962,6 +1097,9 @@
       "title": "Primary source comparison questions with a quote-proof answer key",
       "category": "Assessment",
       "grades": "6-12",
+      "subjects": [
+        "Social studies"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the quotes",
       "tested": true,
@@ -982,6 +1120,9 @@
       "title": "Move the thinking where you can see it: redesign an assignment students could hand to a chatbot",
       "category": "Assessment",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1002,6 +1143,9 @@
       "title": "National History Day banned generative AI. Sort what's allowed for your students.",
       "category": "Students and AI",
       "grades": "6-12",
+      "subjects": [
+        "Social studies"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1026,6 +1170,9 @@
       "title": "Guided Learning in Google Classroom: write the one source Gemini will teach from",
       "category": "Students and AI",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini in Google Classroom, plus any chatbot to draft the source",
       "takes_about": "15 min, including your check",
       "tested": true,
@@ -1050,6 +1197,10 @@
       "title": "Socratic seminar questions from your text, with quotes students can defend",
       "category": "Planning",
       "grades": "8-12",
+      "subjects": [
+        "Reading and writing",
+        "Social studies"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the quotes",
       "tested": true,
@@ -1070,6 +1221,9 @@
       "title": "Which one doesn't belong? Math warm-ups where every choice has a reason",
       "category": "Planning",
       "grades": "2-8",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the reasons",
       "tested": true,
@@ -1090,6 +1244,9 @@
       "title": "Counterclaim and rebuttal examples: the other side's best argument, then three answers to rank",
       "category": "Planning",
       "grades": "7-12",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "4 min",
       "tested": true,
@@ -1110,6 +1267,9 @@
       "title": "Answer key checker: catch wrong answers before 120 copies go out",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus time to look at what it flags",
       "tested": true,
@@ -1134,6 +1294,9 @@
       "title": "Review game questions for the day before break that still make kids think",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the key",
       "tested": true,
@@ -1154,6 +1317,9 @@
       "title": "Flashcards from your own lesson notes",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot, or Copilot in OneNote Class Notebook",
       "takes_about": "4 min",
       "tested": true,
@@ -1178,6 +1344,9 @@
       "title": "Test corrections template for math: the mistakes students really make, and a redo problem",
       "category": "Assessment",
       "grades": "7-12",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "6 min, plus 5 min to work the problems",
       "tested": true,
@@ -1198,6 +1367,9 @@
       "title": "Morning meeting questions for December that every child can answer",
       "category": "Classroom routines",
       "grades": "K-5",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "3 min",
       "tested": true,
@@ -1218,6 +1390,9 @@
       "title": "Hour of AI is live: a 15-minute unplugged warm-up on how computers learn from examples",
       "category": "Students and AI",
       "grades": "3-8",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot to plan, no devices in class",
       "takes_about": "5 min to plan, 10 min to make the cards",
       "tested": true,
@@ -1242,6 +1417,9 @@
       "title": "Assign Copilot from a Teams assignment: write the starter prompt it needs",
       "category": "Students and AI",
       "grades": "7-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Microsoft Teams Assignments, plus any chatbot to draft the prompt",
       "takes_about": "10 min, including Try it out",
       "tested": true,
@@ -1266,6 +1444,9 @@
       "title": "Your Gemini Gems are turning into skills. Tighten the instructions now.",
       "category": "Tools",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini app, plus any chatbot to review the instructions",
       "takes_about": "10 min per Gem",
       "tested": true,
@@ -1290,6 +1471,9 @@
       "title": "Readers theater scripts from the text you're already teaching",
       "category": "Planning",
       "grades": "2-5",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the facts",
       "tested": true,
@@ -1310,6 +1494,9 @@
       "title": "Analogies for teaching science, and where each one breaks",
       "category": "Planning",
       "grades": "6-12",
+      "subjects": [
+        "Science"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the science",
       "tested": true,
@@ -1334,6 +1521,9 @@
       "title": "Station rotation plan from one learning goal, with the materials math done",
       "category": "Planning",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min, plus 5 min to check the timing and materials",
       "tested": true,
@@ -1354,6 +1544,9 @@
       "title": "Sentence combining exercises from your own unit",
       "category": "Planning",
       "grades": "4-10",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the facts and commas",
       "tested": true,
@@ -1374,6 +1567,9 @@
       "title": "Standards alignment check: does your lesson make students do what the standard says?",
       "category": "Planning",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot, or Align to Standards in Microsoft Teach",
       "takes_about": "5 min",
       "tested": true,
@@ -1394,6 +1590,9 @@
       "title": "Accessible worksheet check: what makes this page hard to read or use?",
       "category": "Differentiation",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus time to run its checks on the real file",
       "tested": true,
@@ -1414,6 +1613,9 @@
       "title": "Peer feedback form with sentence starters tied to your rubric",
       "category": "Feedback",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1434,6 +1636,9 @@
       "title": "Brag sheet for recommendation letters: questions that get you real stories",
       "category": "Feedback",
       "grades": "11-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1454,6 +1659,9 @@
       "title": "Literacy centers rotation schedule for K-2, with picture-cue directions",
       "category": "Classroom routines",
       "grades": "K-2",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min, plus 5 min to check the schedule",
       "tested": true,
@@ -1474,6 +1682,9 @@
       "title": "Gemini now lets you preview and edit the file in the chat: a printable worksheet as a Google Doc",
       "category": "Tools",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini app (school or personal account)",
       "takes_about": "5 min, plus 5 min to work the problems",
       "tested": true,
@@ -1498,6 +1709,9 @@
       "title": "Gemini's immersive explorations: a question guide so students explore with a purpose",
       "category": "Tools",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Gemini app (student hub), plus any chatbot for the guide",
       "takes_about": "15 min, including trying the exploration yourself",
       "tested": true,
@@ -1522,6 +1736,9 @@
       "title": "Numberless word problems: the story first, the numbers one at a time",
       "category": "Planning",
       "grades": "1-5",
+      "subjects": [
+        "Math"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 3 min to solve it yourself",
       "tested": true,
@@ -1546,6 +1763,9 @@
       "title": "Anchor phenomenon examples for your next science unit, with the questions kids will ask",
       "category": "Planning",
       "grades": "6-12",
+      "subjects": [
+        "Science"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min, plus 5 min to check the science",
       "tested": true,
@@ -1566,6 +1786,9 @@
       "title": "Project calendar template that works around your days off",
       "category": "Planning",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot",
       "takes_about": "10 min, plus 5 min to check the dates",
       "tested": true,
@@ -1586,6 +1809,9 @@
       "title": "Tier 2 vocabulary words: pick the words worth teaching from any text",
       "category": "Differentiation",
       "grades": "3-8",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1610,6 +1836,9 @@
       "title": "Greek and Latin roots word list, without the look-alikes",
       "category": "Differentiation",
       "grades": "5-12",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check word origins",
       "tested": true,
@@ -1634,6 +1863,9 @@
       "title": "Spanish-English cognates list for your unit, with the false friends marked",
       "category": "Differentiation",
       "grades": "K-8",
+      "subjects": [
+        "Languages and ELL"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min",
       "tested": true,
@@ -1658,6 +1890,9 @@
       "title": "DOK questions from any text, with answer keys that quote the proof",
       "category": "Assessment",
       "grades": "3-12",
+      "subjects": [
+        "Reading and writing"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the quotes",
       "tested": true,
@@ -1678,6 +1913,10 @@
       "title": "Graph reading questions from a real data table, with the math worked out",
       "category": "Assessment",
       "grades": "6-12",
+      "subjects": [
+        "Math",
+        "Science"
+      ],
       "tool": "Any chatbot",
       "takes_about": "5 min, plus 5 min to check the math",
       "tested": true,
@@ -1702,6 +1941,9 @@
       "title": "ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes",
       "category": "Tools",
       "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "ChatGPT (any plan), or any chatbot with a microphone button",
       "takes_about": "5 min",
       "tested": true,
@@ -1722,6 +1964,9 @@
       "title": "End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns",
       "category": "Tools",
       "grades": "3-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "Any chatbot for the survey, Google Forms with Gemini for the results",
       "takes_about": "10 min, plus the time students take to answer",
       "tested": true,
@@ -1746,6 +1991,9 @@
       "title": "ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student",
       "category": "Tools",
       "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
       "tool": "ChatGPT voice (any plan), or type it in any chatbot",
       "takes_about": "10 min",
       "tested": true,

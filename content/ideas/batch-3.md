@@ -36,7 +36,7 @@ Researched 2026-11-14. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 2. Lab safety check: find the hazards in a lab procedure before students run it
-**Category:** Planning · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus time with the safety data sheets · **Slug:** lab-safety-procedure-check
+**Category:** Planning · **Grades:** 6-12 · **Subject:** Science · **Tool:** Any chatbot · **Takes about:** 5 min, plus time with the safety data sheets · **Slug:** lab-safety-procedure-check
 
 **Read this first:** this is a second set of eyes, not a safety review. Your school's chemical hygiene plan, the safety data sheet (SDS) for each chemical, and your department head have the final say. AI can miss a hazard, and it can state a chemical fact wrong with total confidence. It also can't see your room: ventilation, the eyewash, and how many adults are supervising are on you.
 
@@ -56,7 +56,7 @@ Researched 2026-11-14. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 3. Claim, evidence, reasoning example: a strong and a weak CER paragraph from your own lab data
-**Category:** Planning · **Grades:** 5-10 · **Tool:** Any chatbot · **Takes about:** 4 min · **Slug:** claim-evidence-reasoning-example
+**Category:** Planning · **Grades:** 5-10 · **Subject:** Science · **Tool:** Any chatbot · **Takes about:** 4 min · **Slug:** claim-evidence-reasoning-example
 
 **Prompt:**
 > My [grade] science students are writing claim, evidence, reasoning (CER) paragraphs to answer this question: [question]. Here is the data from our lab: [paste your data table]. If the data don't clearly support one claim, or a result doesn't fit the pattern, tell me that first, and don't change or leave out any numbers. Then write two model answers to show the class: one strong, one weak but typical. Use only the numbers in my data, copied exactly. In the strong one, the reasoning must explain why the evidence supports the claim using this science idea: [idea]. Don't just repeat the data. In the weak one, make the mistakes students this age really make (like a claim with no data, or reasoning that just restates the evidence). Label each part [Claim], [Evidence], [Reasoning]. After the weak one, list its mistakes so I can have students find them first. Keep each paragraph under [80] words.
@@ -79,7 +79,7 @@ Weak: "[Claim] Sugar dissolves faster in warmer water. [Evidence] The sugar took
 ---
 
 ### 4. Number talks for the week: one problem a day, with the strategies kids will use
-**Category:** Planning · **Grades:** K-8 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the steps · **Slug:** number-talks-problems
+**Category:** Planning · **Grades:** K-8 · **Subject:** Math · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the steps · **Slug:** number-talks-problems
 
 **Prompt:**
 > Plan 5 number talks for my [grade] class, one per day, 5 to 10 minutes each. We are working on [skill, e.g. "adding two-digit numbers in your head"]. For each day give me: one problem to show the class, 2 to 4 strategies students this age might use, each written step by step the way a student would say it, one common wrong answer and the thinking behind it, and one question I can ask to push the discussion. Pick numbers that make more than one strategy useful. Write math as plain text, like 38 + 25. Each strategy must work cleanly with that day's numbers, with no false starts. The common wrong answer must come from a real misunderstanding kids this age have (like place value or forgetting to regroup), not a basic fact error like 4 + 5 = 11. Do the mistaken steps yourself to make sure they lead to that wrong answer. Solve every problem and check every step of every strategy yourself.
@@ -193,7 +193,7 @@ Practice: A 4-pound bag of potatoes costs $6. A 6-pound bag costs $8.40. Which b
 ---
 
 ### 8. Primary source comparison questions with a quote-proof answer key
-**Category:** Assessment · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** primary-source-comparison-questions
+**Category:** Assessment · **Grades:** 6-12 · **Subject:** Social studies · **Tool:** Any chatbot · **Takes about:** 5 min, plus 5 min to check the quotes · **Slug:** primary-source-comparison-questions
 
 **Prompt:**
 > Here are two primary sources my [grade] [subject] class is comparing. Document A: [title, author, date, and the text]. Document B: [title, author, date, and the text]. Treat these two texts as the only sources. Write 6 questions that make students compare them: 2 about what each document says, 2 about how they are alike or different, and 2 about each author's purpose or point of view. Every question must be answerable from the two texts. Then give me an answer key that quotes the exact words from the documents that support each answer, word for word. If a question needs outside knowledge, label it "needs background" and say what students need to know.
@@ -235,7 +235,7 @@ Practice: A 4-pound bag of potatoes costs $6. A 6-pound bag costs $8.40. Which b
 ## STUDENTS AND AI
 
 ### 10. National History Day banned generative AI. Sort what's allowed for your students.
-**Category:** Students and AI · **Grades:** 6-12 · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** national-history-day-ai-rules
+**Category:** Students and AI · **Grades:** 6-12 · **Subject:** Social studies · **Tool:** Any chatbot · **Takes about:** 5 min · **Slug:** national-history-day-ai-rules
 
 **What changed:** As of October 1, 2026, National History Day says students "may not use generative AI for research, analysis, design, or creation of their projects," and breaking the rule may mean disqualification. The rule covers student projects entered in NHD contests, not how you teach. Still allowed: spelling and grammar checkers, bibliography generators like EasyBib and NoodleTools, and Canva for fonts, borders, and adjusting an existing image's brightness and clarity. Not allowed: Canva's AI tools to create images, generate text, or change historical images. Judge the feature, not the brand: the same app can have an allowed tool and a banned one. Students who used AI before October 1 only to brainstorm topics or keywords, find library resources, or simplify a source's language won't be penalized, but they must cite the tools and explain how they used them in their process paper and annotated bibliography. Use of AI as an accessibility support is decided case by case with contest officials.
 
