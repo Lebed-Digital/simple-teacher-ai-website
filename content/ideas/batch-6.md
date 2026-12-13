@@ -251,10 +251,10 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 
 ---
 
-### 11. ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student
+### 11. ChatGPT's new voice: practice explaining a hard idea to a pretend confused student
 **Category:** Tools · **Grades:** 6-12 · **Tool:** ChatGPT voice (any plan), or type it in any chatbot · **Takes about:** 10 min · **Slug:** practice-explaining-to-confused-student
 
-**What's new:** On December 11, 2026, OpenAI retires the older Advanced and Standard voices in ChatGPT (it announced this on November 10). Anyone still using them gets switched to GPT-Live, the voice model OpenAI launched in July: it listens and talks at the same time, is built to wait when you pause to think, and lets you cut in with a question. That suits a pretend student better than a voice that talks over you. Live video and screen sharing still use the older Advanced voice for now.
+**What's new:** On December 11, 2026, OpenAI retired the older Advanced and Standard voices in ChatGPT, so ChatGPT voice now uses GPT-Live for everyone. GPT-Live is the voice model OpenAI launched in July: it listens and talks at the same time, is built to wait when you pause to think, and lets you cut in with a question. That suits a pretend student better than a voice that talks over you. Live video and screen sharing still use the older Advanced voice until GPT-Live can do them.
 
 **Prompt:**
 > Play a [grade] student in my [subject] class who is confused about [concept]. You believe this: [the misconception, like "plants get their food from the soil"]. I'm going to explain it to you out loud. Stay in character. Ask one short question at a time, the way a real [grade] student would. If I use a word a [grade] student wouldn't know, ask what it means. Don't change your mind just because I say you're wrong: change it only when my explanation actually answers why your idea doesn't work. When I say "stop," step out of character and tell me: what in my explanation changed your mind (or why nothing did), which words lost you, and one example or question I could add.
@@ -267,4 +267,4 @@ Researched 2026-12-05. Revised after a Codex review, then every prompt that coul
 - **The feedback:** After a good explanation (a famous willow tree experiment where the tree gained about 164 pounds and the soil lost about 2 ounces) and "stop," it said what changed its mind, that "carbon" tripped it up ("I didn't get how it could be part of a gas and also part of solid wood"), and suggested a question to add.
 - **Your check:** It didn't catch a small overstatement in our sample explanation (dry wood is about half carbon, not "mostly"), so it's a practice partner, not a fact checker. In voice mode, say "stop" clearly to get the feedback.
 
-**Sources:** [OpenAI, ChatGPT release notes (November 20, 2026: retiring Advanced and Standard Voice)](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), [OpenAI, Introducing GPT-Live (July 8, 2026)](https://openai.com/index/introducing-gpt-live/)
+**Sources:** [OpenAI, ChatGPT release notes (December 2026: Advanced and Standard Voice retired)](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), [OpenAI, Introducing GPT-Live (July 8, 2026)](https://openai.com/index/introducing-gpt-live/)
