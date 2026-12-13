@@ -2237,33 +2237,6 @@
       "date": "2026-12-12"
     },
     {
-      "url": "https://www.simpleteacherai.com/ideas/interactive-practice-page-google-drive",
-      "title": "Google Drive now shows HTML files: make a one-page practice quiz with AI and share it from Drive",
-      "category": "Tools",
-      "grades": "3-12",
-      "subjects": [
-        "Any subject"
-      ],
-      "tool": "Any chatbot, then Google Drive",
-      "takes_about": "10 min, plus 5 min to try every question yourself",
-      "tested": true,
-      "verdict": "Worked first try",
-      "verdict_detail": "worked first try (we opened the page in Chrome; we didn't test it inside Google Drive)",
-      "prompt": "Make a single HTML file my [grade] students can use to practice [skill]. Put everything (styles and scripts) inside the one file, with no links to other websites, images, or fonts. Include [10] questions. Students type or pick an answer, click Check, and see whether it's right, with a one-sentence hint if it's wrong. Don't save a score, and don't ask for a name or a login. Use big text and make it work on a Chromebook. Solve every question yourself and make sure each has exactly one correct answer. Count an answer as right even if it has extra spaces or different capital letters. After the file, list every question with its answer so I can check them.",
-      "why_it_works": "A chatbot can write a working practice page in one go, and now Drive will open it like a web page instead of as code.",
-      "sources": [
-        {
-          "title": "Google Workspace Updates, Preview HTML files natively in Google Drive (December 10, 2026)",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html"
-        },
-        {
-          "title": "Google Drive Help, View and open files",
-          "url": "https://support.google.com/drive/answer/2423485"
-        }
-      ],
-      "date": "2026-12-12"
-    },
-    {
       "url": "https://www.simpleteacherai.com/ideas/presentation-practice-checklist",
       "title": "Presentation practice checklist for students, and Speaker Coach coming to Learning Activities",
       "category": "Tools",

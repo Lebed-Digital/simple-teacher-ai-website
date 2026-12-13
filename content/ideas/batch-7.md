@@ -4,9 +4,9 @@ Researched 2026-12-12. Revised after a Codex review, then every prompt that coul
 
 **Privacy rule for every card:** no student names or identifying details go into an AI tool. Removing names is not always enough: a small detail (a rare diagnosis, a family situation, a tiny class) can still identify a child. Use your district-approved tool, and when in doubt, describe a made-up student instead of a real one. The US Department of Education's [student privacy guidance](https://studentprivacy.ed.gov/faq/i-want-use-online-tool-or-application-part-my-course-however-i-am-worried-it-violation-ferpa) says to check with your school or district before using any online tool with student information.
 
-**How we tested:** each prompt was filled in with a sample classroom (1st, 2nd, 3rd, 4th, 7th, 8th, 9th, or 10th grade, noted on each idea) and sent to OpenAI's GPT-6.2 model, the family behind ChatGPT, with no other context. Other chatbots and other grades may answer differently. We checked every answer: we worked every math problem, added up every schedule, counted the words in every writing prompt with a script, checked every person's dates and work against published sources, checked the science and safety of every experiment, and opened the practice page in Chrome and tried every question with right, wrong, and blank answers. Prompts that fell short were fixed and tested again. The unedited replies are in `use-cases-batch-7-test-outputs.md`.
+**How we tested:** each prompt was filled in with a sample classroom (1st, 2nd, 3rd, 4th, 7th, 8th, 9th, or 10th grade, noted on each idea) and sent to OpenAI's GPT-6.2 model, the family behind ChatGPT, with no other context. Other chatbots and other grades may answer differently. We checked every answer: we worked every math problem, added up every schedule, counted the words in every writing prompt with a script, checked every person's dates and work against published sources, and checked the science and safety of every experiment. Prompts that fell short were fixed and tested again. The unedited replies are in `use-cases-batch-7-test-outputs.md`.
 
-**Results:** all 11 tested in a plain chat. 8 worked on the first try. 3 needed a better prompt, and all 3 now work. The two ideas about new features were tested outside those features: we opened the practice page in Chrome, not in Google Drive, and we tested the practice checklist in a plain chat, not inside Microsoft's Speaker Coach.
+**Results:** all 10 tested in a plain chat. 7 worked on the first try. 3 needed a better prompt, and all 3 now work. The idea about a new feature was tested outside that feature: we tested the practice checklist in a plain chat, not inside Microsoft's Speaker Coach.
 
 **One tip for every card:** if fractions or math symbols look strange when you paste them into a doc, add "write math as plain text, like 1/2" to the end of the prompt.
 
@@ -238,28 +238,7 @@ The conversation can show how well the student can explain their argument, evide
 
 ## NEW TOOLS
 
-### 10. Google Drive now shows HTML files: make a one-page practice quiz with AI and share it from Drive
-**Category:** Tools · **Grades:** 3-12 · **Tool:** Any chatbot, then Google Drive · **Takes about:** 10 min, plus 5 min to try every question yourself · **Slug:** interactive-practice-page-google-drive
-
-**What's new:** Google announced on December 10, 2026 that Google Drive now opens HTML files as an interactive preview instead of showing a wall of code, with a gradual rollout that started December 8 and can take up to 15 days. Open an .html file in Drive on the web and it runs as a working page, under Drive's usual sharing settings. Everything has to be inside the one file: Google says outside images, styles, and other linked files won't load. It's for all Google Workspace users and personal Google accounts. That fits a self-checking practice page a chatbot can write for you.
-
-**Prompt:**
-> Make a single HTML file my [grade] students can use to practice [skill]. Put everything (styles and scripts) inside the one file, with no links to other websites, images, or fonts. Include [10] questions. Students type or pick an answer, click Check, and see whether it's right, with a one-sentence hint if it's wrong. Don't save a score, and don't ask for a name or a login. Use big text and make it work on a Chromebook. Solve every question yourself and make sure each has exactly one correct answer. Count an answer as right even if it has extra spaces or different capital letters. After the file, list every question with its answer so I can check them.
-
-**How to share it:** copy the code into a plain text file, save it with a name ending in .html, upload it to Google Drive, and open it there to check it works. Before you share the link with your class, open it once from a student account on a Chromebook, since school settings can differ.
-
-**Why it works:** A chatbot can write a working practice page in one go, and now Drive will open it like a web page instead of as code. Students get instant feedback, and the page is built to run without collecting names or saving answers. Asking for the answer list lets you check the math before students see it.
-
-**We tested it: worked first try (we opened the page in Chrome; we didn't test it inside Google Drive).**
-- **What came back:** One HTML file with 10 problems, from 12 x 3 to 79 x 9, a Check button for each, and an answer key. The hint breaks the number into tens and ones: "Hint: Multiply 70 and 9 each by 9, then add the two products."
-- **What we checked:** We opened the file in Chrome and tried all 10 problems three ways. The right answer with extra spaces around it showed "Correct!", a wrong answer showed "Try again." with the hint, and a blank showed "Type an answer." The page had no outside links, saved nothing, and used 20-pixel text. All 10 answers in the key were right.
-- **Your check:** Try every question yourself before sharing. The hint is the same for every wrong answer, so it doesn't catch a specific mistake.
-
-**Sources:** [Google Workspace Updates, Preview HTML files natively in Google Drive (December 10, 2026)](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), [Google Drive Help, View and open files](https://support.google.com/drive/answer/2423485)
-
----
-
-### 11. Presentation practice checklist for students, and Speaker Coach coming to Learning Activities
+### 10. Presentation practice checklist for students, and Speaker Coach coming to Learning Activities
 **Category:** Tools · **Grades:** 6-12 · **Tool:** Any chatbot for the checklist, Microsoft Learning Activities for Speaker Coach · **Takes about:** 5 min · **Slug:** presentation-practice-checklist
 
 **What's new:** In its December 8, 2026 update, Microsoft said Speaker Coach (from Speaker Progress in Teams for Education) is coming to Learning Activities, rolling out in December. Teachers can create a practice activity, and students rehearse a speech on their own and get a rehearsal report on pace, pitch, filler words, and body language, plus AI feedback on what they said. Whether your students can use it depends on your school's Microsoft 365 settings, so ask your tech team first, including who can see the recordings and reports and how long they're kept.

@@ -116,6 +116,5 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Student goal setting sheet for January, with goals kids can actually control](https://www.simpleteacherai.com/ideas/student-goal-setting-sheet): Classroom routines, 3-8. Worked first try.
 - [Exam wrapper: a reflection sheet for when you hand back the test](https://www.simpleteacherai.com/ideas/exam-wrapper): Assessment, 6-12. Worked first try.
 - [Think a student used AI? Questions for a calm 3-minute conversation about their own work](https://www.simpleteacherai.com/ideas/student-used-ai-conversation-questions): Students and AI, 6-12. Worked first try.
-- [Google Drive now shows HTML files: make a one-page practice quiz with AI and share it from Drive](https://www.simpleteacherai.com/ideas/interactive-practice-page-google-drive): Tools, 3-12. Worked first try.
 - [Presentation practice checklist for students, and Speaker Coach coming to Learning Activities](https://www.simpleteacherai.com/ideas/presentation-practice-checklist): Tools, 6-12. Worked first try.
 <!-- IDEAS:END -->
