@@ -107,4 +107,14 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes](https://www.simpleteacherai.com/ideas/lesson-reflection-by-voice): Tools, K-12. Worked first try.
 - [End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns](https://www.simpleteacherai.com/ideas/student-feedback-survey): Tools, 3-12. Worked first try.
 - [ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student](https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student): Tools, 6-12. Worked first try.
+- [100th day of school activities that practice real math](https://www.simpleteacherai.com/ideas/100th-day-of-school-activities): Planning, K-2, Math. Worked first try.
+- [Winter writing prompts every student can answer](https://www.simpleteacherai.com/ideas/winter-writing-prompts): Planning, 2-8, Reading and writing. Works after a fix.
+- [Valentine's Day math activities that still practice the skill](https://www.simpleteacherai.com/ideas/valentines-day-math-activities): Planning, 1-4, Math. Worked first try.
+- [Science fair project ideas that are real experiments, with the variables named](https://www.simpleteacherai.com/ideas/science-fair-project-ideas): Planning, 5-8, Science. Works after a fix.
+- [Black History Month research project: people and questions beyond the famous few](https://www.simpleteacherai.com/ideas/black-history-month-research-project): Planning, 6-12, Social studies. Works after a fix.
+- [First day back after winter break: a plan that resets routines without a lecture](https://www.simpleteacherai.com/ideas/first-day-back-after-winter-break): Classroom routines, K-5. Worked first try.
+- [Student goal setting sheet for January, with goals kids can actually control](https://www.simpleteacherai.com/ideas/student-goal-setting-sheet): Classroom routines, 3-8. Worked first try.
+- [Exam wrapper: a reflection sheet for when you hand back the test](https://www.simpleteacherai.com/ideas/exam-wrapper): Assessment, 6-12. Worked first try.
+- [Think a student used AI? Questions for a calm 3-minute conversation about their own work](https://www.simpleteacherai.com/ideas/student-used-ai-conversation-questions): Students and AI, 6-12. Worked first try.
+- [Presentation practice checklist for students, and Speaker Coach coming to Learning Activities](https://www.simpleteacherai.com/ideas/presentation-practice-checklist): Tools, 6-12. Worked first try.
 <!-- IDEAS:END -->

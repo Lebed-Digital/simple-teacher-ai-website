@@ -2,7 +2,7 @@
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
   "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and checked by hand. The verdict says what happened.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [
     {
@@ -2012,6 +2012,252 @@
         }
       ],
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/100th-day-of-school-activities",
+      "title": "100th day of school activities that practice real math",
+      "category": "Planning",
+      "grades": "K-2",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to count the materials yourself",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan [4] math activities for the 100th day of school for my [grade] class. I have [number] students and [time] in total, and the activities will run as [whole class / stations at the same time]. Each activity must have students build, count, or compare 100 in a different way (for example groups of 10, a hundreds chart, or estimating and then counting). For each one, give the materials with exact amounts for my whole class, the steps in words a [grade] student understands, and one question I can ask while they work. If activities run at the same time, total the materials for all of them at once. Solve any counting or math yourself and give the answer. Write all math as plain text, like 10 + 10 = 20. Don't use food unless you also give a non-food swap.",
+      "why_it_works": "The 100th day is a natural reason to count to 100, but a lot of the popular ideas are crafts with very little math in them.",
+      "sources": [
+        {
+          "title": "WeAreTeachers, 100th day of school ideas",
+          "url": "https://www.weareteachers.com/celebrate-100th-day/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/winter-writing-prompts",
+      "title": "Winter writing prompts every student can answer",
+      "category": "Planning",
+      "grades": "2-8",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to read them all",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Write [15] winter writing prompts for my [grade] class: [5] narrative, [5] opinion, and [5] informational. Every student must be able to answer every prompt, including students who don't celebrate a winter holiday, didn't travel or get gifts, and live where it never snows, so don't assume any of those. Keep winter in every prompt through things every student shares, like shorter days and longer nights, the start of a new year, or how animals and plants change in winter. Keep each prompt under 25 words, and vary the wording so they don't all start the same way. For each opinion prompt, make sure a student could argue either side with real reasons. Then pick one opinion prompt and write a model response a strong [grade] student could write, [5] sentences long, that I can show the class.",
+      "why_it_works": "Plenty of winter prompts assume snow, presents, and a trip somewhere, which leaves some kids with nothing to write.",
+      "sources": [
+        {
+          "title": "The New York Times Learning Network, Picture Prompts",
+          "url": "https://www.nytimes.com/column/learning-picture-prompt"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/valentines-day-math-activities",
+      "title": "Valentine's Day math activities that still practice the skill",
+      "category": "Planning",
+      "grades": "1-4",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to check the answer key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a Valentine's Day math activity for my [grade] class on [skill, e.g. making and reading a bar graph, or fractions of a set]. Each student gets [a small box of candy hearts, or a bag of paper hearts in 5 colors]. Every bag will have different counts, so write directions and [8] questions that work for any counts, from easier to harder, and include one question where students compare their results with a partner. Then make one sample bag with made-up counts, and solve every question for that sample bag yourself as an answer key. Write all math as plain text, like 3/12. Give me a non-candy version for students who can't have the candy.",
+      "why_it_works": "Candy hearts are a classic for sorting and graphing because every box comes out different, so every student gets their own data.",
+      "sources": [
+        {
+          "title": "Scholastic, Valentine's Day activities for school",
+          "url": "https://scholastic.com/teachers/teaching-tools/articles/lessons/valentines-day-activities-school.html"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/science-fair-project-ideas",
+      "title": "Science fair project ideas that are real experiments, with the variables named",
+      "category": "Planning",
+      "grades": "5-8",
+      "subjects": [
+        "Science"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the science and safety",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Suggest [8] science fair project ideas for [grade] students who are interested in [topics]. Each one must be a real experiment where students change one thing and measure another, not a demonstration or a model. For each idea, give: the testable question, the independent variable (what students change, with at least 3 levels), the dependent variable (what they measure, with the tool and the unit), at least 3 variables to keep the same, how many trials, the materials with a rough cost, and how many days it takes. Choose levels far enough apart that a difference is likely to show up, and tell me if any level might be too close to the others to see a difference. Don't suggest anything with live vertebrate animals, people eating or drinking anything, growing bacteria or mold, or open flames. If any part needs an adult, say so, and list every safety hazard, most serious first. For each idea, also say what result students might expect and what could make the results come out messy.",
+      "why_it_works": "The most common science fair problem is a project that's really a demonstration (a volcano) instead of a test.",
+      "sources": [
+        {
+          "title": "Science Buddies, Variables in your science fair project",
+          "url": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+        },
+        {
+          "title": "Society for Science, ISEF international rules",
+          "url": "https://www.societyforscience.org/isef/international-rules/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/black-history-month-research-project",
+      "title": "Black History Month research project: people and questions beyond the famous few",
+      "category": "Planning",
+      "grades": "6-12",
+      "subjects": [
+        "Social studies"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 15 min to check the facts",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "My [grade] students will each research a Black American in [field, e.g. science and invention, or music, or law and civil rights] for Black History Month. Suggest [10] people, and skip the few names students already hear every year, like [names your students already know]. Check every person against what I asked for before you write the list, and leave out anyone who doesn't fit. For each person, give: their lifetime, one sentence on what they did, and one research question a student can't answer in one sentence, that needs a source to answer. Don't give web links. Instead, name a collection where a student could look, like the Library of Congress, the National Archives, or the Smithsonian. Use people with enough published information that a [grade] student can find it. After the list, write out every date and every \"first\" you gave, and mark each one \"sure\" or \"(check)\".",
+      "why_it_works": "The month can turn into the same five reports every year. A list built around your field and the names your students already know widens it, and a research question that needs a source turns it into real research.",
+      "sources": [
+        {
+          "title": "BlackHistoryMonth.gov, For Teachers (Library of Congress, National Archives, National Park Service, Smithsonian, and others)",
+          "url": "https://blackhistorymonth.gov/ForTeachers.html"
+        },
+        {
+          "title": "Library of Congress, Teaching with the Library of Congress: primary source sets for African American History Month",
+          "url": "https://blogs.loc.gov/teachers/2026/02/resources-for-african-american-history-month-primary-source-sets/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/first-day-back-after-winter-break",
+      "title": "First day back after winter break: a plan that resets routines without a lecture",
+      "category": "Classroom routines",
+      "grades": "K-5",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan my first day back after winter break for my [grade] class. Here is my schedule with times: [paste it]. These routines slipped before break or will need a refresh: [list, e.g. lining up, independent reading, turning in work]. For each routine, plan a practice of about 5 minutes that isn't a lecture, for example I model it the wrong way and students spot the mistakes. Plan short times for students to share about their break, with an easy option for students who don't want to share or had a hard break. Keep new teaching light: review a skill from before break instead. Fit everything into my schedule, and give me a table with the times. Then add up the minutes and check they match my schedule.",
+      "why_it_works": "Kids come back from break excited to talk and rusty on routines. Kindergarten teacher Kendall Stallings, writing for Edutopia, turns routine practice into a game where students catch the teacher doing it wrong, and builds in sharing time so the stories don't take over the day.",
+      "sources": [
+        {
+          "title": "Edutopia, 5 Ways to Help Early Elementary Students Readjust After Winter Break (December 8, 2026)",
+          "url": "https://www.edutopia.org/article/elementary-classroom-management-winter-break"
+        },
+        {
+          "title": "Responsive Classroom, Seven tips for the transition back to school from winter break",
+          "url": "https://www.responsiveclassroom.org/seven-tips-for-the-transition-back-to-school-from-winter-break/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/student-goal-setting-sheet",
+      "title": "Student goal setting sheet for January, with goals kids can actually control",
+      "category": "Classroom routines",
+      "grades": "3-8",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a one-page goal setting sheet for my [grade] students to fill out in January. Each student picks one learning goal for the rest of the year in [subject, or any subject]. Include: 3 questions that look back at the first half of the year; [8] example goals written the way a [grade] student would say them, each paired with an action they can do every day or every week (like \"read 20 minutes every night,\" not just \"get better at reading\"); a tracker to check off the action each week for [6] weeks; and a check-in question for week 3. Every example goal must be something a student can control. Don't use goals that are only about grades or test scores.",
+      "why_it_works": "\"Get better at math\" isn't a goal a kid can act on. Pairing each goal with a daily or weekly action gives students something they can do tomorrow, and the tracker and week 3 check-in keep the sheet from going in a folder and staying there.",
+      "sources": [
+        {
+          "title": "Responsive Classroom, Hopes, goals, and classroom rules",
+          "url": "https://www.responsiveclassroom.org/hopes-goals-and-classroom-rules/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/exam-wrapper",
+      "title": "Exam wrapper: a reflection sheet for when you hand back the test",
+      "category": "Assessment",
+      "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min of class time",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make an exam wrapper for my [grade] [subject] students to fill out when I hand back their [unit test or midterm]. The test covered: [list the topics or question types]. One page, about 10 minutes. Three parts: (1) how they prepared, with checkboxes of real study methods and how much time they spent; (2) what kinds of mistakes they made, with categories that fit my test, such as careless slips, didn't know the idea, misread the question, and ran out of time, where students count how many points they lost in each from their own test; (3) a plan for the next test with one specific change. Use words a [grade] student reads easily. Don't ask anything a student would be embarrassed to answer honestly in front of me. Then write 2 sentences on how I can use the class totals.",
+      "why_it_works": "Students usually look at the score and put the test away. Carnegie Mellon's Eberly Center describes exam wrappers as short handouts students fill out when a test comes back, so they look at how they prepared and what kinds of mistakes they made before the next one.",
+      "sources": [
+        {
+          "title": "Carnegie Mellon University, Eberly Center, Exam Wrappers",
+          "url": "https://www.cmu.edu/teaching/designteach/teach/examwrappers/"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/student-used-ai-conversation-questions",
+      "title": "Think a student used AI? Questions for a calm 3-minute conversation about their own work",
+      "category": "Students and AI",
+      "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus the conversation",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "A [grade] student turned in an essay for this assignment: [paste the assignment]. Here are my own notes on what the essay argues and the evidence it uses (no student name): [3 to 5 bullet points]. I'm not sure the student wrote it. Write [6] questions for a calm 3-minute conversation where the student can show me they understand their own work: about their choices, their sources, a word or phrase they used, and what they would change. They should be questions a student who wrote it could answer, and none should sound like an accusation. For each question, say what a confident answer and a worrying answer might sound like. Then tell me plainly what this conversation can and can't prove.",
+      "why_it_works": "AI detectors aren't reliable enough to accuse a student on their own: in a Stanford study, popular detectors flagged 61% of a set of essays by non-native English writers as AI-written, while doing well on essays by US 8th graders.",
+      "sources": [
+        {
+          "title": "Liang et al., GPT detectors are biased against non-native English writers (arXiv, 2023; published in Patterns)",
+          "url": "https://arxiv.org/abs/2304.02819"
+        },
+        {
+          "title": "Stanford HAI, AI detectors biased against non-native English writers",
+          "url": "https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/presentation-practice-checklist",
+      "title": "Presentation practice checklist for students, and Speaker Coach coming to Learning Activities",
+      "category": "Tools",
+      "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot for the checklist, Microsoft Learning Activities for Speaker Coach",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (we tested the checklist in a plain chat; we didn't test Speaker Coach)",
+      "prompt": "My [grade] students are giving [length]-minute presentations on [topic]. Make a practice plan they can follow on their own before the real one: [3] practice runs, each with one focus (what to say, then how to say it, then timing). For each run, give a short checklist in words a [grade] student would use, of what to listen for when they play back their own recording. Include one way to cut filler words like \"um\" and \"like,\" and one way to practice a strong first sentence. Then write 3 questions a classmate can ask after a practice run. Don't make it about memorizing a script word for word.",
+      "why_it_works": "Students \"practice\" by reading their slides once in their head. Three runs with one focus each gives practice a purpose, and the checklist tells them what to listen for.",
+      "sources": [
+        {
+          "title": "Microsoft Education Blog, What's New in Microsoft EDU, December 2026",
+          "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+        }
+      ],
+      "date": "2026-12-12"
     }
   ]
 }
