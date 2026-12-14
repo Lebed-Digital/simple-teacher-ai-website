@@ -1988,7 +1988,7 @@
     },
     {
       "url": "https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student",
-      "title": "ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student",
+      "title": "ChatGPT's new voice: practice explaining a hard idea to a pretend confused student",
       "category": "Tools",
       "grades": "6-12",
       "subjects": [
@@ -2003,7 +2003,7 @@
       "why_it_works": "You find the holes in an explanation when someone looks confused, and it's better to find them before 30 students do.",
       "sources": [
         {
-          "title": "OpenAI, ChatGPT release notes (November 20, 2026: retiring Advanced and Standard Voice)",
+          "title": "OpenAI, ChatGPT release notes (December 2026: Advanced and Standard Voice retired)",
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         },
         {

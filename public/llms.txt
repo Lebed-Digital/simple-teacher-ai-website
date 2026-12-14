@@ -106,7 +106,7 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Graph reading questions from a real data table, with the math worked out](https://www.simpleteacherai.com/ideas/graph-reading-questions): Assessment, 6-12, Math, Science. Worked first try.
 - [ChatGPT's Live Dictation: talk through today's lesson, get tomorrow's changes](https://www.simpleteacherai.com/ideas/lesson-reflection-by-voice): Tools, K-12. Worked first try.
 - [End-of-semester student feedback survey, then let Gemini in Google Forms find the patterns](https://www.simpleteacherai.com/ideas/student-feedback-survey): Tools, 3-12. Worked first try.
-- [ChatGPT voice is changing December 11: practice explaining a hard idea to a pretend confused student](https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student): Tools, 6-12. Worked first try.
+- [ChatGPT's new voice: practice explaining a hard idea to a pretend confused student](https://www.simpleteacherai.com/ideas/practice-explaining-to-confused-student): Tools, 6-12. Worked first try.
 - [100th day of school activities that practice real math](https://www.simpleteacherai.com/ideas/100th-day-of-school-activities): Planning, K-2, Math. Worked first try.
 - [Winter writing prompts every student can answer](https://www.simpleteacherai.com/ideas/winter-writing-prompts): Planning, 2-8, Reading and writing. Works after a fix.
 - [Valentine's Day math activities that still practice the skill](https://www.simpleteacherai.com/ideas/valentines-day-math-activities): Planning, 1-4, Math. Worked first try.
