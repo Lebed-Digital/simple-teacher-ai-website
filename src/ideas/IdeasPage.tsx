@@ -26,7 +26,7 @@ export function IdeasPage() {
 
   useSeoMeta({
     title: `${stats.total} Tested AI Ideas for Teachers | Simple Teacher AI`,
-    description: `Copy-and-paste AI prompts for teachers. All ${stats.total} were run on a sample class and checked by hand, with notes on what the AI got wrong.`,
+    description: `Copy-and-paste AI prompts for teachers. All ${stats.total} were run on a sample class and checked line by line, with notes on what the AI got wrong.`,
     path: '/ideas',
   })
 
@@ -73,7 +73,7 @@ export function IdeasPage() {
         <div className="mx-auto max-w-6xl">
           <div className="library-intro">
             <div>
-              <p className="glass-pill rise"><span className="dot" />Every idea tested by hand</p>
+              <p className="glass-pill rise"><span className="dot" />Every idea tested on a sample class</p>
               <h1 className="rise mt-5 max-w-3xl text-balance font-serif text-5xl font-semibold leading-[1.02] tracking-[-0.04em] text-[var(--heading)] sm:text-7xl" style={{ animationDelay: '.06s' }}>
                 The idea <em className="grad-text">library.</em>
               </h1>

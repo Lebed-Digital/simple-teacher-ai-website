@@ -160,7 +160,7 @@ write('src/ideas/ideas.json', JSON.stringify(ideas))
 const feed = {
   name: 'Simple Teacher AI: tested AI ideas for teachers',
   home_page_url: `${SITE}/ideas`,
-  description: 'Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and checked by hand. The verdict says what happened.',
+  description: 'Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and every answer was checked. The verdict says what happened.',
   updated: ideas.map((i) => i.date).sort().at(-1),
   privacy: 'Never put student names or identifying details into an AI tool. Use your district-approved tool.',
   items: ideas.map((i) => ({

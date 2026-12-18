@@ -105,7 +105,7 @@ export function IdeaPage() {
                   <section key={i} className="prompt-box" aria-label={s.label}>
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <p className="prompt-label">{s.label}</p>
-                      <CopyButton text={s.text} label={idea.title} />
+                      <CopyButton text={s.text} label={idea.title} ideaId={idea.id} />
                     </div>
                     <p className="prompt-text"><PromptText text={s.text} /></p>
                     <p className="mt-4 text-xs font-semibold text-[var(--muted)]">
