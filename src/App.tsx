@@ -14,7 +14,19 @@ const socialLinks = [
 const pick = (ids: string[]) => ids.map((id) => ideas.find((i) => i.id === id)).filter(Boolean) as Idea[]
 
 const heroStack = pick(['b1-22', 'b2-17', 'b1-01'])
-const featured = pick(['b1-22', 'b1-01', 'b2-04', 'b2-13', 'b2-17', 'b2-23'])
+
+// "Six to try this week": 3 cards from the newest batch, then 3 dependable favorites.
+// The newest 3 update themselves each week: cards with a copyable prompt, a different category each where possible.
+const FAVORITES = ['b1-22', 'b1-01', 'b2-17']
+function newestThree() {
+  const latest = Math.max(...ideas.map((i) => i.batch))
+  const pool = ideas.filter((i) => i.batch === latest && i.prompt && !FAVORITES.includes(i.id))
+  const picks: Idea[] = []
+  for (const i of pool) if (picks.length < 3 && !picks.some((p) => p.category === i.category)) picks.push(i)
+  for (const i of pool) if (picks.length < 3 && !picks.includes(i)) picks.push(i)
+  return picks
+}
+const featured = [...newestThree(), ...pick(FAVORITES)]
 
 function HeroCard({ idea, className }: { idea: Idea; className: string }) {
   const c = categoryOf(idea.category)
@@ -36,7 +48,7 @@ function App() {
 
   useSeoMeta({
     title: 'Simple Teacher AI | Tested AI Ideas for Teachers',
-    description: `${stats.total} practical AI ideas for teachers, with copy-and-paste prompts. Every one was tested on a sample class and checked by hand.`,
+    description: `${stats.total} practical AI ideas for teachers, with copy-and-paste prompts. Every one was tested on a sample class and checked line by line.`,
     path: '/',
   })
 
@@ -62,7 +74,7 @@ function App() {
       <section className="home-hero hero-glow px-4 pb-16 pt-8 sm:px-8 sm:pb-24 sm:pt-14">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
           <div>
-            <p className="glass-pill rise"><span className="dot" />New: {stats.total} ideas, every one tested by hand</p>
+            <p className="glass-pill rise"><span className="dot" />New: {stats.total} ideas, every one tested on a sample class</p>
             <h1 className="hero-title rise mt-6 font-serif font-semibold text-[var(--heading)]" style={{ animationDelay: '.06s' }}>
               AI ideas for teachers, <em className="grad-text">tested before you try them.</em>
             </h1>
@@ -167,7 +179,7 @@ function App() {
             <h2 id="test-heading" className="section-title">Anyone can post a prompt. <em className="grad-text">We grade ours.</em></h2>
             <ol className="steps mt-10">
               <li><b>1</b><div><strong>Filled in with a made-up class.</strong> A sample 3rd, 5th, or 7th grade class. Never a real student.</div></li>
-              <li><b>2</b><div><strong>Checked by hand.</strong> We work every math problem, count the words, and compare every quote to the source text.</div></li>
+              <li><b>2</b><div><strong>Checked line by line.</strong> We work every math problem, count the words, and compare every quote to the source text.</div></li>
               <li><b>3</b><div><strong>Fixed, then retested.</strong> If it broke, we fix the prompt and run it again. Every card says what you still need to check.</div></li>
             </ol>
           </div>

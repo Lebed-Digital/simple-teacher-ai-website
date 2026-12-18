@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Each page's built HTML has plain readable text (scripts/prerender.mjs) for link previews and crawlers that don't run code. Visitors whose browser runs the site's code see the normal React page instead, so hide the plain copy for them. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <style>.js .prerender{display:none}.prerender{max-width:46rem;margin:0 auto;padding:1.5rem 1rem;line-height:1.6;font-family:system-ui,sans-serif}.prerender h1{font-size:2rem;font-weight:700;margin:1rem 0}.prerender h2{font-size:1.4rem;font-weight:700;margin:1.5rem 0 .5rem}.prerender p,.prerender ul,.prerender ol,.prerender pre{margin:.75rem 0}.prerender ul,.prerender ol{padding-left:1.5rem;list-style:disc}.prerender pre{white-space:pre-wrap}.prerender a{text-decoration:underline}</style>
     <meta name="theme-color" content="#14131a" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

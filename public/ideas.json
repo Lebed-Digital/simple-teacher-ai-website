@@ -1,7 +1,7 @@
 {
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
-  "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and checked by hand. The verdict says what happened.",
+  "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and every answer was checked. The verdict says what happened.",
   "updated": "2026-12-12",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { SiteHeader } from '../components/SiteHeader'
 import { SiteFooter } from '../components/SiteFooter'
 import { STAMP, categoryOf, type Idea, type Status } from './data'
+import { track } from '../analytics'
 
 export function PageShell({ children }: { children: ReactNode }) {
   return (
@@ -17,12 +18,13 @@ export function PageShell({ children }: { children: ReactNode }) {
   )
 }
 
-export function CopyButton({ text, label, size = 'md' }: { text: string; label: string; size?: 'sm' | 'md' }) {
+export function CopyButton({ text, label, ideaId, size = 'md' }: { text: string; label: string; ideaId: string; size?: 'sm' | 'md' }) {
   const [copied, setCopied] = useState(false)
   async function copy() {
     try {
       await navigator.clipboard.writeText(text)
       setCopied(true)
+      track('copy_prompt', { idea_id: ideaId })
       window.setTimeout(() => setCopied(false), 2000)
     } catch {
       setCopied(false)
@@ -82,7 +84,7 @@ export function IdeaCard({ idea, style }: { idea: Idea; style?: CSSProperties })
       </dl>
       <div className="relative z-10 mt-4 flex items-center justify-between gap-3 border-t border-[var(--border)] pt-4">
         <span className="truncate text-xs font-bold uppercase tracking-[0.08em] text-[var(--cat)]" title={idea.tool}>{idea.tool.split(/[(,]/)[0].trim()}</span>
-        {idea.prompt ? <CopyButton text={idea.prompt} label={idea.title} size="sm" /> : <span className="shrink-0 text-xs font-bold text-[var(--muted)]">How-to inside →</span>}
+        {idea.prompt ? <CopyButton text={idea.prompt} label={idea.title} ideaId={idea.id} size="sm" /> : <span className="shrink-0 text-xs font-bold text-[var(--muted)]">How-to inside →</span>}
       </div>
     </article>
   )
@@ -106,6 +108,8 @@ export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
       const data = await res.json().catch(() => ({}))
       if (!res.ok) throw new Error(data.error || 'Something went wrong. Please try again.')
       setState('sent')
+      // Counts sign-up requests (the confirm click happens later, in the email). No email address is sent to GA.
+      track('sign_up', { method: 'newsletter', form_id: id })
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong. Please try again.')
       setState('error')
