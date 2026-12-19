@@ -2,7 +2,7 @@
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
   "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and every answer was checked. The verdict says what happened.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [
     {
@@ -2258,6 +2258,275 @@
         }
       ],
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/mlk-day-activities",
+      "title": "Martin Luther King Jr. Day activities for elementary: his real story, questions that make kids think, and a service project",
+      "category": "Planning",
+      "grades": "K-5",
+      "subjects": [
+        "Social studies"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the facts",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a [30]-minute Martin Luther King Jr. Day lesson for my [grade] class. Include: (1) a read-aloud about Dr. King's life, [250] words or fewer, in words a [grade] student understands, that covers more than the \"I Have a Dream\" speech (for example the Montgomery bus boycott and his work for voting rights) and is honest that he was killed, said in a way that fits [grade]; (2) [5] discussion questions, from easy to harder, that ask students to think, not just remember; (3) one service project the class can do at school in [20] minutes, with no money and nothing from home, and say how it connects to Dr. King's work. After the read-aloud, list every date, number, and name you used, one per line, so I can check them. Don't quote Dr. King unless you're sure of the exact words, and say where he said them.",
+      "why_it_works": "A lot of MLK Day lessons stop at one famous line. Naming the boycott and voting rights gets you the work he spent his life on, and asking for an honest, age-fitting sentence about his death saves you from writing it on the spot.",
+      "sources": [
+        {
+          "title": "Stanford King Institute, Martin Luther King Jr. Research and Education Institute",
+          "url": "https://kinginstitute.stanford.edu/"
+        },
+        {
+          "title": "AmeriCorps, Martin Luther King, Jr., National Day of Service",
+          "url": "https://www.americorps.gov/serve/volunteer/mlk-day"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/lunar-new-year-activities",
+      "title": "Lunar New Year activities for the classroom, with the facts checked",
+      "category": "Planning",
+      "grades": "K-5",
+      "subjects": [
+        "Social studies"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the facts",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Plan [3] Lunar New Year activities for my [grade] class. Lunar New Year is on [February 6, 2027]. Include a read-aloud of [200] words or fewer that says Lunar New Year is celebrated in many places, including China, Korea, and Vietnam, with different names, and that not every family celebrates it the same way. Keep the holiday in it: name real traditions, say which place each one comes from, and include this year's zodiac animal. Then one math activity and one art or movement activity that are clearly about Lunar New Year, not just about new beginnings. No costumes, accents, or \"dress up as\" activities, and no food. If a student celebrates, they can share only if they want to, so don't build an activity around a student explaining their culture. After the plan, write out every fact about the holiday you used (names, dates, zodiac animals, traditions), one per line, with the place it belongs to, and mark each one sure or (check).",
+      "why_it_works": "Lunar New Year lessons can slide into \"everyone in China does this,\" or a craft that turns a culture into a costume.",
+      "sources": [
+        {
+          "title": "Hong Kong Observatory, 2027 Gregorian-Lunar calendar",
+          "url": "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf"
+        },
+        {
+          "title": "Royal Museums Greenwich, Lunar New Year dates and zodiac animals",
+          "url": "https://www.rmg.co.uk/stories/topics/lunar-new-year-dates-animals-zodiac"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/groundhog-day-shadow-experiment",
+      "title": "Groundhog Day activities: a shadow experiment kids can actually test",
+      "category": "Planning",
+      "grades": "K-2",
+      "subjects": [
+        "Science"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to check the science",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a Groundhog Day science activity on shadows for my [grade] class. Students go outside [3] times in one day and trace the shadow of the same object, standing straight up in the same marked spot each time, on paper or with chalk. They record the time, how long the shadow is, and which way it points, then compare. Give: a question students try to answer, what they predict, the steps in words a [grade] student understands, what they should expect to see and the real science behind it in one or two sentences, and an indoor flashlight version for a cloudy day. If we can only go out twice, tell me which two times show the biggest difference. Include one sentence I can say about whether a groundhog can really predict the weather. Don't give any accuracy number unless you tell me where it comes from. If any part depends on where we live or the time of year, tell me.",
+      "why_it_works": "Groundhog Day is built on a shadow, so it's a natural way into how shadows change during the day.",
+      "sources": [
+        {
+          "title": "NOAA National Centers for Environmental Information, Groundhog Day forecasts and climate history",
+          "url": "https://www.ncei.noaa.gov/news/groundhog-day-forecasts-and-climate-history"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/winter-science-experiments",
+      "title": "Winter science experiments that test something, even where it doesn't snow",
+      "category": "Planning",
+      "grades": "2-5",
+      "subjects": [
+        "Science"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the science and safety",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Give me [3] winter science experiments for my [grade] class, using only [materials I have, e.g. ice cubes, salt, sugar, sand, cups, thermometers, a freezer, a stopwatch]. They must work whether or not it snows where we live. Each must test one question, changing one thing and keeping everything else the same: name what changes, what stays the same, and what students measure. Give exact amounts (like 1 teaspoon of salt), about how long each takes, and how many times to repeat it. Use amounts far enough apart to show a difference, and warn me if any could come out too close to tell. For each one, list every hazard if I do it live, what could make it come out differently than you describe when we actually do it, and the result to expect with the real science behind it in words a [grade] student understands.",
+      "why_it_works": "Many winter \"experiments\" are demonstrations with nothing to test. Naming what changes and what stays the same makes each one a real experiment.",
+      "sources": [
+        {
+          "title": "Science Buddies, Variables in your science fair project",
+          "url": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/percent-word-problems",
+      "title": "Percent word problems with discounts, tax, and tips, with every step worked out",
+      "category": "Planning",
+      "grades": "6-8",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the answer key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [10] percent word problems for my [grade] class about [discounts, sales tax, tips, and percent increase or decrease], with prices that look like real store prices. Go from easier to harder. Include at least two that take two steps (like a discount and then tax), and one where a common mistake gives a believable wrong answer (like taking 20% off and then adding 20% back and expecting the original price). Vary the wording so they don't all follow the same pattern, and don't let any answer match a number in the problem. Solve every problem yourself, round money to the cent, and write all math as plain text, like 0.2 x 45 = 9. Then give an answer key that shows each step, and for the common-mistake problem, show the wrong answer and why it's wrong.",
+      "why_it_works": "Percent problems are easy to write and easy to get wrong in the key, especially when rounding money.",
+      "sources": [
+        {
+          "title": "Illustrative Mathematics, Grade 7 Unit 4: Proportional Relationships and Percentages",
+          "url": "https://im.kendallhunt.com/MS/teachers/2/4/index.html"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/argumentative-essay-topics",
+      "title": "Argumentative essay topics for high school that students can really argue both ways",
+      "category": "Planning",
+      "grades": "9-12",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to read the list",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [20] argumentative essay topics for my [grade] class. Each must be a question a student could argue either way using real evidence they can find (studies, data, laws, or news articles), not just opinion. Don't use topics where one side argues a group of people deserves fewer rights, and leave out [any topics my school doesn't allow]. Mix school life, technology, science, sports, and local or national policy. Keep each under 20 words. For [5] of them, give the kind of evidence each side could use and where a student could look for it, but don't name a study or give a number unless you're sure it's real. Then mark any topic with a settled answer, or one that might be out of date.",
+      "why_it_works": "The hardest part of an argument essay is a topic with two real sides. Asking for evidence-based questions instead of opinion questions gets you topics students can research, and ruling out \"should this group have rights\" topics keeps the debate about policy, not about classmates.",
+      "sources": [
+        {
+          "title": "The New York Times Learning Network, Argumentative writing prompts",
+          "url": "https://www.nytimes.com/spotlight/learning-network-argumentative-prompts"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/snow-day-e-learning-plan",
+      "title": "Snow day lesson plan: an e-learning day students can do without you",
+      "category": "Classroom routines",
+      "grades": "2-8",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to check the answer key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write a snow day (e-learning day) plan for my [grade] class that students can do at home without me. It practices only things we've already learned: [list 2 or 3 recent skills]. Total work time is about [90 minutes] for the whole day. Every task works on paper or on a phone, with no printer and no new logins. Directions must be short enough that a [grade] student can do it alone, and no family member should have to teach anything. Include at least one task that gets them moving or off a screen. Write it as a one-page message I can post, with a time estimate for each task, then a separate answer key for anything with right answers. Solve every problem yourself and write math as plain text, like 3 x 4 = 12. After the plan, add up the time estimates and tell me the total.",
+      "why_it_works": "Snow day work goes wrong when it needs a printer, a new login, or a parent to teach a new skill.",
+      "sources": [
+        {
+          "title": "Education Week, 5 tips for switching from snow days to remote classes",
+          "url": "https://www.edweek.org/leadership/5-tips-for-switching-from-snow-days-to-remote-classes/2023/01"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/indoor-recess-games",
+      "title": "Indoor recess games for a classroom with desks, no screens, and no one sitting out",
+      "category": "Classroom routines",
+      "grades": "K-5",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Give me [10] indoor recess games for my [grade] class of [number] students in a regular classroom with desks. Each game must need no screens and nothing I'd have to buy, work in the space between desks without running, and have rules a [grade] student can learn in under a minute. No touching or tagging games. Every child plays: no games where kids are out and sit for long, or say how they get back in quickly. Mix quiet games and moving games, in two separate lists. For each, give the rules in 3 steps or fewer and one thing to watch for so no one gets hurt or left out.",
+      "why_it_works": "The CDC and SHAPE America's recess strategies call on schools to plan indoor recess spaces, but the games are usually left to whoever is on duty.",
+      "sources": [
+        {
+          "title": "CDC and SHAPE America, Strategies for Recess in Schools",
+          "url": "https://www.cdc.gov/physical-activity-education/media/pdfs/2019_04_25_SchoolRecess_strategies_508tagged.pdf"
+        },
+        {
+          "title": "CDC, Recess",
+          "url": "https://www.cdc.gov/physical-activity-education/recess/index.html"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/syllabus-template",
+      "title": "Syllabus template for second semester: your policies on one page, organized by students' questions",
+      "category": "Classroom routines",
+      "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to compare it with your policies",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Rewrite my course policies below into a one-page syllabus for my [grade] [subject] students that they will actually read. Organize it around the questions students ask (How is my grade figured? What if I'm absent? Can I use AI?). Copy every rule, number, and deadline exactly as I wrote it, and don't add any rule I didn't write. After the syllabus, list every place you shortened or reworded a rule, and anything in my notes you left out, with the reason. Then write [5] quiz questions students can answer only by reading the syllabus, with answers. Here are my policies: [paste your policies]",
+      "why_it_works": "Students read the parts of a syllabus that affect their grade and skip the rest, so organizing it by their questions puts those parts first.",
+      "sources": [
+        {
+          "title": "University of Michigan LSA, Creating a syllabus students will actually use",
+          "url": "https://sites.lsa.umich.edu/learningteachingconsulting/2026/08/27/creating-a-syllabus-students-will-actually-use/"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/ai-image-checking-lesson",
+      "title": "Is this image real or AI? A lesson that teaches checking, not guessing",
+      "category": "Students and AI",
+      "grades": "6-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus the class period",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a [45]-minute lesson for my [grade] class on checking whether an image online is real, AI-generated, or a real photo shown with a false caption. Don't teach that you can tell by looking (extra fingers, blurry text) as the main skill: say why those clues are getting less reliable. Teach checks students can actually do: who posted it and what else they post, whether trusted news outlets show the same image, a reverse image search, and whether the caption matches where and when it was taken. Write [4] made-up scenarios I can describe in words (the image, the caption, who shared it). For each one, say which checks would settle it and what students would likely find. Include at least one real photo with a false caption and one where the honest answer is \"we can't tell yet.\" End with a 3-question exit ticket.",
+      "why_it_works": "Spot-the-fake quizzes teach students to hunt for glitches, and newer image tools leave fewer of them.",
+      "sources": [
+        {
+          "title": "The News Literacy Project, AI or not? lesson",
+          "url": "https://newslit.org/news-and-research/ai-or-not/"
+        },
+        {
+          "title": "PBS News Hour Classroom, How to recognize AI-generated content",
+          "url": "https://www.pbs.org/newshour/classroom/lesson-plans/2025/04/recognizing-ai-generated-content"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/copilot-study-guide-check",
+      "title": "Copilot's new study guide for students is rolling out: check what it does with your notes first",
+      "category": "Tools",
+      "grades": "8-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot for the check, Microsoft Copilot Study and Learn for students",
+      "takes_about": "10 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (we tested in a plain chat, not inside Copilot)",
+      "prompt": "Make a study guide for [grade] students from my notes below: a short overview, the key topics, a glossary, the common misconceptions, and [5] quiz questions that explain each answer. Use only my notes, and mark anything that isn't in my notes with (added). Keep each fact complete: don't shorten a fact until it changes. After the guide, list every place my notes were unclear or could be read two ways, and any fact in my notes you think is wrong. [paste your notes]",
+      "why_it_works": "Running your own notes through a study-guide prompt shows you what an AI does with them before your students see it.",
+      "sources": [
+        {
+          "title": "Microsoft Education Blog, What's New in Microsoft EDU, December 2026",
+          "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+        }
+      ],
+      "date": "2026-12-19"
     }
   ]
 }
