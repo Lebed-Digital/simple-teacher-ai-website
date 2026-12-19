@@ -117,4 +117,15 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Exam wrapper: a reflection sheet for when you hand back the test](https://www.simpleteacherai.com/ideas/exam-wrapper): Assessment, 6-12. Worked first try.
 - [Think a student used AI? Questions for a calm 3-minute conversation about their own work](https://www.simpleteacherai.com/ideas/student-used-ai-conversation-questions): Students and AI, 6-12. Worked first try.
 - [Presentation practice checklist for students, and Speaker Coach coming to Learning Activities](https://www.simpleteacherai.com/ideas/presentation-practice-checklist): Tools, 6-12. Worked first try.
+- [Martin Luther King Jr. Day activities for elementary: his real story, questions that make kids think, and a service project](https://www.simpleteacherai.com/ideas/mlk-day-activities): Planning, K-5, Social studies. Worked first try.
+- [Lunar New Year activities for the classroom, with the facts checked](https://www.simpleteacherai.com/ideas/lunar-new-year-activities): Planning, K-5, Social studies. Works after a fix.
+- [Groundhog Day activities: a shadow experiment kids can actually test](https://www.simpleteacherai.com/ideas/groundhog-day-shadow-experiment): Planning, K-2, Science. Worked first try.
+- [Winter science experiments that test something, even where it doesn't snow](https://www.simpleteacherai.com/ideas/winter-science-experiments): Planning, 2-5, Science. Works after a fix.
+- [Percent word problems with discounts, tax, and tips, with every step worked out](https://www.simpleteacherai.com/ideas/percent-word-problems): Planning, 6-8, Math. Worked first try.
+- [Argumentative essay topics for high school that students can really argue both ways](https://www.simpleteacherai.com/ideas/argumentative-essay-topics): Planning, 9-12, Reading and writing. Worked first try.
+- [Snow day lesson plan: an e-learning day students can do without you](https://www.simpleteacherai.com/ideas/snow-day-e-learning-plan): Classroom routines, 2-8. Worked first try.
+- [Indoor recess games for a classroom with desks, no screens, and no one sitting out](https://www.simpleteacherai.com/ideas/indoor-recess-games): Classroom routines, K-5. Worked first try.
+- [Syllabus template for second semester: your policies on one page, organized by students' questions](https://www.simpleteacherai.com/ideas/syllabus-template): Classroom routines, 6-12. Worked first try.
+- [Is this image real or AI? A lesson that teaches checking, not guessing](https://www.simpleteacherai.com/ideas/ai-image-checking-lesson): Students and AI, 6-12. Worked first try.
+- [Copilot's new study guide for students is rolling out: check what it does with your notes first](https://www.simpleteacherai.com/ideas/copilot-study-guide-check): Tools, 8-12. Worked first try.
 <!-- IDEAS:END -->
