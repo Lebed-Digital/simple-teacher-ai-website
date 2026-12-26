@@ -36,5 +36,8 @@
       "permanent": false
     }
   ],
+  "headers": [
+    { "source": "/printables/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ],
   "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
 }

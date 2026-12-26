@@ -1376,7 +1376,7 @@
       "verdict": "Worked first try",
       "verdict_detail": "worked first try",
       "prompt": "Write [20] morning meeting sharing questions for my [grade] class for [the first weeks back in January, February, or the weeks before winter break]. Every child must be able to answer every question, whether or not their family celebrates a holiday, travels, or gives gifts. So no questions about presents, trips, holiday plans, valentines, what they did over break, new year plans, or things a family buys, and no questions that make a child explain their family. Mix the kinds: some silly, some about school, some about favorites, some \"would you rather.\" Include a few that fit the time of year, like winter, kindness, or getting back into the class routine, as long as every child can still answer them. Keep each question under 15 words, in words a [grade] student can read. After the list, check each question against these rules and list any that could leave a child out, with a fix.",
-      "why_it_works": "\"What are you doing over break?\" is a hard question for the child whose break means no trip, no gifts, or a hard time at home.",
+      "why_it_works": "20 January questions, ready to use, with nothing about presents, trips, or family. Plus February and December examples, and the prompt to make your own set.",
       "sources": [
         {
           "title": "Responsive Classroom, Handling the Holidays: Morning Meeting Sharing",

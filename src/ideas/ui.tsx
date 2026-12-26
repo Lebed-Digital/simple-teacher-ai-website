@@ -2,7 +2,7 @@ import { useState, type CSSProperties, type FormEvent, type ReactNode } from 're
 import { Link } from 'react-router-dom'
 import { SiteHeader } from '../components/SiteHeader'
 import { SiteFooter } from '../components/SiteFooter'
-import { STAMP, categoryOf, type Idea, type Status } from './data'
+import { STAMP, categoryOf, type Freebie, type Idea, type Status } from './data'
 import { track } from '../analytics'
 
 export function PageShell({ children }: { children: ReactNode }) {
@@ -91,7 +91,8 @@ export function IdeaCard({ idea, style }: { idea: Idea; style?: CSSProperties })
 }
 
 // Our own signup (api/subscribe.js): teachers stay on the page and get a confirmation email from Resend.
-export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
+// With a freebie, the confirmation email and the "You're in!" page hand over that printable.
+export function NewsletterForm({ id = 'news-email', freebie }: { id?: string; freebie?: Freebie }) {
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
   const [error, setError] = useState('')
 
@@ -103,7 +104,7 @@ export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: form.get('email'), website: form.get('website') }),
+        body: JSON.stringify({ email: form.get('email'), website: form.get('website'), freebie: freebie?.id }),
       })
       const data = await res.json().catch(() => ({}))
       if (!res.ok) throw new Error(data.error || 'Something went wrong. Please try again.')
@@ -120,7 +121,7 @@ export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
     return (
       <div className="news-form news-done" role="status">
         <p className="font-bold">Almost done! Check your email.</p>
-        <p className="mt-1 text-sm opacity-80">Click the link we just sent to confirm. Not there in a minute? Check spam or Promotions.</p>
+        <p className="mt-1 text-sm opacity-80">Click the link we just sent to {freebie ? 'confirm and get your printable' : 'confirm'}. Not there in a minute? Check spam or Promotions.</p>
       </div>
     )
   }
@@ -132,7 +133,7 @@ export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
         <input id={id} name="email" type="email" required autoComplete="email" placeholder="you@example.com" className="news-input" />
         {/* Honeypot: hidden from people, bots fill it in. */}
         <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-        <button type="submit" disabled={state === 'sending'} className="news-button">{state === 'sending' ? 'Sending…' : 'Subscribe'}</button>
+        <button type="submit" disabled={state === 'sending'} className="news-button">{state === 'sending' ? 'Sending…' : freebie?.button ?? 'Subscribe'}</button>
       </div>
       {state === 'error' && <p role="alert" className="mt-2 text-sm font-semibold text-[#e5484d]">{error}</p>}
       <p className="mt-2 text-xs opacity-70">Personal email works best. School filters sometimes block newsletters.</p>
@@ -143,12 +144,24 @@ export function NewsletterForm({ id = 'news-email' }: { id?: string }) {
 // Short invite right under an idea's prompt, where a teacher who just copied it is paying attention.
 export function InlineSignup() {
   return (
-    <aside className="inline-signup" aria-labelledby="inline-signup-heading">
+    <aside id="signup" className="inline-signup" aria-labelledby="inline-signup-heading">
       <h2 id="inline-signup-heading" className="font-serif text-xl font-semibold tracking-[-0.02em] text-[var(--heading)]">
         Want tested ideas like this in your inbox?
       </h2>
       <p className="mt-1 text-sm leading-6 text-[var(--muted)]">One free email a week: the newest ideas, and what the AI still got wrong. Unsubscribe anytime.</p>
       <div className="mt-4"><NewsletterForm id="news-email-inline" /></div>
+    </aside>
+  )
+}
+
+// Same spot in the page flow, but offers a printable. Used by ideas that have one.
+export function FreebieSignup({ freebie }: { freebie: Freebie }) {
+  return (
+    <aside id="signup" className="inline-signup freebie-signup" aria-labelledby="freebie-heading">
+      <h2 id="freebie-heading" className="font-serif text-2xl font-semibold tracking-[-0.02em] text-[var(--heading)]">{freebie.heading}</h2>
+      <p className="mt-2 leading-7 text-[var(--ink)]">{freebie.blurb}</p>
+      <div className="mt-4"><NewsletterForm id="news-email-freebie" freebie={freebie} /></div>
+      <p className="mt-2 text-sm leading-6 text-[var(--muted)]">You’ll also get our free email once a week: new AI ideas for teachers, tested first. Unsubscribe anytime.</p>
     </aside>
   )
 }

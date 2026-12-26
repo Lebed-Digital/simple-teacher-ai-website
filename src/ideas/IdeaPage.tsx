@@ -1,8 +1,8 @@
-import { useEffect, useRef, type CSSProperties } from 'react'
+import { Fragment, useEffect, useRef, type CSSProperties } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useSeoMeta } from '../blog/useSeoMeta'
 import { categoryOf, getIdea, ideas } from './data'
-import { CategoryPill, CopyButton, IdeaCard, InlineSignup, NewsletterBand, PageShell, PromptText, Stamp } from './ui'
+import { CategoryPill, CopyButton, FreebieSignup, IdeaCard, InlineSignup, NewsletterBand, PageShell, PromptText, Stamp } from './ui'
 
 export function IdeaPage() {
   const { slug } = useParams<{ slug: string }>()
@@ -91,7 +91,7 @@ export function IdeaPage() {
               <div className="meta-tool"><dt>Tool</dt><dd>{idea.tool}</dd></div>
             </dl>
             <nav className="detail-jumps" aria-label="On this page">
-              <a href="#idea-content">{idea.prompt ? 'Read the prompt' : 'Read the idea'} <span aria-hidden="true">↓</span></a>
+              <a href="#idea-content">{idea.freebie?.jump ?? (idea.prompt ? 'Read the prompt' : 'Read the idea')} <span aria-hidden="true">↓</span></a>
               <a href="#test-heading">{idea.status === 'untested' ? 'What to check' : 'See the test notes'} <span aria-hidden="true">↓</span></a>
             </nav>
           </aside>
@@ -100,7 +100,11 @@ export function IdeaPage() {
             <div className="flex flex-col gap-6">
               {idea.segments.map((s, i) =>
                 s.type === 'note' ? (
-                  <div key={i} className="idea-prose" dangerouslySetInnerHTML={{ __html: s.html }} />
+                  <Fragment key={i}>
+                    <div className="idea-prose" dangerouslySetInnerHTML={{ __html: s.html }} />
+                    {/* The first note is the ready-to-use part (the build checks that), so offer the printable right after it. */}
+                    {i === 0 && idea.freebie ? <FreebieSignup freebie={idea.freebie} /> : null}
+                  </Fragment>
                 ) : (
                   <section key={i} className="prompt-box" aria-label={s.label}>
                     <div className="flex flex-wrap items-center justify-between gap-3">
@@ -116,7 +120,7 @@ export function IdeaPage() {
               )}
             </div>
 
-            <InlineSignup />
+            {idea.freebie ? null : <InlineSignup />}
 
             <section className={`test-paper mt-10 test-${idea.status}`} aria-labelledby="test-heading">
               <div className="flex flex-wrap items-center justify-between gap-3">
