@@ -128,4 +128,15 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Syllabus template for second semester: your policies on one page, organized by students' questions](https://www.simpleteacherai.com/ideas/syllabus-template): Classroom routines, 6-12. Worked first try.
 - [Is this image real or AI? A lesson that teaches checking, not guessing](https://www.simpleteacherai.com/ideas/ai-image-checking-lesson): Students and AI, 6-12. Worked first try.
 - [Copilot's new study guide for students is rolling out: check what it does with your notes first](https://www.simpleteacherai.com/ideas/copilot-study-guide-check): Tools, 8-12. Worked first try.
+- [Presidents' Day activities for elementary: true stories, real thinking, and no cherry tree](https://www.simpleteacherai.com/ideas/presidents-day-activities): Planning, K-5, Social studies. Works after a fix.
+- [Kindness activities for Random Acts of Kindness Week that every child can join](https://www.simpleteacherai.com/ideas/kindness-activities): Planning, K-5. Worked first try.
+- [Engineering design challenges for Engineers Week, with a fair test and the materials math done](https://www.simpleteacherai.com/ideas/engineering-design-challenges): Planning, 3-8, Science. Works after a fix.
+- [Opinion writing prompts for elementary, with a graphic organizer and a model paragraph](https://www.simpleteacherai.com/ideas/opinion-writing-prompts): Planning, 2-5, Reading and writing. Worked first try.
+- [Math journal prompts that make kids explain their thinking, with an answer key](https://www.simpleteacherai.com/ideas/math-journal-prompts): Planning, 2-5, Math. Works after a fix.
+- [Career exploration activities for middle school: an interest survey, real jobs, and no made-up salaries](https://www.simpleteacherai.com/ideas/career-exploration-activities): Planning, 6-8. Works after a fix.
+- [Exponential growth and decay word problems, with every step worked out](https://www.simpleteacherai.com/ideas/exponential-growth-decay-word-problems): Planning, 9-12, Math. Worked first try.
+- [TP-CASTT poetry analysis guide for any poem, with every claim backed by a quote](https://www.simpleteacherai.com/ideas/tpcastt-poetry-analysis): Planning, 9-12, Reading and writing. Worked first try.
+- [Safer Internet Day lesson: what to tell an AI chatbot, and what to keep private](https://www.simpleteacherai.com/ideas/safer-internet-day-ai-lesson): Students and AI, 6-10. Worked first try.
+- [Does AI make you think less? A class discussion built on a real survey of students](https://www.simpleteacherai.com/ideas/ai-critical-thinking-discussion): Students and AI, 7-12. Worked first try.
+- [Microsoft Learning Zone closes January 15, 2027: export your lessons, then turn them into quizzes you can keep](https://www.simpleteacherai.com/ideas/learning-zone-export-quiz): Tools, K-12. Worked first try.
 <!-- IDEAS:END -->
