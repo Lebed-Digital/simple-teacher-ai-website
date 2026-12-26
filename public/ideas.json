@@ -2,7 +2,7 @@
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
   "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and every answer was checked. The verdict says what happened.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [
     {
@@ -2527,6 +2527,295 @@
         }
       ],
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/presidents-day-activities",
+      "title": "Presidents' Day activities for elementary: true stories, real thinking, and no cherry tree",
+      "category": "Planning",
+      "grades": "K-5",
+      "subjects": [
+        "Social studies"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the facts",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Plan a [30]-minute Presidents' Day lesson for my [grade] class. The holiday is on [Monday, February 15, 2027]. Include: (1) a read-aloud of [200] words or fewer, in words a [grade] student understands, that says what the holiday is (its official federal name is Washington's Birthday), what a president's job is, and one true, specific story each about George Washington and Abraham Lincoln, with the year it happened. Pick stories historians agree really happened, not myths (no cherry tree, no wooden teeth). Before you write, check each story; if you are not sure it happened the way you tell it, pick a different one; (2) [5] discussion questions, from easy to harder, that ask students to think, not just remember; (3) one [10]-minute activity about what a president does or how a president is chosen, with no voting on real current politicians or parties. After the plan, write out every date, number, name, and fact about a president you used, one per line, and mark each one sure or (check). Don't quote a president unless you're sure of the exact words, and say where they said them.",
+      "why_it_works": "Presidents' Day lessons often run on myths (the cherry tree, wooden teeth) and on a holiday name that isn't the official one.",
+      "sources": [
+        {
+          "title": "U.S. Office of Personnel Management, Federal holidays",
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        },
+        {
+          "title": "George Washington's Mount Vernon, The cherry tree myth",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/cherry-tree-myth/"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/kindness-activities",
+      "title": "Kindness activities for Random Acts of Kindness Week that every child can join",
+      "category": "Planning",
+      "grades": "K-5",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan [5] kindness activities for my [grade] class for Random Acts of Kindness Week, [February 14-20, 2027], one per day, each [15] minutes or less. Use only things already in a classroom: no money, nothing from home, and no candy or food. Every student must be able to take part, including students who are shy or can't write much yet. No activity should single out a student, rank students, or ask anyone to share something private about their family. Mix kindness to classmates, to adults at school, and to the school or community. For each one, give the steps in words a [grade] student understands, what I need, and one question to ask afterward that gets kids thinking about how kindness feels to the person who gets it. Vary the activities so they don't all follow the same pattern (not five card-writing activities).",
+      "why_it_works": "Kindness week ideas online lean on things that cost money or leave someone out (candy grams, \"kindness awards\").",
+      "sources": [
+        {
+          "title": "Random Acts of Kindness Foundation, free Kindness in the Classroom lessons for educators",
+          "url": "https://www.randomactsofkindness.org/for-educators"
+        },
+        {
+          "title": "CASEL, What is the CASEL framework?",
+          "url": "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/engineering-design-challenges",
+      "title": "Engineering design challenges for Engineers Week, with a fair test and the materials math done",
+      "category": "Planning",
+      "grades": "3-8",
+      "subjects": [
+        "Science"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the materials and safety",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Give me [3] engineering design challenges for my [grade] class for Engineers Week ([February 21-27, 2027]), using only [materials I have, e.g. index cards, tape, paper cups, straws, string, pennies, a ruler, scissors]. Each must follow the design process: a problem, constraints (materials and time), a test with a number students measure (like how many pennies it holds), time to improve the design, and a second test. Give exact amounts of materials per group of [4], how long each part takes, and the total of each material for [6] groups. Say what makes a design succeed, in words a [grade] student understands, and the real science or engineering idea behind it. List every hazard. Tell me what could make the test unfair between groups (like pennies added at different speeds) and how to keep it fair. Warn me if any test might not show a difference between designs. The whole challenge, including cleanup, must fit in one [45]-minute class period. Before you finish, check that each design can really be built with the amounts and sizes you list (for example, whether one card is long enough to span a gap), and tell me if a challenge is likely too easy or too hard for [grade].",
+      "why_it_works": "\"Build the tallest tower\" is fun, but without a measured test and a second try, it isn't engineering.",
+      "sources": [
+        {
+          "title": "DiscoverE, Engineers Week",
+          "url": "https://discovere.org/programs/engineers-week/"
+        },
+        {
+          "title": "NGSS, Grades 3-5 engineering design standards",
+          "url": "https://www.nextgenscience.org/topic-arrangement/3-5engineering-design"
+        },
+        {
+          "title": "NGSS, Middle school engineering design standards",
+          "url": "https://www.nextgenscience.org/topic-arrangement/msengineering-design"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/opinion-writing-prompts",
+      "title": "Opinion writing prompts for elementary, with a graphic organizer and a model paragraph",
+      "category": "Planning",
+      "grades": "2-5",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to read the list",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [12] opinion writing prompts for my [grade] class. Each must be about something a [grade] student has real experience with and could give at least two reasons for, on either side, without looking anything up. No prompts about religion, politics, family money, or things only some kids have done (like trips or pets). Keep each prompt under 20 words, and vary the wording so they don't all start with \"Should.\" Then make a one-page graphic organizer for opinion writing at [grade] level: opinion, [2] reasons, an example for each reason, and a closing, with a sentence starter for each part. Finally, write one model paragraph for one prompt at [grade] level, and a second version of the same paragraph that sounds like a real [grade] student wrote it, with two common mistakes: a reason that only repeats the opinion, and a reason with no example. Label both mistakes in a separate teacher key below the student version, not in the student version itself.",
+      "why_it_works": "Opinion prompts fail when kids have nothing to say (\"Should we explore Mars?\") or when only some kids have the experience.",
+      "sources": [
+        {
+          "title": "Common Core State Standards, Writing standard W.3.1 (opinion pieces)",
+          "url": "https://www.thecorestandards.org/ELA-Literacy/W/3/"
+        },
+        {
+          "title": "Reading Rockets, Persuasive writing (classroom strategy)",
+          "url": "https://www.readingrockets.org/classroom/classroom-strategies/persuasive-writing"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/math-journal-prompts",
+      "title": "Math journal prompts that make kids explain their thinking, with an answer key",
+      "category": "Planning",
+      "grades": "2-5",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the answers",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Write [10] math journal prompts for my [grade] class about [topic, e.g. comparing fractions]. Mix kinds: explain how you know, which one doesn't belong, find and fix a mistake, show it two ways, and a real-life question. Each should take about [5] minutes and be answerable in a few sentences or a drawing. Solve every prompt yourself and make sure each has exactly one correct answer. For which-one-doesn't-belong, either make sure only one choice fits the rule, or ask students to defend any choice they pick. For find-the-mistake prompts, use a mistake from a real misunderstanding and show the mistaken steps. Write math as plain text, like 3/4. Vary the wording so they don't all start the same way. Then give a short answer key: what a strong answer includes and the most likely wrong idea for each.",
+      "why_it_works": "Journal prompts are only useful if the math in them is right and the answer takes thinking to explain.",
+      "sources": [
+        {
+          "title": "NCTM, Principles to Actions (mathematical discourse and explaining reasoning)",
+          "url": "https://www.nctm.org/PtA/"
+        },
+        {
+          "title": "Common Core State Standards, Grade 4 Number and Operations: Fractions",
+          "url": "https://www.thecorestandards.org/Math/Content/4/NF/"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/career-exploration-activities",
+      "title": "Career exploration activities for middle school: an interest survey, real jobs, and no made-up salaries",
+      "category": "Planning",
+      "grades": "6-8",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 5 min to check the job list",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Plan a [45]-minute career exploration lesson for my [grade] class for CTE Month in February. Start with a short interest survey (10 questions, no right answers, nothing private) that students score themselves, and use the scores to point each student to [6] broad career areas. For each area, list 4 jobs, including at least one that usually starts with a certificate or apprenticeship instead of a 4-year degree, and one question a student could ask someone who does that job. Don't give salaries, job growth numbers, or years of school unless you say exactly where the number comes from. Instead, show students how to look a job up in the U.S. Bureau of Labor Statistics Occupational Outlook Handbook. Don't steer anyone toward or away from jobs based on gender. Count every survey question in the scoring, and check that the scoring table matches what you tell students about it. End with a 3-question exit ticket.",
+      "why_it_works": "Career lessons often stop at the jobs students already see around them.",
+      "sources": [
+        {
+          "title": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+          "url": "https://www.bls.gov/ooh/"
+        },
+        {
+          "title": "ACTE, CTE Month",
+          "url": "https://www.acteonline.org/cte-month/"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/exponential-growth-decay-word-problems",
+      "title": "Exponential growth and decay word problems, with every step worked out",
+      "category": "Planning",
+      "grades": "9-12",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the answer key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [8] exponential growth and decay word problems for my [Algebra 1] class, set in real situations (savings with interest, a population, a cooling drink, medicine in the body, a phone losing value). Mix growth and decay. Include at least two where students must find the multiplier from the story (like \"loses 15% of its value each year\" means multiply by 0.85), one with doubling or a half-life, and one that compares a linear option with an exponential one. Use realistic numbers, but don't claim they are real data. Don't let any answer match a number in the problem. Solve every problem yourself, round money to the cent, round people, animals, and other things you count to whole numbers, and round other answers to the nearest hundredth, and write all math as plain text, like 500(1.04)^3. Then give an answer key that shows the equation and each step, and for one problem show the most common wrong answer (like using 1.15 for a 15% decrease) and why it's wrong.",
+      "why_it_works": "The hard part of exponential word problems is turning words into a multiplier, so the prompt asks for problems that make students do exactly that.",
+      "sources": [
+        {
+          "title": "Illustrative Mathematics, Algebra 1 Unit 5: Introduction to Exponential Functions",
+          "url": "https://im.kendallhunt.com/HS/teachers/1/5/index.html"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/tpcastt-poetry-analysis",
+      "title": "TP-CASTT poetry analysis guide for any poem, with every claim backed by a quote",
+      "category": "Planning",
+      "grades": "9-12",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the quotes",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a TP-CASTT poetry analysis guide for my [grade] class for the poem below. For each step (Title, Paraphrase, Connotation, Attitude or tone, Shifts, Title again, Theme), give the question students answer and a model answer for this poem. Every claim about the poem must quote the exact words it's based on, in quotation marks. Paraphrase in plain words, part by part, without adding meaning that isn't there. For tone and theme, give two different readings a student could defend with quotes if the poem supports two; if it really supports only one, say so instead of stretching. Give the line number with each quote. Write each theme as a full sentence, not one word. After the guide, list every quote you used, one per line, so I can check it against the poem. [paste the poem]",
+      "why_it_works": "TP-CASTT is a common way to walk students through a poem, but model answers are easy to fake with vague words like \"hopeful.\" Requiring a quote for every claim keeps the guide tied to the poem, and two defensible readings for tone and theme show students that analysis is an argument, not a guess at the teacher's answer.",
+      "sources": [
+        {
+          "title": "Poetry Foundation, \"Hope\" is the thing with feathers by Emily Dickinson",
+          "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/safer-internet-day-ai-lesson",
+      "title": "Safer Internet Day lesson: what to tell an AI chatbot, and what to keep private",
+      "category": "Students and AI",
+      "grades": "6-10",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus the class period",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a [45]-minute Safer Internet Day lesson ([February 9, 2027]) for my [grade] class on what to share with an AI chatbot and what to keep private. Write [8] made-up messages a student might type to a chatbot (for example, homework help with their full name and school in it, a photo that shows a street sign, or something private about a friend). Students sort each one into: fine to send, send after removing something, or don't send. Give the answer key with the reason for each. Include at least two tricky ones, where there's no name but the details could still identify someone. Explain, in words a [grade] student understands, why what you type might be stored or seen by people, without claiming what any specific company does. Tell students to check the app's own privacy settings and age rules. Include what to do if a chatbot conversation makes them uncomfortable (tell a trusted adult). End with a 3-question exit ticket. Make it practical, not scary.",
+      "why_it_works": "Students are told \"don't share personal information,\" but they rarely get practice spotting it when there's no name in the message.",
+      "sources": [
+        {
+          "title": "ConnectSafely, Safer Internet Day USA",
+          "url": "https://safer.connectsafely.org/get-involved/"
+        },
+        {
+          "title": "Common Sense Education, AI literacy lessons",
+          "url": "https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-6-12"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/ai-critical-thinking-discussion",
+      "title": "Does AI make you think less? A class discussion built on a real survey of students",
+      "category": "Students and AI",
+      "grades": "7-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus the class discussion",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a [30]-minute class discussion for my [grade] class on whether using AI for schoolwork helps or hurts thinking. Use only the survey findings I paste below for any numbers, and quote them exactly; don't add other statistics. Include: (1) a 2-minute intro that explains the findings in plain words and says what a survey of opinions can and can't prove; (2) [6] discussion questions from easy to harder, with at least one that asks students to argue the side they disagree with; (3) a sorting activity with [10] specific ways a student might use AI for homework, sorted into \"does the thinking for me\" or \"helps me think more\" (the report calls these cognitive offloading and cognitive augmentation), including at least two that could go either way depending on how they're used, with a short answer key; (4) a closing where each student writes one rule for their own AI use. Don't tell students AI is good or bad; let them decide with reasons. [paste the findings]",
+      "why_it_works": "Most AI rules are handed to students. This one starts with what students from middle school through college said, and two out of three agreeing that AI can hurt thinking is a strong opener for teenagers.",
+      "sources": [
+        {
+          "title": "RAND, More Students Use AI for Homework, and More Believe It Harms Critical Thinking (March 2026)",
+          "url": "https://www.rand.org/pubs/research_reports/RRA4742-1.html"
+        },
+        {
+          "title": "Edutopia, The 10 Most Significant Education Studies of 2026",
+          "url": "https://www.edutopia.org/visual-essay/the-10-most-significant-education-studies-of-2026/"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/learning-zone-export-quiz",
+      "title": "Microsoft Learning Zone closes January 15, 2027: export your lessons, then turn them into quizzes you can keep",
+      "category": "Tools",
+      "grades": "K-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Microsoft Learning Zone (export), then any chatbot",
+      "takes_about": "10 min per lesson",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (with a made-up lesson typed to look like an export, not a real Learning Zone file)",
+      "prompt": "Below is the text from a lesson I exported from Microsoft Learning Zone (slides and answer key). Turn its exercises into [10] quiz questions I can paste into [Microsoft Forms or Google Forms]. Keep my questions and answers word for word where you can. Mark any question you changed with (changed) and say why. Keep the correct answers from my answer key; if you think an answer in my key is wrong, tell me, but don't change it. Use multiple choice with 4 options or short answer, and write each one as: question, options, correct answer. If the export is missing an answer, say so instead of guessing. [paste the lesson text]",
+      "why_it_works": "The PDF keeps your lesson, but not as something students can take. This turns it back into a quiz you can rebuild in Forms.",
+      "sources": [
+        {
+          "title": "Microsoft Support, Microsoft Learning Zone is retiring",
+          "url": "https://support.microsoft.com/en-us/education/learning-zone/microsoft-learning-zone-retirement"
+        }
+      ],
+      "date": "2026-12-26"
     }
   ]
 }
