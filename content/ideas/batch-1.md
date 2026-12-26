@@ -414,7 +414,7 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ### 24. Get ChatGPT for Teachers free
 **Category:** Tools · **Grades:** K-12 (US) · **Tool:** ChatGPT for Teachers · **Takes about:** 5 min to verify
 
-**What it is:** OpenAI offers a free ChatGPT plan for verified US K-12 teachers and staff. It includes file uploads, voice mode, image generation, custom GPTs, and education privacy protections, including a student data privacy agreement. OpenAI's help center currently lists it as free through June 2028. Verification runs through SheerID.
+**What it is:** OpenAI offers a free ChatGPT plan for verified US K-12 teachers and staff. It includes file uploads, voice mode, image generation, shared projects, and education privacy protections, including a student data privacy agreement. OpenAI's help center currently lists it as free through June 2028. Verification runs through SheerID.
 
 **Why it matters:** The paid features at no cost, with protections built for schools. It doesn't replace your district's approval: check whether your district has signed off before using it with anything student-related.
 
@@ -425,12 +425,12 @@ Researched 2026-11-07. Revised after a Codex review, then every prompt that coul
 ---
 
 ### 25. Stop re-explaining your class every time
-**Category:** Tools · **Grades:** K-12 · **Tool:** ChatGPT (custom GPT or Project), Claude (Project), Gemini · **Takes about:** 10 min once
+**Category:** Tools · **Grades:** K-12 · **Tool:** ChatGPT (Project), Claude (Project), Gemini · **Takes about:** 10 min once
 
-**How to do it:** Create a Project or custom GPT and paste in your standing instructions:
+**How to do it:** Create a Project and paste in your standing instructions:
 > I teach [grade] [subject] in [state]. Our curriculum is [name]. My class is [size, general needs, no names]. I like materials that are [your style]. For anything students will read, match the reading level to the task, but keep the real subject words they need to learn. Write math as plain text so it pastes cleanly. Never ask me for student names.
 
-**Why it works:** Every chat inside that Project or GPT starts with your context already loaded, so your prompts get shorter and your answers get better. It only applies inside that Project or GPT, not to every chat you open.
+**Why it works:** Every chat inside that Project starts with your context already loaded, so your prompts get shorter and your answers get better. It only applies inside that Project, not to every chat you open.
 
 **Not tested yet:** needs to be set up inside an app.
 
