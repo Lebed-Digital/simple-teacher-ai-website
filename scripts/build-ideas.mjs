@@ -5,8 +5,9 @@
 //   the IDEAS sections of public/llms.txt and public/sitemap.xml
 // Runs automatically before `npm run dev` and `npm run build`.
 // To add a batch: drop use-cases-batch-N.md into content/ideas/ as batch-N.md.
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, readdirSync } from 'node:fs'
 import { marked } from 'marked'
+import { getFreebie } from '../api/_freebies.js'
 
 const SITE = 'https://www.simpleteacherai.com'
 const root = new URL('..', import.meta.url)
@@ -107,13 +108,25 @@ const linkCards = (md, batch) =>
     }
     return `${open ?? ''}[${t.title}](/ideas/${t.slug})${close ?? ''}`
   })
-const html = (md, batch) => marked.parse(linkCards(md, batch), { async: false }).trim()
+// "#### Heading" inside a card is a page heading (## and ### already mean "section" and "new card" in the batch files).
+const html = (md, batch) => marked.parse(linkCards(md, batch), { async: false }).trim().replace(/<(\/?)h4>/g, '<$1h2>')
 
 const VERDICT = {
   'first-try': 'Worked first try',
   fixed: 'Works after a fix',
   edit: 'Works, needs your edit',
   untested: 'Not tested yet',
+}
+
+// A card with **Freebie:** <id> opens with something ready to use, then offers that printable for an email.
+// Only the words shown on the page are passed along. The PDF's address stays out of the page.
+function freebieFor(c) {
+  if (!c.meta.freebie) return undefined
+  const f = getFreebie(c.meta.freebie)
+  if (!f) throw new Error(`Unknown freebie "${c.meta.freebie}" on "${c.title}". Add it to api/_freebies.js`)
+  if (!existsSync(new URL(`public${f.file}`, root))) throw new Error(`Freebie PDF is missing: public${f.file}`)
+  if (c.segments[0]?.type !== 'note' || c.segments.length < 2) throw new Error(`"${c.title}" has a freebie, so it must open with a ready-to-use note`)
+  return { id: c.meta.freebie, heading: f.heading, blurb: f.blurb, button: f.button, jump: f.jump }
 }
 
 const held = cards.filter((c) => !published(c))
@@ -136,11 +149,13 @@ const ideas = cards.filter(published).map((c) => {
     status: c.test?.status ?? 'untested',
     verdict: VERDICT[c.test?.status ?? 'untested'],
     verdictDetail: plain(testFirst.replace(/^\*\*(We tested it|Not tested yet):?\s*/, '').replace(/\*\*.*$/, '').replace(/\.$/, '')),
-    summary: plain((why?.md ?? c.segments.find((s) => s.type === 'note')?.md ?? '').replace(/^\*\*[^*]+:\*\*\s*/, '')).split(/(?<=[.!?])\s/).reduce((acc, sent) => (acc.length >= 70 ? acc : `${acc} ${sent}`.trim()), ''),
+    // **Summary:** on the card wins. Otherwise it's the first sentence or two of "Why it works".
+    summary: c.meta.summary ?? plain((why?.md ?? c.segments.find((s) => s.type === 'note')?.md ?? '').replace(/^\*\*[^*]+:\*\*\s*/, '')).split(/(?<=[.!?])\s/).reduce((acc, sent) => (acc.length >= 70 ? acc : `${acc} ${sent}`.trim()), ''),
     prompt,
     segments: c.segments.map((s) => (s.type === 'note' ? { type: 'note', html: html(s.md, c.batch) } : s)),
     testHtml: c.test ? html(c.test.md.replace(/^\*\*(We tested it|Not tested yet)[^\n]*?\*\*\s*/, ''), c.batch) : '',
     sourcesHtml: html(c.sourcesMd, c.batch),
+    freebie: freebieFor(c),
     sources: [...c.sourcesMd.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => ({ title: m[1], url: m[2] })),
   }
 })
