@@ -191,20 +191,13 @@ Key: A forgot that "dividing by -4 reverses the inequality." B should "subtract 
 
 ## CLASSROOM ROUTINES
 
-### 8. Morning meeting questions for December, January, and February that every child can answer
+### 8. Morning meeting questions for January, February, and December that every child can answer
 **Category:** Classroom routines · **Grades:** K-5 · **Tool:** Any chatbot · **Takes about:** 3 min · **Slug:** morning-meeting-questions
 
 **Prompt:**
-> Write [20] morning meeting sharing questions for my [grade] class for [the weeks before winter break, the first weeks back in January, or February]. Every child must be able to answer every question, whether or not their family celebrates a holiday, travels, or gives gifts. So no questions about presents, trips, holiday plans, valentines, what they did over break, new year plans, or things a family buys, and no questions that make a child explain their family. Mix the kinds: some silly, some about school, some about favorites, some "would you rather." Include a few that fit the time of year, like winter, kindness, or getting back into the class routine, as long as every child can still answer them. Keep each question under 15 words, in words a [grade] student can read. After the list, check each question against these rules and list any that could leave a child out, with a fix.
+> Write [20] morning meeting sharing questions for my [grade] class for [the first weeks back in January, February, or the weeks before winter break]. Every child must be able to answer every question, whether or not their family celebrates a holiday, travels, or gives gifts. So no questions about presents, trips, holiday plans, valentines, what they did over break, new year plans, or things a family buys, and no questions that make a child explain their family. Mix the kinds: some silly, some about school, some about favorites, some "would you rather." Include a few that fit the time of year, like winter, kindness, or getting back into the class routine, as long as every child can still answer them. Keep each question under 15 words, in words a [grade] student can read. After the list, check each question against these rules and list any that could leave a child out, with a fix.
 
 **Why it works:** "What are you doing over break?" is a hard question for the child whose break means no trip, no gifts, or a hard time at home. The first week back has the same trap: "What did you do over break?" So does February: "Who is giving you a valentine?" Ruling those questions out up front gets you a list where every kid can talk. Responsive Classroom asks teachers to keep holiday sharing themes "open-ended enough to include students of all cultures." This prompt goes a step further and skips home and family topics entirely, so you can save those for a time when you know your class well.
-
-**Example from our test (3rd grade, December):**
-
-- "If your pencil could talk, what would it say?"
-- "Would you rather hear a penguin sing or see a snowman dance?"
-- "If a snowflake could talk, what would it say?"
-- "How could we help a new student feel welcome?"
 
 **Example from our test (3rd grade, January):**
 
@@ -219,6 +212,13 @@ Key: A forgot that "dividing by -4 reverses the inequality." B should "subtract 
 - "Would you rather sneeze bubbles or hiccup tiny stars?"
 - "If you had a pet cloud, what would you teach it?"
 - "How could we make lining up more fun?"
+
+**Example from our test (3rd grade, December):**
+
+- "If your pencil could talk, what would it say?"
+- "Would you rather hear a penguin sing or see a snowman dance?"
+- "If a snowflake could talk, what would it say?"
+- "How could we help a new student feel welcome?"
 
 **We tested it: worked first try.**
 - **What came back:** We ran it for 3rd grade before winter break, in January, and in February, and for kindergarten in January and February. Each gave 20 short questions. We read every one against the rules: none asked about presents, trips, holiday plans, valentines, what they did over break, new year plans, money, or family. Each list mixed silly, school, favorites, and would-you-rather, and the winter and back-in-class questions (a snowflake that talks, a welcome-back sign) were easy for every child to answer.
