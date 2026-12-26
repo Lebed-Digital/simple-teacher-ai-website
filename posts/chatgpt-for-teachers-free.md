@@ -35,7 +35,7 @@ According to OpenAI's plan page, ChatGPT for Teachers includes:
 - voice mode, image generation, and data analysis
 - web search, memory, and deep research
 - connectors and apps
-- custom GPTs and shared projects, so a grade-level team can share one setup
+- shared projects, so a grade-level team can share one setup (custom GPTs used to be on this list, but [OpenAI retired them on December 11, 2026](https://help.openai.com/en/articles/20001519))
 
 For most teachers, the part that matters is the usage limit. On a free personal account, you hit a wall right when you are in the middle of batching a week of exit tickets. This plan is built so that does not happen. If you want the longer version of why that matters, I wrote about [what free and paid AI plans actually differ on](/blog/free-vs-paid-ai-tools-for-teachers).
 
