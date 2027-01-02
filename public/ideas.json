@@ -2,7 +2,7 @@
   "name": "Simple Teacher AI: tested AI ideas for teachers",
   "home_page_url": "https://www.simpleteacherai.com/ideas",
   "description": "Practical AI use cases for K-12 teachers. Each prompt was run on a sample classroom and every answer was checked. The verdict says what happened.",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "privacy": "Never put student names or identifying details into an AI tool. Use your district-approved tool.",
   "items": [
     {
@@ -2816,6 +2816,291 @@
         }
       ],
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/read-across-america-activities",
+      "title": "Read Across America activities that are about reading, not just dressing up",
+      "category": "Planning",
+      "grades": "K-5",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Plan [5] Read Across America activities for my [grade] class, one a day for the week of [March 1-5, 2027], each [15] minutes or less. Every activity must have students reading, listening to, or talking about a real book, not only crafts, costumes, or snacks. Each must work with any book from our classroom library, so don't name specific books or authors. Use only paper, pencils, and books we have. Nothing from home, no costumes, no prizes, and no counting who read the most. Students who can't read on their own yet must be able to join in every activity. On at least [2] of the days, students pick and hold their own book instead of listening to me read. For each day, give the steps in order with minutes for each step, the exact words I say to start it, and one question that gets students talking about the book. Make the five days different from each other: no two should have the same kind of task. Check that the minutes for each day add up to [15] or less.",
+      "why_it_works": "Read Across America Day is March 2, 2027, and many schools celebrate all week.",
+      "sources": [
+        {
+          "title": "NEA, Read Across America",
+          "url": "https://www.nea.org/professional-excellence/student-engagement/read-across-america"
+        },
+        {
+          "title": "Reading Rockets, NEA's Read Across America",
+          "url": "https://www.readingrockets.org/books-and-authors/literacy-calendar/neas-read-across-america"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/womens-history-month-activities",
+      "title": "Women's History Month activities: \"Who am I?\" biography cards with facts you can check",
+      "category": "Planning",
+      "grades": "3-6",
+      "subjects": [
+        "Social studies"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 20 min to check the facts",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Make [6] \"Who am I?\" biography cards for my [grade] class for Women's History Month. The theme is [women in business and money]. Choose real American women from different times and backgrounds who clearly fit the theme, and check each one against the theme before you write. Use only women whose stories are told by a museum, the National Park Service, or the Library of Congress. For each woman, write: (1) three clues, from hard to easy, that don't give any part of her name, even inside the name of a company or product; (2) a biography of [60] to [80] words, in words a [grade] student understands, about one specific thing she did, the year, and a problem she had to solve; (3) one question that asks students to think, not just remember. Don't use quotations. Don't say anyone was \"the first\" unless you give the exact wording of the claim (first at what, and where). Check that the three clues together point to only her. After the cards, make a fact table with every fact you used in the clues and biographies, not only the dates, one per line, and the museum or organization where I can check each one. Mark any fact you are not sure of with (check). Don't make up web addresses.",
+      "why_it_works": "Women's History Month starts March 1. The National Women's History Alliance's 2027 theme is \"Financial Literacy, Liberation, and Leadership: Women in Business.\" The clues make it a game you can play in the last five minutes of class, and the fact table gives you a list to check instead of a hunt.",
+      "sources": [
+        {
+          "title": "National Women's History Alliance, 2027 theme",
+          "url": "https://nationalwomenshistoryalliance.org/2027-national-womens-history-month-theme-officially-confirmed-as-financial-literacy-liberation-and-leadership-women-in-business/"
+        },
+        {
+          "title": "National Park Service, Maggie L. Walker",
+          "url": "https://www.nps.gov/people/maggie-l-walker.htm"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/pi-day-activities",
+      "title": "Pi Day activities for middle school: measure real circles and find pi yourselves",
+      "category": "Planning",
+      "grades": "6-8",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "10 min, plus 10 min to check the math",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Plan a [45]-minute Pi Day lesson for my [grade] math class on [Friday, March 12, 2027]. Students work in groups of [4] to measure round objects with string and a ruler, divide the distance around by the distance across, and see what they get. Use only [string, rulers, paper, calculators, and round things already in a school]. Include: (1) a minute-by-minute plan that adds up to [45], with cleanup; (2) a data table for students, plus one filled in with made-up but realistic measurements for [5] objects in centimeters, so I know what to expect, with each ratio worked out to the nearest hundredth; (3) the measuring mistakes that will push the answer too high or too low, and how I'd spot each one in a group's numbers; (4) [4] circle problems from easy to hard that use things students know, each with exactly one correct answer, solved step by step using 3.14; (5) one question for students who finish early that can't be answered by looking it up. Don't have students recite digits of pi. Write all math as plain text, like 3.14 x 8 = 25.12. Work every calculation twice before you answer.",
+      "why_it_works": "Pi Day is Sunday, March 14, 2027, so you'll need to pick Friday or Monday.",
+      "sources": [
+        {
+          "title": "Exploratorium, Pi Day activities",
+          "url": "https://www.exploratorium.edu/pi/activities"
+        },
+        {
+          "title": "NASA JPL, Pi Day activities for the classroom",
+          "url": "https://www.jpl.nasa.gov/edu/resources/collection/pi-day-activities-for-the-classroom/"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/state-test-review-plan",
+      "title": "State test review plan: a calendar that spends the most time where it counts",
+      "category": "Planning",
+      "grades": "3-8",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "15 min, including finding your state's test blueprint",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a state test review calendar for my [grade] [subject] class. I have [15] minutes a day on these school days: [list the dates, leaving out days off]. The test blueprint gives these topics this share of the points: [paste topics and percents, or ranges]. On our last check, this many of my [24] students missed each topic: [topic: number who missed it]. First, decide how many days each topic gets, using both the blueprint and what my class missed, and show your reasoning in a small table so I can change it. Then make the calendar, one row per date: the topic, what students do in the [15] minutes, and what I look at to see if it worked. Rules: come back to each topic on at least two days that are not next to each other; mix in short review of earlier topics; no more than one day a week of silent practice questions; the last day before the test is light. If I don't have enough days to follow every rule, tell me which rule breaks and what you'd give up, before you make the calendar. Count the days in your calendar for each topic and check that they match your table. Don't tell me what is on the real test beyond the blueprint I pasted.",
+      "why_it_works": "Test review often turns into starting at chapter 1 and running out of time.",
+      "sources": [
+        {
+          "title": "Edutopia, Teacher tips for state test prep",
+          "url": "https://www.edutopia.org/article/teacher-tips-state-test-prep/"
+        },
+        {
+          "title": "Institute of Education Sciences, Organizing Instruction and Study to Improve Student Learning",
+          "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/making-inferences-passages",
+      "title": "Making inferences passages: short stories where the answer is never stated",
+      "category": "Planning",
+      "grades": "3-6",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the clues",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Write [4] short passages for my [grade] class to practice making inferences. Each passage is [60] to [90] words, at a [grade] reading level, with everyday situations any student would understand. In each one, leave one important thing unsaid (how someone feels, where they are, what just happened, or why someone did something), and put in at least three clues that point to it. Never state the answer or use a word that gives it away. After each passage, write one inference question and a sentence starter: \"I think ___ because the text says ___.\" Then, in a separate teacher key, give: the best inference, the exact words from the passage that are the clues, one reasonable answer a student might give that the clues don't fully support, and what to ask that student. If a passage has a second answer the clues support just as well, either add a clue that rules it out or tell me to accept both. Make the four passages about four different kinds of inference, and don't start them all the same way. Go from easier to harder: in the last two, no single clue should be enough, so students have to put clues together. Check that each question still makes sense after the last sentence of its passage.",
+      "why_it_works": "Lots of inference worksheets give the answer away in the passage or have an answer no child could reach.",
+      "sources": [
+        {
+          "title": "Reading Rockets, Inferencing",
+          "url": "https://www.readingrockets.org/classroom/classroom-strategies/inferencing"
+        },
+        {
+          "title": "Common Core State Standards, Reading Literature grade 4",
+          "url": "https://www.thecorestandards.org/ELA-Literacy/RL/4/"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/would-you-rather-math-questions",
+      "title": "Would you rather math questions where the better deal isn't obvious",
+      "category": "Planning",
+      "grades": "2-5",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the math",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [8] \"Would you rather\" math questions for my [grade] class that practice [skill, e.g. multiplication and division within 100]. Each gives two choices, and students have to do math to compare them before they pick. Make the choices close enough that you can't tell by looking. In at least [3] of the questions, a student could sensibly pick the smaller amount for a real reason, like less work or less waiting. Use things [grade] students care about, but nothing about money their family has. Keep each question under [35] words. Don't put the answer or a hint in the question. Work out both choices yourself. Then give a key with the math for each choice as plain text, like 6 x 8 = 48, which choice is more and by how much, and one good reason a student might give for picking the other one. Check that the two choices in a question never come out equal, and that every number fits the skill I named.",
+      "why_it_works": "Students have to do the math before they can have an opinion, and then they get to argue about it.",
+      "sources": [
+        {
+          "title": "Would You Rather Math, by John Stevens",
+          "url": "https://www.wouldyourathermath.com/"
+        },
+        {
+          "title": "Common Core State Standards, Standards for Mathematical Practice",
+          "url": "https://www.thecorestandards.org/Math/Practice/"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/systems-of-equations-word-problems",
+      "title": "Systems of equations word problems with clean answers and a full key",
+      "category": "Planning",
+      "grades": "8-10",
+      "subjects": [
+        "Math"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 15 min to check the key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [8] systems of equations word problems for my [Algebra 1] class. Mix the types: tickets or items sold, two plans with a starting fee and a rate, a mixture, two people or vehicles moving, and a perimeter or number puzzle. Include at least [2] that are easiest by substitution and [2] that are easiest by elimination. Also include one where the two lines never meet, set in a story where \"no solution\" makes sense. Each of the others must have exactly one answer, and the answer must make sense in the story (no half people, no negative time). Don't tell students which method to use. Don't let an answer match a number given in the problem. In a separate key, for each problem: say what each variable stands for, write both equations, solve step by step, and check the answer in both equations. Then answer the question in a sentence with units. For two of the problems, show a mistake students often make when they write the equations. Write all math as plain text, like 3x + 2y = 18.",
+      "why_it_works": "The hard part for students is turning the story into two equations, so the key starts there.",
+      "sources": [
+        {
+          "title": "Illustrative Mathematics, Algebra 1 Unit 2: Linear Equations, Inequalities, and Systems",
+          "url": "https://im.kendallhunt.com/HS/teachers/1/2/index.html"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/balancing-chemical-equations-practice",
+      "title": "Balancing chemical equations practice, sorted from easy to hard, with atom counts to check",
+      "category": "Planning",
+      "grades": "8-11",
+      "subjects": [
+        "Science"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 10 min to check the key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Make a balancing chemical equations practice page for my [grade] [chemistry] class with [12] real reactions: [4] easy, [4] medium, and [4] hard. Use only reactions that really happen, with correct formulas. Easy ones need only one or two numbers added. Medium ones need several. Hard ones include a polyatomic ion or an odd-even problem, like burning ethane. In exactly one equation, every blank should be 1. Don't tell students which one. Put a blank in front of every formula and leave every blank empty, in plain text, like ___ H2 + ___ O2 -> ___ H2O. Then, in a separate key, give each balanced equation with the smallest whole numbers, the type of reaction, and a table that counts the atoms of each element on both sides. After the key, show one common wrong answer where a student changed a small number inside a formula instead of adding a number in front, and explain in two sentences why that changes the substance. Count every atom again before you answer.",
+      "why_it_works": "Balancing is easy to check and easy to get wrong, for students and for AI.",
+      "sources": [
+        {
+          "title": "PhET, Balancing Chemical Equations simulation (free)",
+          "url": "https://phet.colorado.edu/en/simulations/balancing-chemical-equations"
+        },
+        {
+          "title": "NGSS, HS-PS1-7",
+          "url": "https://www.nextgenscience.org/pe/hs-ps1-7-matter-and-its-interactions"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/ethos-pathos-logos-examples",
+      "title": "Ethos, pathos, logos examples that students have to argue about",
+      "category": "Planning",
+      "grades": "8-12",
+      "subjects": [
+        "Reading and writing"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "5 min, plus 5 min to check the key",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try",
+      "prompt": "Write [12] short examples of persuasion for my [grade] class to sort into ethos, pathos, and logos. Each is [1 to 3] sentences from a made-up ad, speech, email, or post about something teenagers know. Don't use real brands, real people, or real politics. Any statistic or expert must be clearly made up for the exercise, and say so at the top of the page. Make [8] with one clear main appeal and [4] that mix two appeals, so students can disagree. Don't use giveaway words like \"expert,\" \"heartbreaking,\" or \"statistics\" in every example. Include [3] where the appeal is weak or misleading, such as a famous person talking about something they know nothing about, or a number that doesn't prove the point. Mix up the order. Then, in a separate key, name the main appeal, the exact words that show it, and, for the mixed ones, the case for each side. For the [3] weak ones, say what is wrong with them. End with one writing task: students rewrite one example using a different appeal.",
+      "why_it_works": "Most practice sets are so obvious (\"9 out of 10 doctors agree\") that students sort by keyword.",
+      "sources": [
+        {
+          "title": "Purdue OWL, Rhetorical strategies",
+          "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/ai-fake-citations-lesson",
+      "title": "AI makes up sources. A lesson where students catch the fake citations.",
+      "category": "Students and AI",
+      "grades": "8-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Any chatbot",
+      "takes_about": "20 min, plus the class period",
+      "tested": true,
+      "verdict": "Works after a fix",
+      "verdict_detail": "works after a fix",
+      "prompt": "Make a [45]-minute lesson for my [grade] class on checking citations an AI tool gives you. Below are [4] real sources I have checked myself. Make a numbered list of [8] citations for students to investigate, all in the same format: two of my real sources copied exactly; two of my real sources with one detail changed, a different kind of detail in each (for example, the year in one and an author in the other); and four invented ones that look real but use made-up authors, made-up titles, and made-up journal names. Don't use any other real person, article, or journal. Mix up the order and don't mark which is which. Let students answer \"can't tell yet\" if they say what they'd try next. Then give: (1) a student checklist of [5] steps for checking a citation, where step 1 is searching the exact title, and a later step is opening the source to see if it really says what the AI claimed; (2) a minute-by-minute plan that adds up to [45]; (3) a teacher key that labels each citation real, changed, or invented, and for the changed ones gives the original detail and the wrong one; (4) one made-up AI claim about one of my real sources that says more than its title supports, for students to check against the source; (5) a discussion question about why a fake citation can look so convincing. Explain in plain words why chatbots can make up sources, without giving any statistics. Remind me to search every invented title myself before class. [paste your 4 sources]",
+      "why_it_works": "Telling students \"AI makes things up\" doesn't stick. Searching for an article that doesn't exist does.",
+      "sources": [
+        {
+          "title": "Boston University Libraries, Verifying and citing generative AI",
+          "url": "https://library.bu.edu/gen-ai/verifying-citing"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://www.simpleteacherai.com/ideas/gemini-notebook-immersive-audio-overview",
+      "title": "Gemini Notebook can now make audio scenes with sound effects. Write the directions so it sticks to your notes.",
+      "category": "Tools",
+      "grades": "5-12",
+      "subjects": [
+        "Any subject"
+      ],
+      "tool": "Gemini Notebook (18 and older), plus any chatbot for the directions",
+      "takes_about": "20 min, including listening to all of it",
+      "tested": true,
+      "verdict": "Worked first try",
+      "verdict_detail": "worked first try (the directions and sheets only; we did not make the audio)",
+      "prompt": "I'm going to make an Immersive Audio Overview in Gemini Notebook from the notes below, for my [grade] [subject] class. Write three things. (1) Directions I can paste into Gemini Notebook, under [150] words: the setting, [3] speakers and what each one does, a calm or exciting tone, a length of about [5] minutes, and a rule to use only facts from my notes, with no invented events, numbers, or quotes from real people. Tell it to say clearly at the start that the scene is made up but the facts are real. (2) A listening sheet with [5] questions students answer while they listen, in the same order as my notes, with an answer key that quotes the exact words in my notes. (3) A checklist for me of every fact, number, and name in my notes, one per line, so I can tick them off while I listen, plus [3] places where a dramatic scene is most likely to change or exaggerate my facts. If anything in my notes looks wrong or unclear, tell me first, before the three parts. Don't fix it yourself. [paste your notes]",
+      "why_it_works": "A dramatic scene is where AI is most tempted to add things. The directions set the limits before you generate, and the checklist makes the one listen you have to do anyway count.",
+      "sources": [
+        {
+          "title": "Google Workspace Updates, Immersive Audio Overviews and comics in Gemini Notebook (December 18, 2026)",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html"
+        },
+        {
+          "title": "Gemini Notebook Help, Generate Audio Overviews",
+          "url": "https://support.google.com/gemininotebook/answer/16212820"
+        }
+      ],
+      "date": "2027-01-02"
     }
   ]
 }
