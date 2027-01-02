@@ -139,4 +139,15 @@ Machine-readable feed with every prompt and test verdict: https://www.simpleteac
 - [Safer Internet Day lesson: what to tell an AI chatbot, and what to keep private](https://www.simpleteacherai.com/ideas/safer-internet-day-ai-lesson): Students and AI, 6-10. Worked first try.
 - [Does AI make you think less? A class discussion built on a real survey of students](https://www.simpleteacherai.com/ideas/ai-critical-thinking-discussion): Students and AI, 7-12. Worked first try.
 - [Microsoft Learning Zone closes January 15, 2027: export your lessons, then turn them into quizzes you can keep](https://www.simpleteacherai.com/ideas/learning-zone-export-quiz): Tools, K-12. Worked first try.
+- [Read Across America activities that are about reading, not just dressing up](https://www.simpleteacherai.com/ideas/read-across-america-activities): Planning, K-5, Reading and writing. Works after a fix.
+- [Women's History Month activities: "Who am I?" biography cards with facts you can check](https://www.simpleteacherai.com/ideas/womens-history-month-activities): Planning, 3-6, Social studies. Works after a fix.
+- [Pi Day activities for middle school: measure real circles and find pi yourselves](https://www.simpleteacherai.com/ideas/pi-day-activities): Planning, 6-8, Math. Worked first try.
+- [State test review plan: a calendar that spends the most time where it counts](https://www.simpleteacherai.com/ideas/state-test-review-plan): Planning, 3-8. Worked first try.
+- [Making inferences passages: short stories where the answer is never stated](https://www.simpleteacherai.com/ideas/making-inferences-passages): Planning, 3-6, Reading and writing. Works after a fix.
+- [Would you rather math questions where the better deal isn't obvious](https://www.simpleteacherai.com/ideas/would-you-rather-math-questions): Planning, 2-5, Math. Worked first try.
+- [Systems of equations word problems with clean answers and a full key](https://www.simpleteacherai.com/ideas/systems-of-equations-word-problems): Planning, 8-10, Math. Worked first try.
+- [Balancing chemical equations practice, sorted from easy to hard, with atom counts to check](https://www.simpleteacherai.com/ideas/balancing-chemical-equations-practice): Planning, 8-11, Science. Worked first try.
+- [Ethos, pathos, logos examples that students have to argue about](https://www.simpleteacherai.com/ideas/ethos-pathos-logos-examples): Planning, 8-12, Reading and writing. Worked first try.
+- [AI makes up sources. A lesson where students catch the fake citations.](https://www.simpleteacherai.com/ideas/ai-fake-citations-lesson): Students and AI, 8-12. Works after a fix.
+- [Gemini Notebook can now make audio scenes with sound effects. Write the directions so it sticks to your notes.](https://www.simpleteacherai.com/ideas/gemini-notebook-immersive-audio-overview): Tools, 5-12. Worked first try.
 <!-- IDEAS:END -->
